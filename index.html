@@ -1,0 +1,3103 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Báo cáo CTMTQG tỉnh Quảng Ngãi — Biểu 04a, 04b, 04c, 04d (Thông tư 37/2025/TT-BTC)</title>
+<!--
+  FILE HTML ĐỘC LẬP: mở trực tiếp bằng trình duyệt, không cần máy chủ.
+  Mẫu biểu theo Thông tư 37/2025/TT-BTC ngày 12/6/2025 của Bộ Tài chính:
+  04a/CTMTQG-ĐT, 04b/CTMTQG-TX hằng tháng; 04c/CTMTQG-ĐT, 04d/CTMTQG-TX kỳ 06 tháng, 13 tháng.
+  Chỗ người dùng tự sửa nằm ở phần CẤU HÌNH trong mã nguồn bên dưới (danh sách xã, phường;
+  danh mục chương trình; kỳ báo cáo). Số liệu ban đầu là GIẢ LẬP.
+-->
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:"Times New Roman",Times,serif;background:#eef2ee;color:#111}
+button,input,select{font-family:inherit;font-size:15px}
+.top{background:#087A45;color:#fff;padding:12px 18px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.top h1{font-size:20px;margin:0}.top .sub{font-size:13px;opacity:.92}
+.badge{background:#E3B82F;color:#123d24;font-weight:bold;padding:3px 10px;border-radius:12px;font-size:13px}
+.wrap{max-width:1500px;margin:0 auto;padding:16px}
+.card{background:#fff;border:1px solid #c9d4c9;border-radius:8px;padding:16px;margin-bottom:14px}
+.login{max-width:560px;margin:40px auto}
+.login label{display:block;margin:12px 0 4px;font-weight:bold}
+.login select,.login input{width:100%;padding:9px;border:1px solid #9db3a1;border-radius:5px}
+.btn{background:#087A45;color:#fff;border:0;border-radius:5px;padding:8px 14px;cursor:pointer;font-weight:bold}
+.btn:hover{background:#06663a}.btn.alt{background:#fff;color:#087A45;border:1px solid #087A45}
+.btn.warn{background:#b3261e}.btn:disabled{opacity:.5;cursor:not-allowed}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:end}
+.toolbar .f{display:flex;flex-direction:column;gap:3px}.toolbar label{font-size:13px;font-weight:bold}
+.toolbar select,.toolbar input{padding:7px;border:1px solid #9db3a1;border-radius:5px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
+.tab{padding:8px 14px;border:1px solid #087A45;background:#fff;color:#087A45;border-radius:20px;cursor:pointer;font-weight:bold}
+.tab.on{background:#087A45;color:#fff}
+.note{font-size:14px;background:#fff8dd;border:1px solid #E3B82F;border-radius:6px;padding:9px 12px;margin:10px 0}
+/* Cảnh báo dài (nhiều đơn vị trùng) cuộn nội bộ trong dòng trạng thái,
+   không đẩy dài cả trang, kể cả màn cực ngắn/bàn phím lớn (dvh theo
+   khoảng trống thật); file không có hộp xác nhận/cảnh báo tự dựng —
+   alert/confirm là hộp gốc trình duyệt, nút Đóng luôn thấy. */
+#myStatus{display:inline-block;max-height:min(40vh,40dvh);overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;max-width:100%;min-width:0;overflow-wrap:anywhere;vertical-align:top}
+@media(max-width:760px){#myStatus{flex:1 1 100%}}
+.small{font-size:13px;color:#444}
+.st-chua{color:#b3261e;font-weight:bold}.st-dang{color:#8a5200;font-weight:bold}.st-danop{color:#087A45;font-weight:bold}
+table.status{border-collapse:collapse;width:100%}table.status th,table.status td{border:1px solid #bbb;padding:6px 9px;text-align:left}
+table.status th{background:#e7f1e9}
+.btn,.tab{min-height:44px}.toolbar select,.toolbar input{min-height:44px}
+#statusSearch{min-height:44px;padding:10px 12px;font-size:16px}
+.samplelabel{font-weight:bold;color:#b3261e;background:#fff8dd;border:1px solid #E3B82F;padding:6px 10px;margin:0 0 10px;font-size:13px}
+.login select,.login input{min-height:44px}
+.swipehint{display:none;font-size:13px;color:#444;margin:0 0 6px}
+@media(max-width:760px){.swipehint{display:block}button,input,select,textarea{font-size:16px}
+ table.bieu td textarea.notein{font-size:16px;min-height:44px}
+ table.bieu td input{font-size:16px;min-height:44px;width:110px}
+ .wrap{padding:8px}.card{padding:10px}}
+</style>
+</head>
+<body>
+<style>
+/* ===== Biểu mẫu đúng Thông tư 37/2025/TT-BTC ===== */
+.formsheet{background:#fff;padding:22px 18px;border:1px solid #999;overflow-x:auto}
+.formhead{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.formhead .unit{font-weight:bold;text-transform:uppercase;max-width:38%}
+.formhead .bieu{font-weight:bold;text-align:right}
+.formtitle{text-align:center;font-weight:bold;font-size:17px;text-transform:uppercase;margin:14px 6px 4px;line-height:1.35}
+.formsub{text-align:center;font-style:italic;margin:2px 0}
+.formunit{text-align:right;font-style:italic;margin:6px 0}
+table.bieu{border-collapse:collapse;width:100%;min-width:1050px}
+table.bieu th,table.bieu td{border:1px solid #333;padding:5px 6px;font-size:14px;vertical-align:middle}
+table.bieu th{text-align:center;background:#f2f2f2}
+table.bieu thead th{position:sticky;top:0;z-index:3}
+table.bieu td:first-child,table.bieu th:first-child{position:sticky;left:0;z-index:2;background:#fff}
+table.bieu td:nth-child(2),table.bieu th:nth-child(2){position:sticky;left:44px;z-index:2;background:#fff;min-width:190px}
+table.bieu thead th:first-child,table.bieu thead th:nth-child(2){z-index:4;background:#f2f2f2}
+table.bieu tr.tong td:first-child,table.bieu tr.tong td:nth-child(2),table.bieu tr.prog td:first-child,table.bieu tr.prog td:nth-child(2){background:#f7f7f7}
+table.bieu td.num,table.bieu th.num{text-align:right;white-space:nowrap}
+table.bieu td.ctr{text-align:center}
+table.bieu tr.tong td,table.bieu tr.prog td{font-weight:bold;background:#f7f7f7}
+table.bieu td input{width:104px;border:1px solid #d8c26a;background:#fff3bf;text-align:right;font-size:14px;padding:6px 4px;min-height:36px}
+table.bieu td textarea.notein{width:150px;text-align:left;border:1px solid #d8c26a;background:#fff3bf;font-family:inherit;font-size:14px;padding:6px 4px;resize:vertical;white-space:pre-wrap}
+table.bieu td.notecell{white-space:pre-wrap;overflow-wrap:anywhere}
+table.bieu td.calc{background:#dcefe0;font-weight:bold}table.bieu td.warn{background:#fde8e8;color:#b3261e;font-weight:bold}
+/* Màn hẹp: khối này nằm SAU quy tắc biểu 14px/36px ở trên nên thắng
+   cascade (khối ở <head> nằm trước nên thua): ô số/ghi chú 16px để
+   điện thoại không tự phóng khi chạm, vùng chạm cao ít nhất 44px. */
+@media screen and (max-width:760px){
+ .wrap{padding:8px 4px}.card{padding:10px 6px}.formsheet{padding:12px 8px}
+ table.bieu{min-width:0}
+ table.bieu th,table.bieu td{padding:5px 3px}
+ table.bieu td:first-child,table.bieu th:first-child{width:40px;min-width:40px;max-width:40px}
+ table.bieu td:nth-child(2),table.bieu th:nth-child(2){left:40px;width:128px;min-width:128px;max-width:128px}
+ table.bieu td textarea.notein{font-size:16px;min-height:44px;width:144px}
+ table.bieu td input{font-size:16px;min-height:44px;width:62px}
+ .mau01sheet textarea{font-size:16px}
+}
+.printcopy{display:none}
+/* Màn hẹp ở trên thu cột ghim STT 40/Nội dung 128, ô số 62, ô ghi chú
+   144px (≤145px để mép phải không hụt sau cột ghim ở 360px), đệm ngang
+   wrap/card/formsheet 4/6/8 theo chuẩn web: khung bảng 360px còn
+   khoảng 320px, sau cột ghim 168px còn khoảng 152px — thấy trọn hai
+   cột số và trọn ô ghi chú, chữ nhập vẫn 16px/min-height 44px, màn
+   rộng và in không đổi. .printcopy là bản sao chỉ-in đã lọc ký tự: màn hình ẩn,
+   khi in thay textarea đang sửa được (textarea giữ nguyên văn khi
+   nhập, bản in lọc đảo chữ/DEL/C1/dấu vô hình như mặt xuất). */
+.formfoot{display:flex;justify-content:space-between;gap:24px;margin-top:14px;font-size:14px}
+.formfoot .sign{text-align:center;min-width:300px}
+.formfoot .sign .t{font-weight:bold;text-transform:uppercase}
+.formfoot .sign .space{height:74px}
+.mau01sheet .formfoot{font-size:16px}
+@media print{
+ @page{size:A4 landscape;margin:10mm}
+ body{background:#fff}.top,.noprint{display:none!important}
+ .wrap{max-width:none;padding:0}.card{border:0;padding:0;margin:0}
+ .formsheet{border:0;padding:0;overflow:visible}
+ table.bieu{min-width:0}table.bieu th,table.bieu td{font-size:11px;padding:3px 4px;background:#fff!important;position:static!important}
+ table.bieu td input{background:#fff!important;width:auto;border:0;min-height:0;padding:0}
+ table.bieu td textarea{background:#fff!important;width:auto;border:0;padding:0;resize:none}
+ textarea.notein,.mau01sheet textarea{display:none!important}
+ .printcopy{display:block;white-space:pre-wrap;overflow-wrap:anywhere;min-height:1.2em}
+ .printcopy.mau01print{min-height:3em}
+ table.bieu tr{page-break-inside:avoid}.formfoot{page-break-inside:avoid}
+ thead{display:table-header-group}
+ .formtitle{font-size:14px}
+ .mau01sheet{page:mau01sheet}
+ @page mau01sheet{size:A4 portrait;margin:20mm 15mm 20mm 30mm}
+ .mau01sheet .formfoot{font-size:12pt}
+ .mau01sheet textarea{border:0}
+}
+</style>
+
+<div class="top">
+  <div>
+    <h1>Báo cáo Chương trình mục tiêu quốc gia — tỉnh Quảng Ngãi</h1>
+    <div class="sub">Biểu 04a, 04b, 04c, 04d theo Thông tư 37/2025/TT-BTC ngày 12/6/2025 · Đơn vị tính: triệu đồng</div>
+  </div>
+  <span class="badge">BẢN MẪU · SỐ GIẢ LẬP · KHÔNG DÙNG GỬI CHÍNH THỨC</span>
+</div>
+
+<div class="wrap">
+  <!-- Màn hình chọn đơn vị xem mẫu: xã, phường hoặc cấp tỉnh tổng hợp (không mật khẩu) -->
+  <div id="loginBox" class="card login">
+    <h2 style="margin-top:0">Chọn đơn vị xem mẫu</h2>
+    <label for="loginSearch">Tìm đơn vị</label>
+    <input id="loginSearch" type="search" placeholder="Gõ tên xã, phường…">
+    <label for="loginUnit">Đơn vị báo cáo</label>
+    <select id="loginUnit"></select>
+    <p class="note">Bản file tĩnh này <strong>không có đăng nhập thật, không kiểm tra mật khẩu, không phân quyền</strong> và chỉ lưu số trong trình duyệt của một máy đang dùng (localStorage): máy khác/trình duyệt khác không thấy, xóa dữ liệu trình duyệt là mất, ai dùng chung máy/trình duyệt này đều xem/sửa/xuất được toàn bộ, không có sổ kiểm; mở hai thẻ cùng lúc có thể đè nhau nên chỉ mở một thẻ — chỉ để xem mẫu, tập nhập trên máy tính; <strong>điện thoại dùng bản web</strong>. Không nhập số ngân sách thật vào file này, không in/xuất từ file này để gửi chính thức. Báo cáo thật 96 xã nộp về tỉnh phải dùng web có tài khoản và mật khẩu riêng từng đơn vị. 【Chờ chốt】 cột 7 biểu 04a, danh mục chương trình chính thức thay A–F, hạn xã gửi tỉnh/nơi nhận, chức danh ký, phạm vi phần I Mẫu 01, biểu 12 tháng/tháng 7/tháng 1, khối biểu tỉnh, số chưa khai/nộp trắng — bản HTML này chưa cập nhật các dấu chờ như bản web.</p>
+    <p class="small">96 đơn vị cấp xã tỉnh Quảng Ngãi (86 xã, 9 phường, 1 đặc khu Lý Sơn) theo Nghị quyết 1677/NQ-UBTVQH15. Cấp tỉnh xem tổng hợp các đơn vị <strong>đã nộp</strong> và trạng thái nộp theo kỳ.</p>
+    <div id="hongNote" class="note" style="display:none"></div>
+    <button class="btn" id="btnLogin" style="width:100%;padding:11px">Chọn đơn vị xem mẫu</button>
+  </div>
+
+  <!-- Màn hình làm việc sau khi chọn đơn vị xem mẫu -->
+  <div id="appBox" style="display:none">
+    <div class="card noprint">
+      <div class="toolbar">
+        <div class="f"><label>Đơn vị đang xem mẫu</label><strong id="whoAmI"></strong></div>
+        <div class="f"><label for="periodSel">Kỳ báo cáo</label><select id="periodSel"></select></div>
+        <div class="f"><label for="yearInp">Năm kế hoạch/dự toán</label><input id="yearInp" type="number" min="2020" max="2035" step="1" style="width:110px"></div>
+        <div class="f"><label for="reportNo">Báo cáo số</label><input id="reportNo" placeholder=".../BC-UBND" style="width:150px"></div>
+        <div class="f"><label for="reportDate">Ngày báo cáo</label><input id="reportDate" type="date"></div>
+        <button class="btn alt" id="btnLogout">Đổi đơn vị</button>
+      </div>
+      <div class="note" id="deadlineNote"></div>
+      <div class="tabs" id="formTabs"></div>
+      <div class="toolbar">
+        <button class="btn" id="btnSubmit">Nộp báo cáo kỳ này</button>
+        <button class="btn alt" id="btnReopen" style="display:none">Mở lại để sửa</button>
+        <button class="btn alt" id="btnMau01">Mẫu số 01/TTKHN</button>
+        <button class="btn" id="btnLock" style="display:none">Khóa kỳ (cấp tỉnh)</button>
+        <button class="btn alt" id="btnUnlock" style="display:none">Mở khóa kỳ</button>
+        <span id="myStatus"></span>
+      </div>
+      <div class="toolbar" style="margin-top:10px">
+        <button class="btn alt" id="btnXls">Xuất biểu Excel (.xlsx khổ ngang)</button>
+        <button class="btn alt" id="btnPrint">In màn hình (bản mẫu)</button>
+        <button class="btn alt" id="btnJsonOut">Xuất dữ liệu JSON</button>
+        <label class="btn alt" style="cursor:pointer">Nhập dữ liệu JSON<input id="jsonIn" type="file" accept=".json,application/json" hidden></label>
+        <button class="btn warn" id="btnClear">Xóa số đã lưu trong trình duyệt</button>
+        <button class="btn warn" id="btnReset">Về số liệu giả lập mẫu</button>
+      </div>
+      <p class="small">Ô nền vàng là ô nhập tay. Ô nền xanh là ô công thức theo mẫu biểu, tự tính, không nhập tay. Dòng TỔNG SỐ, dòng chương trình và dòng nguồn vốn tổng hợp tự cộng từ các dòng chi tiết.</p>
+    </div>
+    <div class="note"><strong>BẢN MẪU · SỐ GIẢ LẬP · KHÔNG DÙNG GỬI CHÍNH THỨC.</strong> File này không có mật khẩu/phân quyền, số chỉ lưu trong trình duyệt của một máy này (localStorage) — dễ mất khi xóa dữ liệu trình duyệt, máy khác không thấy, ai dùng chung máy đều xem/sửa được, hai thẻ mở cùng lúc có thể đè nhau nên chỉ mở một thẻ. Không nhập số ngân sách thật. 【Chờ chốt】 cột 7 biểu 04a (Thông tư in 7=9+11, bản này tính 7=8+11), danh mục A–F chưa chính thức, hạn/ký/phần I Mẫu 01/kỳ 12-tháng 7-tháng 1/khối tỉnh chưa chốt. Mẫu 01 trong file này là khung soạn tay, chưa tự lấy số biểu như bản web.</div>
+    <div id="statusBox" class="card noprint" style="display:none"></div>
+    <div class="card"><p class="swipehint noprint">Bảng rộng: vuốt ngang để xem các cột tiếp theo. Cột STT và Nội dung được ghim.</p><div id="formArea"></div></div>
+  </div>
+</div>
+<script>
+"use strict";
+/* ================= CẤU HÌNH — NGƯỜI DÙNG TỰ SỬA TẠI ĐÂY =================
+   1) DANH SÁCH ĐƠN VỊ CẤP XÃ TỈNH QUẢNG NGÃI: 96 đơn vị (86 xã, 9 phường,
+      1 đặc khu Lý Sơn) theo Nghị quyết 1677/NQ-UBTVQH15 ngày 16/6/2025,
+      gồm 5 xã không thực hiện sắp xếp: Đăk Long, Ba Xa, Rờ Kơi, Mô Rai, Ia Đal.
+      File mẫu này không có tài khoản/mật khẩu: chọn tên đơn vị là xem được; cấp tỉnh tổng hợp các đơn vị đã nộp trong cùng trình duyệt.
+      Chỉ sửa khi có văn bản sắp xếp mới; mã (id) không được trùng nhau.
+   2) DANH MỤC CHƯƠNG TRÌNH: sửa trong CHUONG_TRINH, xếp theo thứ tự thời gian
+      ban hành Nghị quyết của Quốc hội phê duyệt chủ trương đầu tư từng giai đoạn.
+      "thanhPhan" là nội dung thành phần/dự án thành phần (kỳ 06 tháng);
+      "tieuDuAn" là nội dung/tiểu dự án thành phần (kỳ 13 tháng).
+   3) KỲ BÁO CÁO MẶC ĐỊNH: sửa KY_MAC_DINH và NAM_MAC_DINH.
+====================================================================== */
+const DON_VI = [
+  { id: "xa-tinh-khe-01", ten: "Xã Tịnh Khê" },
+  { id: "xa-an-phu-02", ten: "Xã An Phú" },
+  { id: "xa-nguyen-nghiem-03", ten: "Xã Nguyễn Nghiêm" },
+  { id: "xa-khanh-cuong-04", ten: "Xã Khánh Cường" },
+  { id: "xa-binh-minh-05", ten: "Xã Bình Minh" },
+  { id: "xa-binh-chuong-06", ten: "Xã Bình Chương" },
+  { id: "xa-binh-son-07", ten: "Xã Bình Sơn" },
+  { id: "xa-van-tuong-08", ten: "Xã Vạn Tường" },
+  { id: "xa-dong-son-09", ten: "Xã Đông Sơn" },
+  { id: "xa-truong-giang-10", ten: "Xã Trường Giang" },
+  { id: "xa-ba-gia-11", ten: "Xã Ba Gia" },
+  { id: "xa-son-tinh-12", ten: "Xã Sơn Tịnh" },
+  { id: "xa-tho-phong-13", ten: "Xã Thọ Phong" },
+  { id: "xa-tu-nghia-14", ten: "Xã Tư Nghĩa" },
+  { id: "xa-ve-giang-15", ten: "Xã Vệ Giang" },
+  { id: "xa-nghia-giang-16", ten: "Xã Nghĩa Giang" },
+  { id: "xa-tra-giang-17", ten: "Xã Trà Giang" },
+  { id: "xa-nghia-hanh-18", ten: "Xã Nghĩa Hành" },
+  { id: "xa-dinh-cuong-19", ten: "Xã Đình Cương" },
+  { id: "xa-thien-tin-20", ten: "Xã Thiện Tín" },
+  { id: "xa-phuoc-giang-21", ten: "Xã Phước Giang" },
+  { id: "xa-long-phung-22", ten: "Xã Long Phụng" },
+  { id: "xa-mo-cay-23", ten: "Xã Mỏ Cày" },
+  { id: "xa-mo-duc-24", ten: "Xã Mộ Đức" },
+  { id: "xa-lan-phong-25", ten: "Xã Lân Phong" },
+  { id: "xa-tra-bong-26", ten: "Xã Trà Bồng" },
+  { id: "xa-dong-tra-bong-27", ten: "Xã Đông Trà Bồng" },
+  { id: "xa-tay-tra-28", ten: "Xã Tây Trà" },
+  { id: "xa-thanh-bong-29", ten: "Xã Thanh Bồng" },
+  { id: "xa-ca-dam-30", ten: "Xã Cà Đam" },
+  { id: "xa-tay-tra-bong-31", ten: "Xã Tây Trà Bồng" },
+  { id: "xa-son-ha-32", ten: "Xã Sơn Hạ" },
+  { id: "xa-son-linh-33", ten: "Xã Sơn Linh" },
+  { id: "xa-son-ha-34", ten: "Xã Sơn Hà" },
+  { id: "xa-son-thuy-35", ten: "Xã Sơn Thủy" },
+  { id: "xa-son-ky-36", ten: "Xã Sơn Kỳ" },
+  { id: "xa-son-tay-37", ten: "Xã Sơn Tây" },
+  { id: "xa-son-tay-thuong-38", ten: "Xã Sơn Tây Thượng" },
+  { id: "xa-son-tay-ha-39", ten: "Xã Sơn Tây Hạ" },
+  { id: "xa-minh-long-40", ten: "Xã Minh Long" },
+  { id: "xa-son-mai-41", ten: "Xã Sơn Mai" },
+  { id: "xa-ba-vi-42", ten: "Xã Ba Vì" },
+  { id: "xa-ba-to-43", ten: "Xã Ba Tô" },
+  { id: "xa-ba-dinh-44", ten: "Xã Ba Dinh" },
+  { id: "xa-ba-to-45", ten: "Xã Ba Tơ" },
+  { id: "xa-ba-vinh-46", ten: "Xã Ba Vinh" },
+  { id: "xa-ba-dong-47", ten: "Xã Ba Động" },
+  { id: "xa-dang-thuy-tram-48", ten: "Xã Đặng Thùy Trâm" },
+  { id: "xa-ngok-bay-49", ten: "Xã Ngọk Bay" },
+  { id: "xa-ia-chim-50", ten: "Xã Ia Chim" },
+  { id: "xa-dak-ro-wa-51", ten: "Xã Đăk Rơ Wa" },
+  { id: "xa-dak-pxi-52", ten: "Xã Đăk Pxi" },
+  { id: "xa-dak-mar-53", ten: "Xã Đăk Mar" },
+  { id: "xa-dak-ui-54", ten: "Xã Đăk Ui" },
+  { id: "xa-ngok-reo-55", ten: "Xã Ngọk Réo" },
+  { id: "xa-dak-ha-56", ten: "Xã Đăk Hà" },
+  { id: "xa-ngok-tu-57", ten: "Xã Ngọk Tụ" },
+  { id: "xa-dak-to-58", ten: "Xã Đăk Tô" },
+  { id: "xa-kon-dao-59", ten: "Xã Kon Đào" },
+  { id: "xa-dak-sao-60", ten: "Xã Đăk Sao" },
+  { id: "xa-dak-to-kan-61", ten: "Xã Đăk Tờ Kan" },
+  { id: "xa-tu-mo-rong-62", ten: "Xã Tu Mơ Rông" },
+  { id: "xa-mang-ri-63", ten: "Xã Măng Ri" },
+  { id: "xa-bo-y-64", ten: "Xã Bờ Y" },
+  { id: "xa-sa-loong-65", ten: "Xã Sa Loong" },
+  { id: "xa-duc-nong-66", ten: "Xã Dục Nông" },
+  { id: "xa-xop-67", ten: "Xã Xốp" },
+  { id: "xa-ngoc-linh-68", ten: "Xã Ngọc Linh" },
+  { id: "xa-dak-plo-69", ten: "Xã Đăk Plô" },
+  { id: "xa-dak-pek-70", ten: "Xã Đăk Pék" },
+  { id: "xa-dak-mon-71", ten: "Xã Đăk Môn" },
+  { id: "xa-sa-thay-72", ten: "Xã Sa Thầy" },
+  { id: "xa-sa-binh-73", ten: "Xã Sa Bình" },
+  { id: "xa-ya-ly-74", ten: "Xã Ya Ly" },
+  { id: "xa-ia-toi-75", ten: "Xã Ia Tơi" },
+  { id: "xa-dak-koi-76", ten: "Xã Đăk Kôi" },
+  { id: "xa-kon-braih-77", ten: "Xã Kon Braih" },
+  { id: "xa-dak-rve-78", ten: "Xã Đăk Rve" },
+  { id: "xa-mang-den-79", ten: "Xã Măng Đen" },
+  { id: "xa-mang-but-80", ten: "Xã Măng Bút" },
+  { id: "xa-kon-plong-81", ten: "Xã Kon Plông" },
+  { id: "phuong-truong-quang-trong-82", ten: "Phường Trương Quang Trọng" },
+  { id: "phuong-cam-thanh-83", ten: "Phường Cẩm Thành" },
+  { id: "phuong-nghia-lo-84", ten: "Phường Nghĩa Lộ" },
+  { id: "phuong-tra-cau-85", ten: "Phường Trà Câu" },
+  { id: "phuong-duc-pho-86", ten: "Phường Đức Phổ" },
+  { id: "phuong-sa-huynh-87", ten: "Phường Sa Huỳnh" },
+  { id: "phuong-kon-tum-88", ten: "Phường Kon Tum" },
+  { id: "phuong-dak-cam-89", ten: "Phường Đăk Cấm" },
+  { id: "phuong-dak-bla-90", ten: "Phường Đăk Bla" },
+  { id: "dac-khu-ly-son-91", ten: "Đặc khu Lý Sơn" },
+  { id: "xa-dak-long-92", ten: "Xã Đăk Long" },
+  { id: "xa-ba-xa-93", ten: "Xã Ba Xa" },
+  { id: "xa-ro-koi-94", ten: "Xã Rờ Kơi" },
+  { id: "xa-mo-rai-95", ten: "Xã Mô Rai" },
+  { id: "xa-ia-dal-96", ten: "Xã Ia Đal" }
+];
+const CAP_TINH = { id: "cap-tinh", ten: "Cấp tỉnh — tổng hợp toàn tỉnh Quảng Ngãi" };
+const KY_MAC_DINH = "thang-" + (new Date().getMonth()+1); // thang-1..12, ky-12-thang, ky-6-thang, ky-13-thang
+const NAM_MAC_DINH = new Date().getFullYear();
+const CHUONG_TRINH = [
+  { ma: "A", ten: "Chương trình mục tiêu quốc gia phát triển kinh tế - xã hội vùng đồng bào dân tộc thiểu số và miền núi",
+    thanhPhan: [ { ten: "Nội dung thành phần 1/Dự án thành phần 1", tieuDuAn: ["Nội dung/Tiểu dự án 1.1", "Nội dung/Tiểu dự án 1.2"] },
+                  { ten: "Nội dung thành phần 2/Dự án thành phần 2", tieuDuAn: ["Nội dung/Tiểu dự án 2.1"] } ] },
+  { ma: "B", ten: "Chương trình mục tiêu quốc gia xây dựng nông thôn mới",
+    thanhPhan: [ { ten: "Nội dung thành phần 1/Dự án thành phần 1", tieuDuAn: ["Nội dung/Tiểu dự án 1.1"] },
+                  { ten: "Nội dung thành phần 2/Dự án thành phần 2", tieuDuAn: ["Nội dung/Tiểu dự án 2.1"] } ] },
+  { ma: "C", ten: "Chương trình mục tiêu quốc gia giảm nghèo bền vững",
+    thanhPhan: [ { ten: "Nội dung thành phần 1/Dự án thành phần 1", tieuDuAn: ["Nội dung/Tiểu dự án 1.1"] },
+                  { ten: "Nội dung thành phần 2/Dự án thành phần 2", tieuDuAn: ["Nội dung/Tiểu dự án 2.1"] } ] },
+  { ma: "D", ten: "Chương trình mục tiêu quốc gia phát triển văn hóa",
+    thanhPhan: [ { ten: "Nội dung thành phần 1/Dự án thành phần 1", tieuDuAn: ["Nội dung/Tiểu dự án 1.1"] } ] },
+  { ma: "E", ten: "Chương trình mục tiêu quốc gia phòng, chống ma túy",
+    thanhPhan: [ { ten: "Nội dung thành phần 1/Dự án thành phần 1", tieuDuAn: ["Nội dung/Tiểu dự án 1.1"] } ] },
+  { ma: "F", ten: "Chương trình mục tiêu quốc gia xây dựng nông thôn mới, giảm nghèo bền vững và phát triển kinh tế - xã hội vùng đồng bào dân tộc thiểu số và miền núi",
+    thanhPhan: [ { ten: "Nội dung thành phần 1/Dự án thành phần 1", tieuDuAn: ["Nội dung/Tiểu dự án 1.1"] } ] }
+];
+/* ================= HẾT PHẦN CẤU HÌNH ================= */
+
+const $ = id => document.getElementById(id);
+const LS_KEY = "ctmtqg-quang-ngai-tt37-v1";
+const NHAN_MAU = "BẢN MẪU · SỐ GIẢ LẬP · KHÔNG DÙNG GỬI CHÍNH THỨC";
+const DAU_CHO = "【Chờ chốt】 cột 7 biểu 04a (Thông tư in 7=9+11, bản này tính 7=8+11) và danh mục chương trình A–F chưa chính thức";
+const NAM_MIN = 2020, NAM_MAX = 2035;
+/* Tìm đơn vị: ký tự vô hình/trống (lớp Cf, nhóm trống một dòng,
+   specials) thay bằng khoảng trắng trước khi bỏ dấu, nên gõ/dán
+   "Trương<ZWSP>Quang" vẫn khớp "Trương Quang", không dính chữ. */
+const boDau = t => String(t)
+  .replace(/[\p{Cf}\p{Default_Ignorable_Code_Point}\u034F\u17B4\u17B5\u180B-\u180F\u115F\u1160\u3164\uFFA0\u2800\uFFF0-\uFFF8\uFFFC\uFE00-\uFE0F\u{1BCA0}-\u{1BCA3}\u{1D173}-\u{1D182}\u{E0100}-\u{E01EF}\uFDD0-\uFDEF\u{1FFFE}\u{1FFFF}\u{2FFFE}\u{2FFFF}\u{3FFFE}\u{3FFFF}\u{4FFFE}\u{4FFFF}\u{5FFFE}\u{5FFFF}\u{6FFFE}\u{6FFFF}\u{7FFFE}\u{7FFFF}\u{8FFFE}\u{8FFFF}\u{9FFFE}\u{9FFFF}\u{AFFFE}\u{AFFFF}\u{BFFFE}\u{BFFFF}\u{CFFFE}\u{CFFFF}\u{DFFFE}\u{DFFFF}\u{EFFFE}\u{EFFFF}\u{FFFFE}\u{FFFFF}\u{10FFFE}\u{10FFFF}]/gu," ")
+  .normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d").replace(/Đ/g,"D").toLowerCase().replace(/\s+/g," ").trim();
+let duLieuHong = false;
+let me = null;                 // đơn vị đang chọn xem mẫu (không mật khẩu)
+let period = KY_MAC_DINH, year = NAM_MAC_DINH, formId = "04a", showMau01 = false;
+let DB = loadDB();
+
+function periodKey(){ return period + "-" + year; }
+function isMonthly(){ return period.startsWith("thang-") || period === "ky-12-thang"; }
+function monthNo(){ return isMonthly() ? +period.split("-")[1] : null; }
+function formsOfPeriod(){
+  return isMonthly()
+    ? [ {id:"04a",label:"Biểu 04a/CTMTQG-ĐT — vốn đầu tư (hằng tháng)"},
+        {id:"04b",label:"Biểu 04b/CTMTQG-TX — vốn sự nghiệp (hằng tháng)"} ]
+    : [ {id:"04c",label:"Biểu 04c/CTMTQG-ĐT — vốn đầu tư (kỳ " + (period==="ky-6-thang"?"06":"13") + " tháng)"},
+        {id:"04d",label:"Biểu 04d/CTMTQG-TX — vốn sự nghiệp (kỳ " + (period==="ky-6-thang"?"06":"13") + " tháng)"} ];
+}
+function deadlineText(){
+  // Chữ hạn thống nhất với periodMeta bản web (vòng 20 riêng): hạn xã
+  // mang dấu chờ văn bản của tỉnh, không tự đặt ngày; hạn tỉnh gửi Bộ
+  // Tài chính và Kho bạc Nhà nước khu vực gửi Kho bạc Nhà nước, UBND
+  // tỉnh, Sở Tài chính theo Điều 6 Thông tư 37/2025/TT-BTC, đủ ngày/
+  // tháng/năm ở mọi kỳ.
+  const xa = "【Chờ chốt】 Hạn xã nộp tỉnh chờ văn bản của tỉnh: xã, phường nộp về cấp tỉnh theo hạn trong văn bản của tỉnh (sớm hơn hạn tỉnh gửi Bộ Tài chính để tỉnh tổng hợp; Thông tư không quy định hạn cho cấp xã). ";
+  if (period === "ky-6-thang")
+    return xa + "UBND tỉnh gửi Bộ Tài chính trước ngày 15/7/" + year +
+      "; Kho bạc Nhà nước khu vực gửi Kho bạc Nhà nước, UBND tỉnh, Sở Tài chính trước ngày 13/7/" + year +
+      " (Điều 6 Thông tư 37/2025/TT-BTC). Kỳ 06 tháng chi tiết đến nội dung thành phần/dự án thành phần.";
+  if (period === "ky-13-thang")
+    return xa + "UBND tỉnh gửi Bộ Tài chính trước ngày 28/02/" + (year+1) +
+      "; Kho bạc Nhà nước khu vực gửi Kho bạc Nhà nước, UBND tỉnh, Sở Tài chính trước ngày 20/02/" + (year+1) +
+      " (Điều 6 Thông tư 37/2025/TT-BTC). Kỳ 13 tháng chi tiết đến nội dung/tiểu dự án thành phần (chi thường xuyên là chi tiết 12 tháng).";
+  if (period === "ky-12-thang")
+    return xa + "UBND tỉnh gửi Bộ Tài chính báo cáo 12 tháng trước ngày 15/01/" + (year+1) +
+      "; Kho bạc Nhà nước khu vực gửi Kho bạc Nhà nước, UBND tỉnh, Sở Tài chính trước ngày 13/01/" + (year+1) +
+      " (Điều 6 Thông tư 37/2025/TT-BTC). Đây là kỳ 12 tháng, khác báo cáo hằng tháng của tháng 12 (hạn trước ngày 15 tháng 12).";
+  if (monthNo() === 1)
+    return xa + "UBND tỉnh gửi Bộ Tài chính báo cáo hằng tháng tháng 01/" + year +
+      " và báo cáo 12 tháng năm " + (year-1) + " trước ngày 15/01/" + year +
+      "; Kho bạc Nhà nước khu vực gửi Kho bạc Nhà nước, UBND tỉnh, Sở Tài chính trước ngày 13/01/" + year +
+      " (Điều 6 Thông tư 37/2025/TT-BTC). Hằng tháng báo cáo tổng số theo từng Chương trình, theo từng nguồn vốn.";
+  return xa + "UBND tỉnh gửi Bộ Tài chính trước ngày 15/" + monthNo() + "/" + year +
+    "; Kho bạc Nhà nước khu vực gửi Kho bạc Nhà nước, UBND tỉnh, Sở Tài chính trước ngày 13/" + monthNo() + "/" + year +
+    " (Điều 6 Thông tư 37/2025/TT-BTC). Hằng tháng báo cáo tổng số theo từng Chương trình, theo từng nguồn vốn. Riêng tháng 7, ngoài biểu 04a, 04b còn báo cáo kỳ 06 tháng theo biểu 04c, 04d.";
+}
+function periodLocked(){ return !!(DB.locked && DB.locked[periodKey()]); }
+function submittedUnits(){ return DON_VI.filter(u=>statusOf(u.id)==="danop"); }
+function metaOf(unitId){
+  const m = (DB.meta && DB.meta[periodKey()]) || {};
+  return (m[unitId] && typeof m[unitId]==="object") ? m[unitId] : {};
+}
+
+/* ---------- Lưu trữ trong trình duyệt ---------- */
+function validDB(o){ return o && typeof o==="object" && o.data && typeof o.data==="object" && !Array.isArray(o.data); }
+/* Vòng 31 riêng: hạt giống bản cũ ghi cột 15/16 vào biểu 04c (cột
+   15/16 chỉ có ở 04a) nên JSON tự xuất không nhập lại được. Lọc bỏ
+   mọi cột không phải cột nhập tay/ghi chú của biểu khi nạp, lưu và
+   xuất JSON để dữ liệu đã lưu ở máy dùng bản cũ cũng sạch; số,
+   trạng thái và ghi chú thuộc biểu giữ nguyên. Nhập JSON vẫn kiểm
+   chặt như cũ, không nới lỏng. */
+function lamSachCotThua(db){
+  if (!db || typeof db!=="object" || !db.data || typeof db.data!=="object") return db;
+  for (const byUnit of Object.values(db.data)){
+    if (!byUnit || typeof byUnit!=="object") continue;
+    for (const byForm of Object.values(byUnit)){
+      if (!byForm || typeof byForm!=="object") continue;
+      for (const [f,rows] of Object.entries(byForm)){
+        if (!["04a","04b","04c","04d"].includes(f) ||
+            !rows || typeof rows!=="object") continue;
+        const keep = new Set([...inputCols(f), noteCol(f)]);
+        for (const cols of Object.values(rows)){
+          if (!cols || typeof cols!=="object") continue;
+          /* Vòng 32 riêng: khóa bí danh ("04"/"+4"/"4.0"/" 4"/
+             "4e0"/"004", ghi chú "014") quy về đúng số cột nhưng
+             tổng/mặt biểu chỉ đọc khóa chuẩn nên số biến mất lặng;
+             chỉ giữ khóa đúng dạng chuẩn thuộc biểu, bỏ bí danh đã
+             lưu (không chuyển số sang cột chuẩn tránh ghi đè lặng). */
+          for (const c of Object.keys(cols))
+            if (c !== String(+c) || !keep.has(+c)) delete cols[c];
+        }
+      }
+    }
+  }
+  return db;
+}
+function loadDB(){
+  try { const raw = localStorage.getItem(LS_KEY);
+    if (raw){ const o = JSON.parse(raw); if (validDB(o)){ o.status??={}; o.meta??={}; o.locked??={}; o.submittedAt??={}; o.mau01??={}; return lamSachCotThua(o); }
+      duLieuHong = true; localStorage.setItem(LS_KEY+"-hong", raw); }
+  } catch(e){ duLieuHong = true; try{ localStorage.setItem(LS_KEY+"-hong", localStorage.getItem(LS_KEY)||""); }catch(_){} }
+  return seedDB();
+}
+/* Hai thẻ cùng mở: nhớ bản gốc đã nạp/lưu; khi lưu, chỉ áp phần thẻ này
+   vừa đổi lên bản mới nhất trong localStorage, không ghi đè toàn khối. */
+let baseDB = null, baseRaw = null;
+const cloneObj = o => JSON.parse(JSON.stringify(o));
+function applyDiff(base, local, target){
+  if (JSON.stringify(base) === JSON.stringify(local)) return target;
+  const plain = o => o && typeof o==="object" && !Array.isArray(o);
+  if (plain(base) && plain(local) && plain(target)){
+    for (const k of new Set([...Object.keys(base), ...Object.keys(local)])){
+      if (!(k in local)) delete target[k];
+      else target[k] = applyDiff(base[k], local[k], target[k]);
+    }
+    return target;
+  }
+  return cloneObj(local);
+}
+function syncFromStorage(){
+  try { const raw = localStorage.getItem(LS_KEY);
+    if (raw && raw !== baseRaw){ const o = JSON.parse(raw);
+      if (validDB(o)){ o.status??={}; o.meta??={}; o.locked??={}; o.submittedAt??={}; o.mau01??={};
+        DB = lamSachCotThua(o); baseDB = cloneObj(DB); baseRaw = raw; return true; } }
+  } catch(e){}
+  return false;
+}
+function saveDB(){
+  try {
+    const curRaw = localStorage.getItem(LS_KEY);
+    if (curRaw && curRaw !== baseRaw && baseDB){
+      const o = JSON.parse(curRaw);
+      if (validDB(o)){ o.status??={}; o.meta??={}; o.locked??={}; o.submittedAt??={}; o.mau01??={};
+        DB = applyDiff(baseDB, DB, o); }
+    }
+    lamSachCotThua(DB);
+    const raw = JSON.stringify(DB);
+    localStorage.setItem(LS_KEY, raw);
+    baseRaw = raw; baseDB = cloneObj(DB);
+  } catch(e){ alert("Không lưu được số liệu vào trình duyệt máy này (có thể hết dung lượng hoặc trình duyệt chặn lưu). Số vừa sửa CHƯA được lưu — hãy xuất dữ liệu JSON để giữ lại và chỉ mở một thẻ."); }
+}
+/* Số liệu GIẢ LẬP ban đầu để xem/tập nhập mẫu; mọi đơn vị "chưa nhập" nên tổng tỉnh trống. Không nhập số thật vào file này. */
+function seedDB(){
+  const db = { data:{}, status:{}, meta:{}, locked:{}, submittedAt:{}, mau01:{} };
+  const savedPeriod = period;
+  [[KY_MAC_DINH,["04a","04b"]],["ky-6-thang",["04c","04d"]],["ky-13-thang",["04c","04d"]]].forEach(([p,forms])=>{
+    period = p;
+    const pk = p + "-" + NAM_MAC_DINH;
+    db.data[pk] = {}; db.status[pk] = {};
+    DON_VI.forEach((u,i)=>{
+      db.data[pk][u.id] = {};
+      forms.forEach(f=>{
+        db.data[pk][u.id][f] = {};
+        leafRows(f).forEach((r,j)=>{
+          const base = (i+1)*10 + j*3;
+          /* Vòng 31 riêng: cột 15/16 chỉ hạt giống biểu 04a; biểu
+             04c chỉ nhập tay 4,5,6,9,10,12,13. */
+          db.data[pk][u.id][f][r.key] = f==="04a"
+            ? {4:base,5:base*4,6:base*4+5,9:Math.round(base*0.7),10:1,12:Math.round(base*2.2),13:2,15:Math.round(base*0.8),16:Math.round(base*2.6)}
+            : f==="04c"
+            ? {4:base,5:base*4,6:base*4+5,9:Math.round(base*0.7),10:1,12:Math.round(base*2.2),13:2}
+            : {4:base,5:base*3,6:base*3+4,7:Math.round(base*1.4)};
+        });
+      });
+      db.status[pk][u.id] = "chua"; // hạt giống không có đơn vị "đã nộp" sẵn
+    });
+  });
+  period = savedPeriod;
+  return db;
+}
+function cell(unitId, f, rowKey, col){
+  const d = DB.data[periodKey()]?.[unitId]?.[f]?.[rowKey];
+  return d ? d[col] : undefined;
+}
+function setCell(unitId, f, rowKey, col, val){
+  if (periodLocked() || statusOf(unitId)==="danop") return false;
+  const pk = periodKey();
+  DB.data[pk] ??= {}; DB.data[pk][unitId] ??= {}; DB.data[pk][unitId][f] ??= {};
+  DB.data[pk][unitId][f][rowKey] ??= {};
+  if (val === "" || val === null) delete DB.data[pk][unitId][f][rowKey][col];
+  else DB.data[pk][unitId][f][rowKey][col] = val;
+  if (statusOf(unitId) === "chua") setStatus(unitId, "dang");
+  saveDB(); return true;
+}
+function statusOf(unitId){ return DB.status[periodKey()]?.[unitId] || "chua"; }
+function setStatus(unitId, st){
+  DB.status[periodKey()] ??= {}; DB.status[periodKey()][unitId] = st; saveDB();
+}
+const STATUS_LABEL = { chua:"Chưa nhập", dang:"Đang nhập", danop:"Đã nộp" };
+
+/* ---------- Dòng của biểu: đúng kết cấu mẫu Thông tư 37/2025/TT-BTC ----------
+   Hằng tháng: TỔNG SỐ, từng Chương trình, tách vốn ngân sách trung ương/địa phương.
+   Kỳ 06 tháng: chi tiết đến nội dung thành phần/dự án thành phần.
+   Kỳ 13 tháng: chi tiết đến nội dung/tiểu dự án thành phần.            */
+function isDetail(f){ return f === "04c" || f === "04d"; }
+function leafRows(f){
+  const leaves = [];
+  CHUONG_TRINH.forEach((p,pi)=>{
+    const srcs = ["tw","dp"];
+    if (!isDetail(f)) srcs.forEach(s=>leaves.push({key:pi+"|-|-|"+s, prog:pi, comp:-1, sub:-1, src:s}));
+    else p.thanhPhan.forEach((c,ci)=>{
+      if (period === "ky-13-thang")
+        c.tieuDuAn.forEach((t,si)=>srcs.forEach(s=>leaves.push({key:pi+"|"+ci+"|"+si+"|"+s, prog:pi, comp:ci, sub:si, src:s})));
+      else srcs.forEach(s=>leaves.push({key:pi+"|"+ci+"|-|"+s, prog:pi, comp:ci, sub:-1, src:s}));
+    });
+  });
+  return leaves;
+}
+function allRows(f){
+  const leaves = leafRows(f);
+  const keys = pred => leaves.filter(pred).map(l=>l.key);
+  const rows = [];
+  const srcName = s => s==="tw" ? "Vốn ngân sách trung ương" : "Vốn ngân sách địa phương";
+  rows.push({stt:"0", ten:"TỔNG SỐ", cls:"tong", sumKeys:keys(()=>true)});
+  ["tw","dp"].forEach(s=>rows.push({stt:"", ten:srcName(s), cls:"tong", indent:1, sumKeys:keys(l=>l.src===s)}));
+  CHUONG_TRINH.forEach((p,pi)=>{
+    rows.push({stt:p.ma, ten:p.ten, cls:"prog", sumKeys:keys(l=>l.prog===pi)});
+    ["tw","dp"].forEach(s=>{
+      const k = keys(l=>l.prog===pi && l.src===s);
+      rows.push(isDetail(f)
+        ? {stt:"", ten:srcName(s), indent:1, sumKeys:k}
+        : {stt:"", ten:srcName(s), indent:1, leafKey:k[0]});
+    });
+    if (isDetail(f)) p.thanhPhan.forEach((c,ci)=>{
+      rows.push({stt:String(ci+1), ten:c.ten, cls:"prog", indent:1, sumKeys:keys(l=>l.prog===pi&&l.comp===ci)});
+      ["tw","dp"].forEach(s=>{
+        const k = keys(l=>l.prog===pi&&l.comp===ci&&l.src===s);
+        rows.push(period==="ky-13-thang"
+          ? {stt:"", ten:srcName(s), indent:2, sumKeys:k}
+          : {stt:"", ten:srcName(s), indent:2, leafKey:k[0]});
+      });
+      if (period === "ky-13-thang") c.tieuDuAn.forEach((t,si)=>{
+        rows.push({stt:(ci+1)+"."+(si+1), ten:t, cls:"prog", indent:2, sumKeys:keys(l=>l.prog===pi&&l.comp===ci&&l.sub===si)});
+        ["tw","dp"].forEach(s=>{
+          const k = keys(l=>l.prog===pi&&l.comp===ci&&l.sub===si&&l.src===s);
+          rows.push({stt:"", ten:srcName(s), indent:3, leafKey:k[0]});
+        });
+      });
+    });
+  });
+  return rows;
+}
+/* Cột nhập tay của từng biểu; các cột còn lại là công thức của mẫu biểu */
+function inputCols(f){
+  if (f==="04a") return [4,5,6,9,10,12,13,15,16];
+  if (f==="04c") return [4,5,6,9,10,12,13];
+  return [4,5,6,7]; // 04b, 04d
+}
+function noteCol(f){ return f==="04a" ? 17 : (f==="04c" ? 14 : null); }
+function computeRow(vals, f){
+  const v = c => +vals[c] || 0;
+  const has = inputCols(f).some(c=>vals[c]!=="" && vals[c]!==undefined && vals[c]!==null);
+  if (!has){ colList(f).forEach(c=>{ if(!inputCols(f).includes(c) && c!==noteCol(f)) vals[c]=""; }); return vals; }
+  if (f==="04a" || f==="04c"){
+    vals[3] = v(4)+v(6); vals[8] = v(9)+v(10); vals[11] = v(12)+v(13);
+    vals[7] = vals[8]+vals[11];
+    if (f==="04a") vals[14] = v(15)+v(16);
+  } else {
+    vals[3] = v(4)+v(5);
+    vals[8] = vals[3] ? v(7)/vals[3]*100 : ""; // mẫu số 0: để trống, không hiện 0,00% che bất thường
+  }
+  return vals;
+}
+/* Chương trình F là chương trình gộp thay A/B/C: hai phía cùng có số đã nộp
+   là cộng đôi. Chặn khi nộp/nhập JSON; nếu dữ liệu cũ đã lẫn, tổng tỉnh
+   chỉ cộng phía F và cảnh báo, không cộng cả hai. */
+function sideNonZero(unitData, progIdxs){
+  if (!unitData || typeof unitData!=="object") return false;
+  for (const f of Object.keys(unitData)){
+    const rows = unitData[f] || {};
+    for (const k of Object.keys(rows)){
+      if (!progIdxs.includes(+k.split("|")[0])) continue;
+      for (const [c,v] of Object.entries(rows[k]||{}))
+        if (c!=="14" && c!=="17" && v!=="" && v!==undefined && +v!==0) return true;
+    }
+  }
+  return false;
+}
+function submittedSideUnits(pk, data, status){
+  const sub = DON_VI.filter(u=>(status?.[pk]?.[u.id]||"chua")==="danop");
+  return {
+    merged: sub.filter(u=>sideNonZero(data?.[pk]?.[u.id], [5])).map(u=>u.ten),
+    component: sub.filter(u=>sideNonZero(data?.[pk]?.[u.id], [0,1,2])).map(u=>u.ten)
+  };
+}
+function conflictIn(pk, data, status){
+  const s = submittedSideUnits(pk, data, status);
+  return s.merged.length > 0 && s.component.length > 0;
+}
+/* Cặp kỳ ghép chồng phạm vi như bản web: kỳ 06 tháng với tháng 7 cùng năm,
+   kỳ 12 tháng với kỳ 13 tháng cùng năm và tháng 1 năm sau, tháng 1 với
+   kỳ 12 tháng năm trước. Hai phía đối ngược cùng đã nộp ở cặp kỳ thì
+   ghép hồ sơ sẽ cộng trùng số. */
+function pairedPeriodKeys(pk){
+  const m = String(pk).match(/^(thang-(\d+)|ky-(6|12|13)-thang)-(\d{4})$/);
+  if (!m) return [];
+  const y = +m[4];
+  if (m[2] === "7") return ["ky-6-thang-" + y];
+  if (m[2] === "1") return ["ky-12-thang-" + (y-1)];
+  if (m[3] === "6") return ["thang-7-" + y];
+  if (m[3] === "12") return ["ky-13-thang-" + y, "thang-1-" + (y+1)];
+  if (m[3] === "13") return ["ky-12-thang-" + y];
+  return [];
+}
+function periodLabelOf(pk){
+  const m = String(pk).match(/^(thang-(\d+)|ky-(6|12|13)-thang)-(\d{4})$/);
+  if (!m) return pk;
+  if (m[2]) return "tháng " + (+m[2]) + " năm " + m[4];
+  return "kỳ " + (m[3]==="6" ? "06" : m[3]) + " tháng năm " + m[4];
+}
+function pairedConflictsOf(pk, data, status){
+  const a = submittedSideUnits(pk, data, status);
+  const out = [];
+  for (const pair of pairedPeriodKeys(pk)){
+    const b = submittedSideUnits(pair, data, status);
+    if ((a.merged.length && b.component.length) || (a.component.length && b.merged.length))
+      out.push({ pair: pair,
+        merged: [...new Set([...a.merged, ...b.merged])],
+        component: [...new Set([...a.component, ...b.component])],
+        inPeriod: !!(a.merged.length && a.component.length) ||
+                  !!(b.merged.length && b.component.length) });
+  }
+  return out;
+}
+function pairedConflictOf(pk, data, status){
+  return pairedConflictsOf(pk, data, status)[0] || null;
+}
+function provinceConflict(){ return conflictIn(periodKey(), DB.data, DB.status); }
+function pairedProvinceConflict(){ return pairedConflictOf(periodKey(), DB.data, DB.status); }
+function pairedProvinceConflicts(){ return pairedConflictsOf(periodKey(), DB.data, DB.status); }
+/* Câu cảnh báo trùng thống nhất như bản web ở mọi mặt (dòng trạng thái,
+   đầu/ghi chú cuối tờ biểu in màn hình, đầu Mẫu 01, mặt Excel): nêu phía,
+   vai tỉnh nêu tên đơn vị hai phía, vai xã chỉ nêu số đơn vị từng phía
+   (không nêu tên đơn vị khác), phân biệt ba ca cách tính như web v35 —
+   trùng trong kỳ thì tổng kỳ đó chỉ cộng phía chương trình gộp, trùng
+   chéo thuần thì mỗi kỳ giữ số phía của kỳ mình (ghép hồ sơ hai kỳ mới
+   cộng trùng), chồng cả hai thì nêu cả hai mệnh đề — chưa gửi chính
+   thức được khi còn trùng và dấu chờ danh mục trong cùng câu. */
+function sideNamesText(names, anonymous){
+  return anonymous ? names.length + " đơn vị đã nộp" : names.join(", ");
+}
+function conflictTailText(mode){
+  const inPeriodClause = "tổng tỉnh của kỳ trùng trong kỳ đang chỉ cộng " +
+    "phía F (chương trình gộp), không cộng phía A/B/C (chương trình " +
+    "thành phần) để tránh cộng đôi";
+  const pairedClause = "trùng chéo cặp kỳ ghép không làm tổng tỉnh của " +
+    "từng kỳ đổi phía: mỗi kỳ vẫn giữ số phía của kỳ mình (tổng tỉnh " +
+    "từng kỳ cộng phía đã nộp của kỳ đó); ghép hồ sơ hai kỳ sẽ cộng " +
+    "trùng số";
+  const end = "; chưa gửi chính thức được khi còn trùng; cấp tỉnh mở lại " +
+    "phía sai để sửa. 【Chờ chốt】 danh mục chương trình A–F chưa chính thức.";
+  if (mode === "paired") return "Trùng chéo cặp kỳ ghép không làm tổng " +
+    "tỉnh của từng kỳ đổi phía: mỗi kỳ vẫn giữ số phía của kỳ mình " +
+    "(tổng tỉnh từng kỳ cộng phía đã nộp của kỳ đó); ghép hồ sơ hai kỳ " +
+    "sẽ cộng trùng số" + end;
+  if (mode === "both") return "Trùng trong kỳ: " + inPeriodClause +
+    ". Riêng " + pairedClause + end;
+  return "Tổng tỉnh đang chỉ cộng phía F (chương trình gộp), không cộng " +
+    "phía A/B/C (chương trình thành phần) để tránh cộng đôi" + end;
+}
+function inPeriodConflictText(pk, anonymous){
+  const s = submittedSideUnits(pk, DB.data, DB.status);
+  if (!(s.merged.length && s.component.length)) return "";
+  return "Cảnh báo trùng chương trình gộp: trong kỳ " + periodLabelOf(pk) +
+    ": phía F (chương trình gộp) đã nộp: " + sideNamesText(s.merged, anonymous) +
+    "; phía A/B/C (chương trình thành phần) đã nộp: " + sideNamesText(s.component, anonymous) +
+    ". " + conflictTailText("in");
+}
+function conflictSidesText(merged, component, anonymous, seen){
+  if (anonymous)
+    return ": phía F (chương trình gộp) đã nộp: " + merged.length + " đơn vị đã nộp" +
+      "; phía A/B/C (chương trình thành phần) đã nộp: " + component.length + " đơn vị đã nộp";
+  const hadPrior = !!(seen && (seen.merged.size || seen.component.size));
+  const extraM = seen ? merged.filter(n=>!seen.merged.has(n)) : merged;
+  const extraC = seen ? component.filter(n=>!seen.component.has(n)) : component;
+  let sides;
+  if (!hadPrior)
+    sides = ": phía F (chương trình gộp) đã nộp: " + merged.join(", ") +
+      "; phía A/B/C (chương trình thành phần) đã nộp: " + component.join(", ");
+  else if (!extraM.length && !extraC.length)
+    sides = ": danh sách đơn vị phía F (chương trình gộp) và phía A/B/C " +
+      "(chương trình thành phần) như cảnh báo trùng nêu trên (phía F: " +
+      merged.length + " đơn vị đã nộp; phía A/B/C: " + component.length + " đơn vị đã nộp)";
+  else
+    sides = ": ngoài các đơn vị đã nêu ở cảnh báo trùng phía trên, phía F " +
+      "(chương trình gộp) " + (extraM.length ? "còn có: " + extraM.join(", ") : "không thêm đơn vị nào") +
+      "; phía A/B/C (chương trình thành phần) " +
+      (extraC.length ? "còn có: " + extraC.join(", ") : "không thêm đơn vị nào");
+  if (seen){
+    merged.forEach(n=>seen.merged.add(n));
+    component.forEach(n=>seen.component.add(n));
+  }
+  return sides;
+}
+function pairedConflictText(pk, pc, opts){
+  opts = opts || {};
+  let seen = opts.seen || null;
+  if (!seen && opts.baseSides && !opts.anonymous)
+    seen = { merged:new Set(opts.baseSides.merged), component:new Set(opts.baseSides.component) };
+  /* Chồng cả hai = một trong hai kỳ của cặp cũng tự trùng trong kỳ
+     (pc.inPeriod do pairedConflictsOf/validateImport tính trên đúng
+     trạng thái đang xét; thiếu cờ thì tính trên dữ liệu hiện tại). */
+  let both = opts.inPeriod !== undefined ? opts.inPeriod : pc.inPeriod;
+  if (both === undefined){
+    const a = submittedSideUnits(pk, DB.data, DB.status);
+    const b = submittedSideUnits(pc.pair, DB.data, DB.status);
+    both = !!(a.merged.length && a.component.length) ||
+           !!(b.merged.length && b.component.length);
+  }
+  return "Cảnh báo trùng chương trình gộp chéo cặp kỳ ghép " + periodLabelOf(pk) + " / " +
+    periodLabelOf(pc.pair) + conflictSidesText(pc.merged, pc.component, opts.anonymous, seen) +
+    ". " + conflictTailText(both ? "both" : "paired");
+}
+function pairedConflictsText(pk, pcs, opts){
+  return pcs.map(pc=>pairedConflictText(pk, pc, opts)).join(" ");
+}
+/* Trùng chỉ nằm trong kỳ ghép (kỳ đang xem chỉ có chương trình khác/nộp
+   trắng): vẫn cảnh báo ở mọi mặt như bản web, vai xã chỉ số đơn vị từng
+   phía, đủ cách tính tổng tỉnh kỳ ghép/chưa gửi chính thức/dấu chờ. */
+function pairedSelfConflictText(pk, pair, anonymous, seen){
+  const sides = submittedSideUnits(pair, DB.data, DB.status);
+  if (!(sides.merged.length && sides.component.length)) return "";
+  return "Cảnh báo trùng chương trình gộp chỉ ở kỳ ghép " + periodLabelOf(pair) +
+    " (kỳ đang xem " + periodLabelOf(pk) + ")" +
+    conflictSidesText(sides.merged, sides.component, anonymous, seen) +
+    ". Tổng tỉnh kỳ ghép đang chỉ cộng phía F (chương trình gộp), không cộng " +
+    "phía A/B/C (chương trình thành phần) để tránh cộng đôi; chưa gửi chính " +
+    "thức được khi còn trùng; cấp tỉnh mở lại phía sai để sửa. " +
+    "【Chờ chốt】 danh mục chương trình A–F chưa chính thức.";
+}
+/* Toàn bộ cảnh báo trùng của kỳ đang xem (trong kỳ + chéo cặp kỳ ghép +
+   trùng chỉ ở kỳ ghép), khử trùng danh sách tên theo từng phía ở mọi mặt:
+   câu sau chỉ nêu đơn vị còn thêm (đơn vị đổi phía vẫn nêu lại ở phía mới),
+   không lặp danh sách đã nêu. */
+function currentConflictText(anonymous, shortenPaired){
+  const seen = { merged:new Set(), component:new Set() };
+  const parts = [];
+  const inPeriod = inPeriodConflictText(periodKey(), anonymous);
+  if (inPeriod){
+    parts.push(inPeriod);
+    if (!anonymous){
+      const s = submittedSideUnits(periodKey(), DB.data, DB.status);
+      s.merged.forEach(n=>seen.merged.add(n));
+      s.component.forEach(n=>seen.component.add(n));
+    }
+  }
+  for (const pc of pairedProvinceConflicts())
+    parts.push(pairedConflictText(periodKey(), pc, {anonymous: anonymous, seen: seen}));
+  const pairedPairs = new Set(pairedProvinceConflicts().map(pc=>pc.pair));
+  for (const pair of pairedPeriodKeys(periodKey())){
+    if (pairedPairs.has(pair)) continue; // câu chéo/chồng đã nêu đủ
+    const self = pairedSelfConflictText(periodKey(), pair, anonymous, seen);
+    if (self) parts.push(self);
+  }
+  return parts.join(" ");
+}
+function provinceInPeriodConflictText(){
+  return inPeriodConflictText(periodKey(), me.id!==CAP_TINH.id);
+}
+function rowValues(row, f){
+  const vals = {};
+  const units = me.id===CAP_TINH.id ? submittedUnits().map(u=>u.id) : [me.id];
+  let leafKeys = row.leafKey ? [row.leafKey] : (row.sumKeys||[]);
+  if (me.id===CAP_TINH.id && provinceConflict())
+    leafKeys = leafKeys.filter(k=>![0,1,2].includes(+k.split("|")[0]));
+  inputCols(f).forEach(c=>{
+    let s = 0, has = false;
+    units.forEach(u=>leafKeys.forEach(k=>{
+      const x = cell(u,f,k,c); if (x!==undefined && x!==""){ s += +x||0; has = true; }
+    }));
+    vals[c] = has ? s : "";
+  });
+  const nc = noteCol(f);
+  if (nc && row.leafKey){
+    if (me.id!==CAP_TINH.id) vals[nc] = cell(me.id,f,row.leafKey,nc) || "";
+    else vals[nc] = units.map(u=>{ const t=cell(u,f,row.leafKey,nc); return (typeof t==="string" && coNoiDungNhinThay(t)) ? (DON_VI.find(x=>x.id===u).ten+": "+t) : ""; }).filter(Boolean).join("; ");
+  }
+  return computeRow(vals, f);
+}
+const fmt = n => (n===""||n===undefined||n===null) ? "" :
+  Number(n).toLocaleString("vi-VN",{maximumFractionDigits:3});
+const fmtPct = n => (n===""||n===undefined) ? "" :
+  Number(n).toLocaleString("vi-VN",{minimumFractionDigits:2,maximumFractionDigits:2}) + "%";
+/* Bản nháp khi chạm ô: kiểu Việt Nam có dấu ngăn nghìn, giữ đủ độ chính
+   xác (0,0000001 không thành 1e-7), đọc lại bằng parseNum ra đúng số cũ;
+   sửa một chữ số không nhân 1.000 như số thô dấu chấm trước đây. */
+const fmtDraft = n => Number(n).toLocaleString("vi-VN",{maximumFractionDigits:20});
+const TRAN_O_LA = 1000000000; // trần mỗi ô lá như bản web (triệu đồng)
+const esc = s => String(s??"").replace(/[&<>"']/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+/* Kính gửi Mẫu 01 chỉ khoảng trắng/dấu câu/ký tự vô hình/trống (không
+   còn chữ cái Unicode nào sau khi bỏ nhóm vô hình/trống — kể cả ký tự
+   trống dạng chữ U+115F/U+1160/U+3164/U+FFA0) coi như chưa khai, như
+   bản web: tỉnh in mặc định Bộ Tài chính, xã in dòng kính gửi kèm dấu
+   chờ đầu mối, không in kính gửi trống. */
+const coChuCai = s => /\p{L}/u.test(String(s??"")
+  .replace(/[\p{Cf}\p{Default_Ignorable_Code_Point}\u034F\u17B4\u17B5\u180B-\u180F\u115F\u1160\u3164\uFFA0\u2800\uFFF0-\uFFF8\uFFFC\uFE00-\uFE0F\u{1BCA0}-\u{1BCA3}\u{1D173}-\u{1D182}\u{E0100}-\u{E01EF}\uFDD0-\uFDEF\u{1FFFE}\u{1FFFF}\u{2FFFE}\u{2FFFF}\u{3FFFE}\u{3FFFF}\u{4FFFE}\u{4FFFF}\u{5FFFE}\u{5FFFF}\u{6FFFE}\u{6FFFF}\u{7FFFE}\u{7FFFF}\u{8FFFE}\u{8FFFF}\u{9FFFE}\u{9FFFF}\u{AFFFE}\u{AFFFF}\u{BFFFE}\u{BFFFF}\u{CFFFE}\u{CFFFF}\u{DFFFE}\u{DFFFF}\u{EFFFE}\u{EFFFF}\u{FFFFE}\u{FFFFF}\u{10FFFE}\u{10FFFF}]/gu," "));
+/* Xuất .xlsx và mặt in/hiển thị không sửa được: chuẩn hoá CR/CRLF thành
+   LF (ghi chú ngắt dòng bằng CR đơn vẫn đủ dòng khi in) và loại ký tự
+   không hợp lệ trong XML 1.0 (ký tự điều khiển trừ tab/xuống dòng,
+   U+FFFE/U+FFFF, nửa cặp surrogate đứng một mình), DEL/C1
+   U+007F–U+009F và ký tự đảo chữ/điều hướng U+202A–U+202E,
+   U+2066–U+2069 khỏi mọi chữ đưa vào XML/mặt in, để ghi chú/Mẫu 01
+   chứa ký tự điều khiển không làm hỏng file hay đảo ngược chữ in;
+   dữ liệu gốc trong file và nội dung textarea đang nhập không bị sửa. */
+/* U+2028/U+2029 (phân cách dòng/đoạn) chuẩn hoá thành LF ngay ở đây để
+   tính chiều cao/chia hàng ghi chú và mặt in/xuất đủ dòng, không dính
+   chữ; dữ liệu gốc không bị sửa. */
+const chuanHoaXuat = s => String(s??"").replace(/\r\n?/g,"\n").replace(/[\u2028\u2029]/g,"\n");
+/* Ngoài nhóm trên còn loại mọi ký tự định dạng lớp Cf (dấu điều
+   hướng/đảo chữ, word joiner, BOM giữa chữ, soft hyphen, toán tử vô
+   hình U+2061–U+2064, U+180E, thẻ ẩn U+E0001/U+E0020–U+E007F, neo
+   chú thích U+FFF9–U+FFFB, điều khiển tốc ký U+1BCA0–U+1BCA3 và cả
+   nhóm Cf còn lại như U+0600–U+0605/U+06DD/U+070F/U+0890–U+0891/
+   U+08E2/U+110BD/U+110CD/U+13430–U+1343F/U+1D173–U+1D17A — dùng lớp
+   \p{Cf} thay liệt kê từng nhóm để không sót nhóm cùng bản chất),
+   specials trống U+FFF0–U+FFF8/U+FFFC, U+034F, dấu nhạc vô hình
+   U+1D17B–U+1D182 và nhóm trống một dòng của bản web U+17B4/U+17B5,
+   U+180B–U+180F, U+115F/U+1160, U+3164, U+FFA0, U+2800 — thống nhất
+   mặt xuất/in/hiển thị mọi trường, kể cả ghi chú dài (tab/xuống dòng
+   trong ghi chú dài giữ nguyên). Ngoại lệ duy nhất: U+200B và dấu
+   chọn biến thể (emoji kèm U+FE0F) giữ nguyên trong ghi chú dài/
+   textarea như các vòng trước, chỉ xử lý ở trường một dòng (motDong
+   thay bằng khoảng trắng, không xóa dính chữ). */
+/* Vòng 16 riêng: cụm ký tự vô hình/trống/điều khiển (lớp Cf trừ
+   U+200B/U+200D, specials, U+034F, U+1D173–U+1D182, U+1BCA0–U+1BCA3,
+   nhóm trống U+17B4/U+17B5/U+180B–U+180F/U+115F/U+1160/U+3164/
+   U+FFA0/U+2800, điều khiển trừ tab/xuống dòng, DEL/C1, U+FFFE/
+   U+FFFF, nửa cặp surrogate) chen giữa hai chữ thay bằng MỘT khoảng
+   trắng như cleanFaceText bản web, không xóa dính chữ ở ghi chú
+   dài/Mẫu 01 ("Sở<U+2060>Tài" và "Sở<U+0007>Tài" đều in "Sở Tài").
+   U+200B, U+200D nối emoji, dấu chọn biến thể emoji, tab/xuống dòng
+   giữ nguyên; riêng khi U+200B/U+200D/dấu chọn biến thể đứng ngay
+   trước dấu tổ hợp thì bỏ ký tự chen để dấu hợp lại với chữ gốc,
+   rồi bỏ khoảng trắng ngay trước dấu tổ hợp và chuẩn hoá NFC ở
+   cuối mặt dài như bản web ("a<U+200B><dấu huyền>" in "à", ghi chú
+   dạng NFD in NFC). Dữ liệu gốc/textarea đang nhập không bị sửa.
+   Vòng 17 riêng: thêm lớp ký tự vô hình chưa gán mã
+   \p{Default_Ignorable_Code_Point} (vùng thẻ/biến thể chưa gán mã
+   U+E0000/U+E0002–U+E001F/U+E0080–U+E00FF/U+E01F0–U+E0FFF, U+2065…)
+   vào cụm thay một khoảng trắng ở mặt dài (vẫn giữ U+200B/U+200D/
+   dấu chọn biến thể như thiết kế emoji) và vào motDong/coChuCai
+   (kính gửi hiệu lực qua hai hàm đó) để không sót ký tự in trống,
+   không dính chữ, đệm số báo cáo và so kính gửi đúng. Mặt dài bỏ
+   cả cụm liên tiếp U+200B/U+200D/dấu chọn biến thể/khoảng trắng
+   Unicode (NBSP, en-space, ideographic space…) ngay trước dấu tổ
+   hợp rồi NFC ("a<U+200B><U+200B><dấu huyền>", "a<NBSP><dấu huyền>"
+   đều in "à"); emoji nối, tab, xuống dòng giữ nguyên. Vòng 18 riêng: noncharacter U+FDD0–U+FDEF và cuối mọi mặt phẳng (điểm mã & 0xFFFE == 0xFFFE) vào cùng cụm thay một khoảng trắng ở mặt dài, motDong, coChuCai, boDau; motDong chuẩn hoá ASCII toàn khổ U+FF01–U+FF5E về ASCII thường (số báo cáo/kính gửi), ghi chú dài không đổi. */
+const locKyTuXml = s => chuanHoaXuat(s)
+  .replace(/(?:(?![\u200B\u200D\uFE00-\uFE0F\u{E0100}-\u{E01EF}])[\p{Cf}\p{Default_Ignorable_Code_Point}\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F-\u009F\u034F\u17B4\u17B5\u180B-\u180F\u115F\u1160\u3164\uFFA0\u2800\uFFF0-\uFFF8\uFFFC\uFFFE\uFFFF\uD800-\uDFFF\u{1BCA0}-\u{1BCA3}\u{1D173}-\u{1D182}\uFDD0-\uFDEF\u{1FFFE}\u{1FFFF}\u{2FFFE}\u{2FFFF}\u{3FFFE}\u{3FFFF}\u{4FFFE}\u{4FFFF}\u{5FFFE}\u{5FFFF}\u{6FFFE}\u{6FFFF}\u{7FFFE}\u{7FFFF}\u{8FFFE}\u{8FFFF}\u{9FFFE}\u{9FFFF}\u{AFFFE}\u{AFFFF}\u{BFFFE}\u{BFFFF}\u{CFFFE}\u{CFFFF}\u{DFFFE}\u{DFFFF}\u{EFFFE}\u{EFFFF}\u{FFFFE}\u{FFFFF}\u{10FFFE}\u{10FFFF}])+/gu," ")
+  .replace(/[\u200B\u200D\uFE00-\uFE0F\u{E0100}-\u{E01EF}\p{Zs}]+(?=\p{M})/gu,"")
+  .normalize("NFC");
+const escXml = s => esc(locKyTuXml(s));
+/* Trường một dòng khi in/xuất/so lệch (kính gửi, số báo cáo, chân
+   trang, tên đơn vị): ký tự vô hình/trống mọi nhóm trên (lớp Cf kể
+   cả U+200B–U+200D, nhóm trống một dòng, specials, U+034F, dấu chọn
+   biến thể U+FE00–U+FE0F/U+E0100–U+E01EF, ký tự điều khiển trừ
+   tab/xuống dòng, U+FFFE/U+FFFF, nửa cặp surrogate) thay bằng một
+   khoảng trắng TRƯỚC khi qua locKyTuXml, không xóa dính chữ —
+   "Sở<ZWSP>Tài chính" và "Sở<U+2800>Tài chính" đều in "Sở Tài
+   chính", ký tự đứng đầu số báo cáo không làm mất đệm số 0. Sau đó
+   xóa khoảng trắng đứng ngay trước dấu tổ hợp (dấu bị ký tự vô hình
+   chen giữa chữ gốc và dấu, "a<ZWSP><U+0300>" in "à"), chuẩn hoá NFC
+   ở cuối, gộp mọi cụm khoảng trắng Unicode (dấu cách, tab,
+   CR/LF/U+2028/U+2029, NBSP…) thành một khoảng trắng rồi cắt hai
+   đầu. Ghi chú dài/textarea vẫn giữ U+200B, emoji kèm U+FE0F, tab và
+   xuống dòng như thiết kế cũ; dữ liệu gốc không bị sửa. */
+const motDong = s => locKyTuXml(String(s??"").replace(/[\uFF01-\uFF5E]/g,c=>String.fromCharCode(c.charCodeAt(0)-0xFEE0))
+    .replace(/[\p{Cf}\p{Default_Ignorable_Code_Point}\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F-\u009F\u034F\u17B4\u17B5\u180B-\u180F\u115F\u1160\u3164\uFFA0\u2800\uFFF0-\uFFF8\uFFFC\uFFFE\uFFFF\uD800-\uDFFF\uFE00-\uFE0F\u{1BCA0}-\u{1BCA3}\u{1D173}-\u{1D182}\u{E0100}-\u{E01EF}\uFDD0-\uFDEF\u{1FFFE}\u{1FFFF}\u{2FFFE}\u{2FFFF}\u{3FFFE}\u{3FFFF}\u{4FFFE}\u{4FFFF}\u{5FFFE}\u{5FFFF}\u{6FFFE}\u{6FFFF}\u{7FFFE}\u{7FFFF}\u{8FFFE}\u{8FFFF}\u{9FFFE}\u{9FFFF}\u{AFFFE}\u{AFFFF}\u{BFFFE}\u{BFFFF}\u{CFFFE}\u{CFFFF}\u{DFFFE}\u{DFFFF}\u{EFFFE}\u{EFFFF}\u{FFFFE}\u{FFFFF}\u{10FFFE}\u{10FFFF}]/gu," "))
+  .replace(/\s+(?=\p{M})/gu,"").normalize("NFC")
+  .replace(/\s+/g," ").trim();
+/* Vòng 19 riêng: phép xét "còn nội dung nhìn thấy" dùng chung cho mọi
+   chỗ trước đây chỉ trim() — trường chỉ gồm noncharacter (U+FDD0–
+   U+FDEF, cuối mọi mặt phẳng) hay cụm vô hình/trống khác thì mặt in
+   lọc thành khoảng trắng nên coi là trống như kính gửi, không tính
+   "có nội dung" (số báo cáo, mục III/IV Mẫu 01, ghi chú, máy trống
+   khi khôi phục). Qua motDong như mặt in một dòng rồi mới xét rỗng:
+   dấu câu toàn khổ nhìn thấy được (／－ chuẩn hoá thành /-) vẫn là
+   có nội dung, chữ thật kèm noncharacter vẫn có nội dung. */
+const coNoiDungNhinThay = s => motDong(s) !== "";
+/* Vòng 20 riêng: xét dấu cách rời Mc có đứng riêng hay gắn chữ gốc,
+   theo ngữ cảnh trong chuỗi đã qua motDong (khoảng trắng trước dấu đã
+   bị bỏ nên "XÃ ाी" thành "XÃाी"): Mc ở đầu chuỗi/sau khoảng trắng,
+   Mc sau chữ gốc khác khối chữ (chữ Latin + dấu Devanagari/Bengal
+   dựng vòng chấm nền rộng khoảng 5em, đo thật vòng 20) và mọi Mc
+   tiếp nối trong cùng dãy đứng riêng đều là đứng riêng; Mc sau chữ
+   gốc cùng khối chữ (का) là gắn chữ gốc. Dùng cho bề rộng chân
+   trang Excel và ước dòng thân tờ; ca thường không có Mc nên không
+   đổi. Trả hàm xét từng ký tự theo thứ tự, mỗi chuỗi một hàm mới. */
+const taoXetMcDungRieng = () => {
+  let baseCp = -1, dungRieng = false, sauMe = false;
+  return ch => {
+    const cp = ch.codePointAt(0);
+    /* Vòng 22 riêng: dấu bao quanh Me (kể cả keycap U+20E3) và Mn
+       ngay sau Me in thật rộng như Mc đứng riêng (~5em, vòng bao vẽ
+       đè ngược chữ trước) — tính rộng như Mc đứng riêng ở chân
+       trang/thân tờ, không tính 1,35em/0 như trước (tên Me+Mn sau
+       chữ số lặp đè chữ thân tờ và đè nhãn chân trang). */
+    if (/\p{Me}/u.test(ch)){ dungRieng = true; sauMe = true; return true; }
+    if (/\p{Mc}/u.test(ch)){
+      if (baseCp < 0 || dungRieng || (cp >> 7) !== (baseCp >> 7)) dungRieng = true;
+      sauMe = false;
+      return dungRieng;
+    }
+    if (/\p{Mn}/u.test(ch)) return sauMe;
+    if (/\s/u.test(ch)){ baseCp = -1; dungRieng = false; sauMe = false; }
+    else if (!/\p{M}/u.test(ch)){ baseCp = cp; dungRieng = false; sauMe = false; }
+    return false;
+  };
+};
+/* Đệm số 0 đầu số báo cáo một chữ số (7/BC-UBND in 07/BC-UBND) ở dòng
+   kèm theo biểu và file xuất; ký tự vô hình/đảo chữ đứng đầu bị bộ lọc
+   một dòng loại trước khi đệm nên có/không dấu ẩn vẫn in một cách,
+   và bỏ khoảng trắng ngay trước/sau dấu / để mọi cách dán
+   (6 /BC-UBND, 6<NBSP>/BC-UBND, 6<ngắt dòng>/ BC-UBND) đều in
+   06/BC-UBND, tìm nguyên văn khớp. Số đã đệm (07) và số từ hai chữ
+   số giữ nguyên; dữ liệu gốc không bị sửa. */
+const demSoBaoCao = s => { const t = motDong(s).replace(/\s*\/\s*/g,"/");
+  return t.replace(/^(\d)(?=\D|$)/,"0$1"); };
+/* Ngày báo cáo phải là ngày lịch thật dạng YYYY-MM-DD (30/02, 31/04,
+   29/02 năm không nhuận không tồn tại) với năm trong khoảng
+   1900–2100 (năm 0000 và năm ngoài khoảng không phải ngày báo cáo):
+   cắt khoảng trắng hai đầu trước khi xét như bản web, nhập JSON/lưu
+   tay kiểm bằng hàm này và từ chối cả file/cảnh báo không lưu rõ lý
+   do, mặt in/xuất phòng thủ in dấu … thay vì "năm 0" hay để new Date
+   tràn sang ngày khác; ngày hợp lệ (kể cả 29/02 năm nhuận) giữ
+   nguyên cách in. */
+const ngayBaoCaoHopLe = s => {
+  const m = String(s??"").trim().match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if (!m) return false;
+  const y=+m[1], mo=+m[2], d=+m[3];
+  if (y<1900||y>2100||mo<1||mo>12||d<1) return false;
+  const nhuan = (y%4===0&&y%100!==0)||y%400===0;
+  return d <= [31,nhuan?29:28,31,30,31,30,31,31,30,31,30,31][mo-1];
+};
+const ngayBaoCaoTxt = s => { const t = String(s??"").trim();
+  return ngayBaoCaoHopLe(t)
+    ? ("ngày " + t.slice(8,10) + " tháng " + t.slice(5,7) + " năm " + (+t.slice(0,4)))
+    : ("ngày … tháng … năm " + year); };
+
+/* Cảnh báo kính gửi Mẫu 01 (chỉ cảnh báo/xác nhận, không chặn cứng,
+   không tự đồng bộ hay ghi đè dữ liệu kỳ kia): phía xã kính gửi trống/
+   không có chữ cái thì cảnh báo thiếu (đầu mối cấp xã chờ văn bản của
+   tỉnh); hai kỳ tháng 7 (tháng 7 và kỳ 06 tháng cùng năm) kính gửi hiệu
+   lực lệch nhau thì cảnh báo lệch để đối chiếu, cách ghép tháng 7 chờ
+   chốt. Phía tỉnh không cảnh báo thiếu vì mặt văn bản mặc định Bộ Tài
+   chính; kính gửi tỉnh trống coi như Bộ Tài chính khi so lệch. */
+/* Hàm dùng chung chuẩn hoá kính gửi hiệu lực KHI SO LỆCH (phía xã,
+   trạng thái tỉnh, hộp khóa kỳ, validateImport đều qua hai hàm dưới):
+   dùng chung motDong() của mặt in một dòng — gộp mọi cụm khoảng trắng
+   Unicode (nhiều dấu cách, tab, CR/LF/U+2028, NBSP) thành một khoảng
+   trắng, thay ký tự vô hình/trống mọi nhóm (lớp Cf, nhóm trống một
+   dòng, specials, U+1BCA0–U+1BCA3, dấu chọn biến thể) bằng khoảng
+   trắng không dính chữ, chuẩn hoá NFC ở cuối — nên cặp tháng 7/kỳ 06
+   chỉ khác khoảng trắng nội bộ/CR/tab/U+2028/NBSP/ký tự vô hình/trống
+   hoặc một bên NFC một bên NFD, in ra giống hệt, không báo lệch
+   oan; lệch chữ thật vẫn báo đủ. Chỉ chuẩn hoá khi so, không sửa dữ
+   liệu gốc/textarea/JSON. Xét thiếu giữ quy tắc chữ cái. */
+/* Vòng 20 riêng: so lệch kính gửi tháng 7 xét nội dung nhìn thấy
+   (coChuCai + motDong) thay trim() — kính gửi chỉ noncharacter/cụm
+   vô hình coi như trống như mặt in, không báo lệch oan với kỳ trống;
+   dấu câu toàn khổ không có chữ cái vẫn coi chưa khai như cũ. */
+const chuanHoaSoKinhGui = s => motDong(s);
+/* Vòng 23 riêng: kính gửi xã trống/không chữ cái quy thành đúng dòng
+   chờ mặt in khi SO LỆCH (như client web v41) — kỳ ghép ghi thẳng dòng
+   chờ (kể cả viết khác cách tương đương qua motDong) không còn báo
+   lệch oan. Cảnh báo THIẾU xét chữ cái riêng (kinhGuiThieu/
+   kinhGuiThieuTrong), không dùng giá trị hiệu lực nữa nên kỳ trống
+   vẫn cảnh báo thiếu như cũ; lệch thật vẫn báo. */
+const KINH_GUI_CHO_XA = "【Chờ chốt】 đầu mối nhận báo cáo cấp xã chờ văn bản của tỉnh — để trống, không tự đặt đầu mối";
+function kinhGuiHieuLuc(pk, unitId){
+  const raw = String(DB.mau01?.[pk]?.[unitId]?.kinhGui ?? "");
+  if (coChuCai(raw)) return chuanHoaSoKinhGui(raw);
+  return unitId===CAP_TINH.id ? "Bộ Tài chính" : chuanHoaSoKinhGui(KINH_GUI_CHO_XA);
+}
+function kinhGuiThieu(pk, unitId){
+  return !coChuCai(String(DB.mau01?.[pk]?.[unitId]?.kinhGui ?? ""));
+}
+function kinhGuiWarnText(){
+  if (!me) return "";
+  const pk = periodKey(), parts = [];
+  if (me.id!==CAP_TINH.id && kinhGuiThieu(pk, me.id))
+    parts.push("Cảnh báo: Mẫu số 01/TTKHN còn thiếu kính gửi — đầu mối nhận báo cáo cấp xã chờ văn bản của tỉnh, để trống không tự đặt đầu mối; bổ sung khi có văn bản của tỉnh.");
+  const pair = pk==="thang-7-" + year ? "ky-6-thang-" + year
+    : pk==="ky-6-thang-" + year ? "thang-7-" + year : null;
+  if (pair && kinhGuiHieuLuc(pk, me.id) !== kinhGuiHieuLuc(pair, me.id))
+    parts.push("Cảnh báo: kính gửi Mẫu số 01/TTKHN của " + periodLabelOf(pk) + " và " + periodLabelOf(pair) +
+      " đang lệch nhau — đối chiếu hai văn bản tháng 7 trước khi nộp/in; file không tự đồng bộ hay ghi đè kính gửi kỳ kia (cách ghép tháng 7 chờ chốt).");
+  return parts.join(" ");
+}
+/* Vai tỉnh cũng được cảnh báo xã thiếu/lệch kính gửi (chỉ cảnh báo,
+   không chặn cứng, không nêu nội dung kính gửi của đơn vị nào, không tự
+   đồng bộ/ghi đè): xét xã đã nộp kỳ đang xem và xã đã soạn Mẫu 01 ở kỳ
+   đang xem/kỳ ghép tháng 7 — xã chưa nhập gì không bị nhắc oan. Dùng ở
+   dòng trạng thái tỉnh (sau nhập JSON/khôi phục localStorage/mở lại
+   file đều qua refresh) và hộp xác nhận khóa kỳ. */
+function kinhGuiPairOf(pk){
+  const m = String(pk).match(/^(thang-7|ky-6-thang)-(\d{4})$/);
+  return m ? (m[1]==="thang-7" ? "ky-6-thang-" : "thang-7-") + m[2] : null;
+}
+function kinhGuiHieuLucTrong(mau01, pk, unitId){
+  const raw = String(mau01?.[pk]?.[unitId]?.kinhGui ?? "");
+  if (coChuCai(raw)) return chuanHoaSoKinhGui(raw);
+  return unitId===CAP_TINH.id ? "Bộ Tài chính" : chuanHoaSoKinhGui(KINH_GUI_CHO_XA);
+}
+function kinhGuiThieuTrong(mau01, pk, unitId){
+  return !coChuCai(String(mau01?.[pk]?.[unitId]?.kinhGui ?? ""));
+}
+function mau01CoNoiDung(mau01, pk, unitId){
+  const d = mau01?.[pk]?.[unitId];
+  return !!d && typeof d==="object" &&
+    Object.values(d).some(v=>typeof v==="string" && coNoiDungNhinThay(v));
+}
+function tenDonViNgan(names){
+  return names.slice(0,3).join(", ") +
+    (names.length>3 ? " và " + (names.length-3) + " đơn vị nữa" : "");
+}
+function provinceKinhGuiWarnText(pk, withNames){
+  pk = pk || periodKey();
+  const pair = kinhGuiPairOf(pk);
+  const thieu = [], lech = [];
+  for (const u of DON_VI){
+    const daNop = (DB.status[pk]?.[u.id]||"chua")==="danop";
+    if (!daNop && !mau01CoNoiDung(DB.mau01, pk, u.id) &&
+        !(pair && mau01CoNoiDung(DB.mau01, pair, u.id))) continue;
+    if (kinhGuiThieuTrong(DB.mau01, pk, u.id)) thieu.push(u.ten);
+    if (pair && kinhGuiHieuLucTrong(DB.mau01, pk, u.id) !==
+                kinhGuiHieuLucTrong(DB.mau01, pair, u.id)) lech.push(u.ten);
+  }
+  const parts = [];
+  /* Dòng trạng thái chỉ tóm tắt số lượng (không lặp tên đã nêu ở cảnh
+     báo trùng); hộp khóa kỳ nêu thêm tên vài đơn vị đầu. */
+  if (thieu.length)
+    parts.push("Cảnh báo kính gửi: " + thieu.length + " xã, phường" +
+      (withNames ? " (" + tenDonViNgan(thieu) + ")" : "") +
+      " Mẫu số 01/TTKHN kỳ " + periodLabelOf(pk) +
+      " còn thiếu kính gửi (đầu mối cấp xã chờ văn bản của tỉnh).");
+  if (lech.length)
+    parts.push("Cảnh báo kính gửi: " + lech.length + " xã, phường" +
+      (withNames ? " (" + tenDonViNgan(lech) + ")" : "") +
+      " kính gửi Mẫu số 01/TTKHN của " +
+      periodLabelOf(pk) + " và " + periodLabelOf(pair) +
+      " đang lệch nhau — đối chiếu hai văn bản tháng 7 (cách ghép tháng 7 chờ chốt).");
+  return parts.join(" ");
+}
+
+/* ---------- Đầu biểu đúng mẫu Thông tư 37/2025/TT-BTC ---------- */
+function formTitle(f){
+  const kyTxt = period==="ky-12-thang" ? "12 THÁNG" : ("THÁNG " + monthNo());
+  if (f==="04a") return "BÁO CÁO KẾT QUẢ GIẢI NGÂN VỐN ĐẦU TƯ CÔNG CHƯƠNG TRÌNH MỤC TIÊU QUỐC GIA KẾ HOẠCH NĂM " + year + " - " + kyTxt;
+  if (f==="04b") return "BÁO CÁO TÌNH HÌNH GIẢI NGÂN VỐN SỰ NGHIỆP CHƯƠNG TRÌNH MỤC TIÊU QUỐC GIA KẾ HOẠCH NĂM " + year + " - " + kyTxt;
+  const ky = period==="ky-6-thang" ? "06" : "13";
+  if (f==="04c") return "BÁO CÁO KẾT QUẢ GIẢI NGÂN VỐN ĐẦU TƯ CÔNG CHƯƠNG TRÌNH MỤC TIÊU QUỐC GIA KẾ HOẠCH NĂM " + year + " - KỲ " + ky + " THÁNG";
+  return "BÁO CÁO TÌNH HÌNH GIẢI NGÂN VỐN SỰ NGHIỆP CHƯƠNG TRÌNH MỤC TIÊU QUỐC GIA NĂM " + year + " - KỲ " + ky + " THÁNG";
+}
+function headerDT(f){
+  const monthly = f==="04a";
+  const m = monthNo() || 12;
+  const lastDay = (mm,yy)=>new Date(yy,mm,0).getDate();
+  const prevTxt = period==="ky-12-thang" ? "30 tháng 11 năm " + year
+    : (m===1 ? "31 tháng 12 năm " + (year-1) : lastDay(m-1,year) + " tháng " + (m-1) + " năm " + year);
+  const curTxt = lastDay(m,year) + " tháng " + m + " năm " + year;
+  const endTxt = monthly ? "đến hết ngày " + prevTxt
+    : "đến hết ngày " + (period==="ky-6-thang" ? "30 tháng 6" : "31 tháng 01") + " năm " + (period==="ky-6-thang" ? year : year+1);
+  let h = "<thead><tr>" +
+    "<th rowspan='4'>STT</th><th rowspan='4'>Nội dung</th>" +
+    "<th colspan='4'>Vốn kế hoạch" + (monthly ? " năm " + year : "") + "</th>" +
+    "<th colspan='7'>Lũy kế giải ngân từ ngày 01 tháng 01 năm " + year + " " + endTxt + "</th>" +
+    (monthly ? "<th colspan='3'>Ước lũy kế giải ngân từ ngày 01 tháng 01 năm " + year + " đến hết ngày " + curTxt + "</th>" : "") +
+    "<th rowspan='4'>Ghi chú</th></tr>";
+  h += "<tr><th rowspan='3'>Tổng số</th><th rowspan='3'>Vốn kế hoạch năm trước được kéo dài (nếu có)</th>" +
+    "<th colspan='2'>Vốn kế hoạch giao trong năm" + (monthly ? " " + year : "") + "</th>" +
+    "<th rowspan='3'>Tổng số</th><th colspan='3'>Giải ngân kế hoạch kéo dài</th><th colspan='3'>Giải ngân kế hoạch năm</th>" +
+    (monthly ? "<th rowspan='3'>Tổng số</th><th rowspan='3'>Giải ngân kế hoạch kéo dài</th><th rowspan='3'>Giải ngân kế hoạch năm</th>" : "") + "</tr>";
+  h += "<tr><th rowspan='2'>Kế hoạch TTgCP giao</th><th rowspan='2'>Kế hoạch Bộ, ngành, địa phương triển khai</th>" +
+    "<th rowspan='2'>Tổng số</th><th colspan='2'>Trong đó</th><th rowspan='2'>Tổng số</th><th colspan='2'>Trong đó</th></tr>";
+  h += "<tr><th>Thanh toán khối lượng hoàn thành</th><th>Vốn tạm ứng theo chế độ chưa thu hồi</th>" +
+    "<th>Thanh toán khối lượng hoàn thành</th><th>Vốn tạm ứng theo chế độ chưa thu hồi</th></tr>";
+  const cols = monthly
+    ? ["1","2","3 = 4 + 6","4","5","6","7 = 8 + 11","8 = 9 + 10","9","10","11 = 12 + 13","12","13","14 = 15 + 16","15","16","17"]
+    : ["1","2","3 = 4 + 6","4","5","6","7 = 8 + 11","8 = 9 + 10","9","10","11 = 12 + 13","12","13","14"];
+  h += "<tr>" + cols.map(c=>"<th>"+c+"</th>").join("") + "</tr></thead>";
+  return h;
+}
+function headerTX(f){
+  const m = monthNo() || 12;
+  const lastDay = (mm,yy)=>new Date(yy,mm,0).getDate();
+  const prevTxt = period==="ky-12-thang" ? "30/11/" + year
+    : (m===1 ? "31/12/" + (year-1) : lastDay(m-1,year) + "/" + (m-1) + "/" + year);
+  const endTxt = f==="04b" ? "đến hết ngày " + prevTxt
+    : "đến hết ngày " + (period==="ky-6-thang" ? "30/6/" + year : "31/12/" + year);
+  let h = "<thead><tr><th rowspan='4'>STT</th><th rowspan='4'>Nội dung</th>" +
+    "<th colspan='4'>Dự toán năm " + year + "</th>" +
+    "<th colspan='2'>Lũy kế giải ngân (Từ 01/01/" + year + " " + endTxt + ")</th></tr>";
+  h += "<tr><th rowspan='3'>Tổng dự toán sử dụng trong năm</th><th colspan='3'>Trong đó</th>" +
+    "<th rowspan='3'>Tổng số</th><th rowspan='3'>Tỷ lệ (%)</th></tr>";
+  h += "<tr><th rowspan='2'>Dự toán năm trước chuyển sang" + (f==="04d" ? " (nếu có)" : "") + "</th>" +
+    "<th colspan='2'>Dự toán giao trong năm</th></tr>";
+  h += "<tr><th>TTg giao</th><th>Bộ, cơ quan trung ương, địa phương triển khai chi tiết</th></tr>";
+  h += "<tr>" + ["1","2","3 = 4 + 5","4","5","6","7","8 = 7/3"].map(c=>"<th>"+c+"</th>").join("") + "</tr></thead>";
+  return h;
+}
+function colList(f){
+  if (f==="04a") return [3,4,5,6,7,8,9,10,11,12,13,14,15,16,17];
+  if (f==="04c") return [3,4,5,6,7,8,9,10,11,12,13,14];
+  return [3,4,5,6,7,8];
+}
+function renderForm(forExport){
+  const f = formId, editable = !forExport && me.id!==CAP_TINH.id && statusOf(me.id)!=="danop" && !periodLocked();
+  const unitName = motDong(me.id===CAP_TINH.id ? "ỦY BAN NHÂN DÂN TỈNH QUẢNG NGÃI" : ("ỦY BAN NHÂN DÂN " + me.ten.replace(/\s*\(.*\)$/,"")).toUpperCase());
+  const meta = metaOf(me.id);
+  const dateTxt = ngayBaoCaoTxt(meta.reportDate);
+  const conflictWarn = currentConflictText(me.id!==CAP_TINH.id);
+  let h = "<div class='formsheet'><div class='samplelabel'>" + NHAN_MAU + " — " + DAU_CHO + "</div>" +
+    (conflictWarn ? "<div class='samplelabel'>" + esc(conflictWarn) + "</div>" : "") +
+    "<div class='formhead'>" +
+    "<div class='unit'>" + escXml(unitName) + "</div>" +
+    "<div class='bieu'>Biểu số " + f + "/CTMTQG-" + (f==="04a"||f==="04c" ? "ĐT" : "TX") + "</div></div>" +
+    "<div class='formtitle'>" + esc(formTitle(f)) + "</div>" +
+    "<div class='formsub'>(Kèm theo báo cáo số " + esc(demSoBaoCao(meta.reportNo) || "…") + " " + dateTxt + " của " + escXml(unitName) + ")</div>" +
+    "<div class='formunit'>" + ((f==="04c"||f==="04d") ? "Đơn vị: Triệu đồng" : "Đơn vị tính: Triệu đồng") + "</div>" +
+    "<table class='bieu'>" + ((f==="04a"||f==="04c") ? headerDT(f) : headerTX(f)) + "<tbody>";
+  const inputs = inputCols(f), nc = noteCol(f);
+  allRows(f).forEach((row,ri)=>{
+    const vals = rowValues(row, f);
+    h += "<tr class='" + (row.cls||"") + "'><td class='ctr'>" + esc(row.stt) + "</td>" +
+      "<td style='padding-left:" + (6 + (row.indent||0)*18) + "px'>" + escXml(row.ten) + "</td>";
+    colList(f).forEach(c=>{
+      if (c === nc){
+        /* Ghi chú sửa được là textarea giữ nguyên văn nhiều dòng (nội dung
+           đã esc ở thân thẻ, không ở thuộc tính value; thêm một dấu xuống
+           dòng đệm khi ghi chú bắt đầu bằng dòng trống vì trình duyệt bỏ
+           dấu xuống dòng đầu tiên sau thẻ mở textarea). Trần 500 ký tự. */
+        const noteTxt = String(vals[c]||"");
+        h += editable && row.leafKey
+          ? "<td><textarea class='notein' data-row='" + row.leafKey + "' data-col='" + c +
+            "' rows='" + Math.min(10, Math.max(2, chuanHoaXuat(noteTxt).split("\n").length)) + "' maxlength='500'>" +
+            (/^[\r\n]/.test(noteTxt) ? "\n" : "") + esc(noteTxt) + "</textarea>" +
+            "<div class='printcopy' aria-hidden='true'>" + escXml(noteTxt) + "</div></td>"
+          : "<td class='notecell'>" + escXml(noteTxt) + "</td>";
+      } else if (editable && row.leafKey && inputs.includes(c)){
+        h += "<td class='num'><input inputmode='decimal' data-row='" + row.leafKey + "' data-col='" + c +
+             "' value='" + fmt(vals[c]) + "'></td>";
+      } else {
+        const isCalc = !inputs.includes(c);
+        const warnPct = (f==="04b"||f==="04d") && c===8 && vals[c]==="" && (+vals[7]||0)>0;
+        const txt = warnPct ? "—" : ((f==="04b"||f==="04d") && c===8 ? fmtPct(vals[c]) : fmt(vals[c]));
+        h += "<td class='num valcell" + (isCalc ? " calc" : "") + (warnPct ? " warn" : "") +
+             "' data-r='" + ri + "' data-c='" + c + "'" + (warnPct ? " title='Có giải ngân nhưng tổng dự toán bằng 0 — kiểm tra lại số nhập'" : "") + ">" + txt + "</td>";
+      }
+    });
+    h += "</tr>";
+  });
+  h += "</tbody></table>";
+  const detailNote = isDetail(f)
+    ? "Kỳ 06 tháng báo cáo chi tiết đến nội dung thành phần/dự án thành phần của từng Chương trình; Kỳ 13 tháng báo cáo chi tiết đến từng nội dung/tiểu dự án thành phần của từng Chương trình.<br>"
+    : "";
+  h += "<div class='formfoot'><div><strong>Ghi chú:</strong> " + detailNote +
+    "Thứ tự Chương trình mục tiêu quốc gia sắp xếp theo thứ tự thời gian ban hành Nghị quyết của Quốc hội phê duyệt chủ trương đầu tư Chương trình trong từng giai đoạn." +
+    (conflictWarn ? "<br>" + esc(conflictWarn) : "") + "</div>" +
+    (me.id===CAP_TINH.id
+      ? "<div class='sign'><div class='t'>Giám đốc Sở Tài chính</div><div><em>(Ký, đóng dấu, ghi rõ họ tên)</em></div><div class='space'></div></div>" +
+        "<div class='sign'><div class='t'>Kho bạc Nhà nước khu vực</div><div><em>(Ký, đóng dấu, ghi rõ họ tên)</em></div><div class='space'></div></div>"
+      : "<div class='sign'><div class='t'>Thủ trưởng cơ quan tài chính/Kho bạc Nhà nước</div>" +
+        "<div><em>(Ký, đóng dấu, ghi rõ họ tên)</em></div><div class='space'></div></div>") + "</div></div>";
+  return h;
+}
+
+
+/* ---------- Đề cương Mẫu số 01/TTKHN (Thông tư 37/2025/TT-BTC) ---------- */
+function mau01Data(unitId){
+  DB.mau01 ??= {}; DB.mau01[periodKey()] ??= {}; DB.mau01[periodKey()][unitId] ??= {};
+  return DB.mau01[periodKey()][unitId];
+}
+function renderMau01(){
+  const d = mau01Data(me.id), meta = metaOf(me.id);
+  const ro = me.id===CAP_TINH.id || statusOf(me.id)==="danop" || periodLocked();
+  /* Đệm một dấu xuống dòng khi nội dung bắt đầu bằng dòng trống, như ô
+     ghi chú: trình duyệt bỏ dấu xuống dòng đầu tiên sau thẻ mở textarea,
+     không đệm thì vẽ lại cắt mất một dòng trống đầu. */
+  const ta = (k,label)=>{ const goc = String(d[k]||"");
+    /* Textarea đang nhập giữ nguyên văn; mặt chỉ đọc/in lọc ký tự điều
+       khiển/đảo chữ như mặt xuất, dữ liệu gốc không bị sửa. */
+    const v = ro ? locKyTuXml(goc) : goc;
+    /* In khi đang sửa được dùng bản sao chỉ-in đã lọc cạnh textarea
+       (kính gửi gộp một dòng), textarea trên màn hình giữ nguyên văn. */
+    const banIn = k==="kinhGui" ? motDong(goc).trim() : locKyTuXml(goc);
+    return "<label style='display:block;font-weight:bold;margin:12px 0 4px'>" + label + "</label>" +
+    "<textarea data-mau01='" + k + "' rows='4' style='width:100%;padding:8px' " + (ro?"readonly":"") + ">" +
+    (/^[\r\n]/.test(v) ? "\n" : "") + esc(v) + "</textarea>" +
+    "<div class='printcopy mau01print' aria-hidden='true'>" + esc(banIn) + "</div>"; };
+  const unitName = motDong(me.id===CAP_TINH.id ? "ỦY BAN NHÂN DÂN TỈNH QUẢNG NGÃI" : ("ỦY BAN NHÂN DÂN " + me.ten).toUpperCase());
+  /* Vòng 20 riêng: kính gửi/nơi nhận chỉ noncharacter/cụm vô hình
+     in dòng mặc định như trống (xét nội dung nhìn thấy/chữ cái thay
+     truthiness/trim); nơi nhận dấu câu toàn khổ vẫn là nội dung in
+     nguyên văn, kính gửi không chữ cái vẫn mặc định như cũ. */
+  const kinhGuiRaw = String(d.kinhGui || "");
+  const kinhGuiTxt = coChuCai(kinhGuiRaw) ? esc(motDong(kinhGuiRaw))
+    : (me.id===CAP_TINH.id ? "Bộ Tài chính"
+       : KINH_GUI_CHO_XA);
+  const conflictWarn = currentConflictText(me.id!==CAP_TINH.id);
+  return "<div class='formsheet mau01sheet'><div class='samplelabel'>" + NHAN_MAU + " — Mẫu 01 trong file này chỉ là khung soạn tay, chưa tự lấy số biểu và thiếu khối đầu thể thức (tên cơ quan đối diện quốc hiệu, dòng Số–địa danh) nên cấm in để gửi chính thức. " + DAU_CHO + "</div>" +
+    (conflictWarn ? "<div class='samplelabel'>" + esc(conflictWarn) + "</div>" : "") +
+    (kinhGuiWarnText() ? "<div class='samplelabel noprint'>" + esc(kinhGuiWarnText()) + "</div>" : "") +
+    "<div style='text-align:center;font-weight:bold'>CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM<br>Độc lập - Tự do - Hạnh phúc</div>" +
+    "<div class='formhead' style='margin-top:12px'><div class='unit'>" + escXml(unitName) + "</div>" +
+    "<div class='bieu'>Mẫu số 01/TTKHN</div></div>" +
+    "<div class='formtitle'>BÁO CÁO TÌNH HÌNH THỰC HIỆN KẾ HOẠCH ĐẦU TƯ CÔNG VÀ CHƯƠNG TRÌNH MỤC TIÊU QUỐC GIA</div>" +
+    "<p>Kính gửi: " + kinhGuiTxt + "</p>" +
+    (ro && me.id===CAP_TINH.id ? "<p class='small noprint'>Cấp tỉnh xem tại đây; nội dung báo cáo của tỉnh do cấp tỉnh soạn trên tài khoản cấp tỉnh ở bản dùng thật. Các xã, phường soạn phần của đơn vị mình.</p>" : "") +
+    ta("kinhGui", me.id===CAP_TINH.id ? "Kính gửi" : "Kính gửi (【Chờ chốt】 đầu mối cấp xã chờ văn bản của tỉnh; để trống nếu chưa có văn bản, không tự đặt)") +
+    "<h3>I. Đầu tư công</h3>" + ta("i1","1. Kế hoạch năm") +
+    ta("i21","2. Vốn ứng trước — 2.1") + ta("i22","2. Vốn ứng trước — 2.2") +
+    "<h3>II. Chuyên đề Chương trình mục tiêu quốc gia</h3>" +
+    ta("ii1","1. Vốn đầu tư (kèm Biểu 04a/04c)") + ta("ii2","2. Chi thường xuyên (kèm Biểu 04b/04d)") +
+    "<h3>III. Nhận xét, đánh giá</h3>" + ta("iii","Nhận xét, đánh giá") +
+    "<h3>IV. Giải pháp và kiến nghị</h3>" + ta("iv","Giải pháp và kiến nghị") +
+    "<div class='formfoot'><div><strong>Nơi nhận:</strong><br>" + escXml(coNoiDungNhinThay(d.noiNhan) ? d.noiNhan : "- Như trên;\n- Lưu: VT.").replace(/\n/g,"<br>") + "</div>" +
+    "<div class='sign'><div class='t'>Thủ trưởng cơ quan báo cáo</div><div><em>(Ký, đóng dấu, ghi rõ họ tên)</em></div><div class='space'></div></div></div></div>";
+}
+
+/* ---------- Giao diện ---------- */
+function refresh(){
+  if (!formsOfPeriod().some(x=>x.id===formId)) formId = formsOfPeriod()[0].id;
+  $("whoAmI").textContent = me.ten;
+  $("deadlineNote").textContent = deadlineText();
+  $("formTabs").innerHTML = formsOfPeriod().map(x =>
+    "<button class='tab" + (x.id===formId ? " on" : "") + "' data-form='" + x.id + "'>" + x.label + "</button>").join("");
+  document.querySelectorAll("#formTabs .tab").forEach(b =>
+    b.onclick = () => { formId = b.dataset.form; refresh(); });
+  const isProv = me.id === CAP_TINH.id;
+  $("btnSubmit").style.display = isProv ? "none" : "";
+  $("btnReopen").style.display = "none"; // xã không tự mở lại; chỉ cấp tỉnh mở lại trong bảng trạng thái
+  $("btnSubmit").disabled = !isProv && (statusOf(me.id)==="danop" || periodLocked());
+  $("btnLock").style.display = isProv && !periodLocked() ? "" : "none";
+  $("btnUnlock").style.display = isProv && periodLocked() ? "" : "none";
+  ["btnJsonOut","btnReset","btnClear"].forEach(id=>$(id).style.display = isProv ? "" : "none");
+  const ji=$("jsonIn"); if (ji.parentElement) ji.parentElement.style.display = isProv ? "" : "none";
+  const nSub = submittedUnits().length;
+  const conflictWarn = currentConflictText(!isProv);
+  const conflictWarnHtml = (conflictWarn
+    ? " <strong>" + esc(conflictWarn) + "</strong>" : "") +
+    (kinhGuiWarnText() ? " <strong>" + esc(kinhGuiWarnText()) + "</strong>" : "") +
+    (isProv && provinceKinhGuiWarnText()
+      ? " <strong>" + esc(provinceKinhGuiWarnText()) + "</strong>" : "");
+  $("myStatus").innerHTML = isProv
+    ? "Đã nộp <strong>" + nSub + "/96</strong> đơn vị. Tổng hợp chỉ cộng các đơn vị đã nộp." +
+      (periodLocked() ? " Kỳ đã khóa bởi cấp tỉnh." : "") +
+      conflictWarnHtml
+    : "Trạng thái kỳ này: <span class='st-" + statusOf(me.id) + "'>" + STATUS_LABEL[statusOf(me.id)] + "</span>" +
+      (periodLocked() ? " — cấp tỉnh đã khóa kỳ, không sửa được." :
+       statusOf(me.id)==="danop" ? " — biểu đã khóa; cần sửa thì đề nghị cấp tỉnh mở lại (xã không tự mở lại được)." : "") +
+      conflictWarnHtml;
+  if (isProv){
+    $("statusBox").style.display = "";
+    $("statusBox").innerHTML = "<h3 style='margin-top:0'>Trạng thái báo cáo của các xã, phường — kỳ đang chọn (đã nộp " + nSub + "/96)</h3>" +
+      "<p><input id='statusSearch' type='search' placeholder='Tìm đơn vị (gõ không dấu cũng được)…' style='min-height:44px;padding:10px 12px;width:320px;max-width:100%'></p>" +
+      "<table class='status'><tr><th>STT</th><th>Đơn vị</th><th>Trạng thái</th><th>Thời điểm nộp</th><th></th></tr>" +
+      DON_VI.map((u,i)=>"<tr data-name='" + esc(boDau(u.ten)) + "'><td>" + (i+1) + "</td><td>" + esc(u.ten) + "</td>" +
+        "<td class='st-" + statusOf(u.id) + "'>" + STATUS_LABEL[statusOf(u.id)] + "</td>" +
+        "<td>" + escXml((DB.submittedAt&&DB.submittedAt[periodKey()]&&DB.submittedAt[periodKey()][u.id])||"") + "</td>" +
+        "<td>" + (statusOf(u.id)==="danop" ? "<button class='btn alt' data-reopen='" + u.id + "'>Mở lại cho đơn vị sửa</button>" : "") + "</td></tr>").join("") +
+      "</table><p class='small'>" + deadlineText() + "</p>";
+    const ss = $("statusSearch");
+    if (ss) ss.oninput = () => { const q = boDau(ss.value.trim());
+      document.querySelectorAll("#statusBox tr[data-name]").forEach(tr=>tr.style.display = tr.dataset.name.includes(q) ? "" : "none"); };
+    document.querySelectorAll("#statusBox [data-reopen]").forEach(b=>b.onclick=()=>{
+      if (periodLocked()){ alert("Kỳ đã khóa. Mở khóa kỳ trước."); return; }
+      if (!confirm("Mở lại cho đơn vị này sửa? Số của đơn vị sẽ rời tổng tỉnh; bản .xlsx/JSON đã xuất trước đó không còn đúng, phải xuất lại. File mẫu không có mật khẩu nên ai chọn cấp tỉnh cũng bấm được nút này.")) return;
+      setStatus(b.dataset.reopen,"dang"); refresh(); });
+  } else $("statusBox").style.display = "none";
+  const meta = metaOf(me.id);
+  $("reportNo").value = meta.reportNo || ""; $("reportDate").value = String(meta.reportDate || "").trim();
+  const metaRo = periodLocked() || (!isProv && statusOf(me.id)==="danop");
+  $("reportNo").disabled = metaRo; $("reportDate").disabled = metaRo;
+  $("formArea").innerHTML = showMau01 ? renderMau01() : renderForm(false);
+  document.querySelectorAll("#formArea textarea[data-mau01]").forEach(t=>{
+    t.onchange = () => {
+      if (me.id===CAP_TINH.id || statusOf(me.id)==="danop" || periodLocked()){
+        alert("Mẫu 01 đã nộp hoặc kỳ đã khóa, không sửa được."); refresh(); return; }
+      const oldMau01 = String(mau01Data(me.id)[t.dataset.mau01] ?? "");
+      if (t.value === oldMau01 || t.value === oldMau01.replace(/\r\n?/g, "\n")) return;
+      mau01Data(me.id)[t.dataset.mau01] = t.value; saveDB();
+      if (t.dataset.mau01 === "kinhGui") refresh(); };
+  });
+  document.querySelectorAll("#formArea input[data-row], #formArea textarea[data-row]").forEach(inp=>{
+    inp.onfocus = () => { const c=+inp.dataset.col;
+      if (c!==noteCol(formId)){ const x=cell(me.id,formId,inp.dataset.row,c); inp.value = (x===undefined?"":fmtDraft(x)); } };
+    inp.onchange = () => {
+      const c = +inp.dataset.col;
+      /* Ghi chú lưu nguyên văn: không trim mất xuống dòng/dòng trống
+         đầu-cuối; chạm rồi rời không sửa thì không ghi đè (kể cả ghi chú
+         CRLF qua JSON — textarea hiển thị CRLF thành LF). */
+      let val = c === noteCol(formId) ? inp.value : inp.value.trim();
+      if (c === noteCol(formId)){
+        const oldNote = String(cell(me.id, formId, inp.dataset.row, c) ?? "");
+        if (val === oldNote || val === oldNote.replace(/\r\n?/g, "\n")) return;
+      } else {
+        val = parseNum(val);
+        if (val === null){ alert("Ô này chỉ nhập số không âm (triệu đồng), ví dụ 1.234,5."); refresh(); return; }
+        if (val !== "" && val > TRAN_O_LA){ alert("Ô này nhập tối đa 1.000.000.000 triệu đồng (trần mỗi ô lá như bản web). Số vừa gõ vượt trần nên chưa được lưu; kiểm tra lại số rồi nhập lại."); refresh(); return; }
+        const oldVal = cell(me.id, formId, inp.dataset.row, c);
+        if ((oldVal===undefined ? "" : oldVal) === val){ inp.value = fmt(val); return; } // chạm rồi rời không sửa: giữ nguyên tuyệt đối
+      }
+      if (!setCell(me.id, formId, inp.dataset.row, c, val)){ alert("Biểu đã nộp hoặc kỳ đã khóa, không sửa được."); refresh(); return; }
+      if (c !== noteCol(formId)) inp.value = val==="" ? "" : fmt(val);
+      updateCalcCells(); // cập nhật ô công thức tại chỗ, không vẽ lại bảng, giữ vị trí gõ
+    };
+  });
+}
+function parseNum(t){
+  if (t==="") return "";
+  let x = t.replace(/\s/g,"");
+  if (/^-?\d{1,3}(\.\d{3})+(,\d+)?$/.test(x)) x = x.replace(/\./g,"").replace(",",".");
+  else if (/^-?\d+,\d+$/.test(x)) x = x.replace(",",".");
+  else if (!/^-?\d+(\.\d+)?$/.test(x)) return null;
+  const n = Number(x);
+  return (isFinite(n) && n>=0) ? n : null;
+}
+function updateCalcCells(){
+  const rows = allRows(formId);
+  document.querySelectorAll("#formArea td.valcell").forEach(td=>{
+    const vals = rowValues(rows[+td.dataset.r], formId), c = +td.dataset.c;
+    const warnPct = (formId==="04b"||formId==="04d") && c===8 && vals[c]==="" && (+vals[7]||0)>0;
+    td.textContent = warnPct ? "—" : ((formId==="04b"||formId==="04d") && c===8 ? fmtPct(vals[c]) : fmt(vals[c]));
+    td.classList.toggle("warn", !!warnPct);
+  });
+  const st = statusOf(me.id);
+  $("myStatus").innerHTML = "Trạng thái kỳ này: <span class='st-" + st + "'>" + STATUS_LABEL[st] + "</span>" +
+    (kinhGuiWarnText() ? " <strong>" + esc(kinhGuiWarnText()) + "</strong>" : "");
+}
+function initPeriods(){
+  const opts = [];
+  for (let m=1;m<=12;m++) opts.push({v:"thang-"+m, t:"Tháng " + m + " (biểu 04a, 04b)"});
+  opts.push({v:"ky-12-thang", t:"Kỳ 12 tháng (biểu 04a, 04b)"});
+  opts.push({v:"ky-6-thang", t:"Kỳ 06 tháng (biểu 04c, 04d)"});
+  opts.push({v:"ky-13-thang", t:"Kỳ 13 tháng (biểu 04c, 04d)"});
+  $("periodSel").innerHTML = opts.map(o=>"<option value='" + o.v + "'>" + o.t + "</option>").join("");
+  $("periodSel").value = period; $("yearInp").value = year;
+}
+function download(name, content, type){
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([content], {type:type}));
+  a.download = name; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href), 2000);
+}
+
+/* ---------- Sự kiện ---------- */
+function fillLoginUnits(q){
+  const list = DON_VI.filter(u=>!q || boDau(u.ten).includes(boDau(q)));
+  $("loginUnit").innerHTML =
+    list.map(u=>"<option value='" + u.id + "'>" + esc(u.ten) + "</option>").join("") +
+    "<option value='" + CAP_TINH.id + "'>" + esc(CAP_TINH.ten) + "</option>";
+}
+baseDB = cloneObj(DB); try { baseRaw = localStorage.getItem(LS_KEY); } catch(e){}
+if (duLieuHong){ const hn = $("hongNote"); hn.style.display = "";
+  hn.innerHTML = "<strong>Dữ liệu đã lưu trong trình duyệt bị hỏng</strong> nên file đang hiện số giả lập mẫu. Bản hỏng được giữ riêng trong trình duyệt máy này. " +
+    "<button class='btn alt' id='btnHong' type='button'>Tải bản hỏng để kiểm tra</button>";
+  $("btnHong").onclick = () => download("du-lieu-hong-ctmtqg.txt", localStorage.getItem(LS_KEY+"-hong")||"", "text/plain");
+}
+if (typeof window !== "undefined" && window.addEventListener) window.addEventListener("storage", e => {
+  if (e.key !== LS_KEY) return;
+  if (syncFromStorage()){ alert("Một thẻ/cửa sổ khác vừa sửa số trong cùng trình duyệt. File đã tải lại bản mới nhất; chỉ nên mở một thẻ để tránh đè nhau."); if (me) refresh(); }
+});
+fillLoginUnits("");
+$("loginSearch").oninput = e => fillLoginUnits(e.target.value.trim().toLowerCase());
+$("btnLogin").onclick = () => {
+  const id = $("loginUnit").value;
+  me = id===CAP_TINH.id ? CAP_TINH : DON_VI.find(u=>u.id===id);
+  $("loginBox").style.display = "none"; $("appBox").style.display = "";
+  initPeriods(); refresh();
+};
+$("btnLogout").onclick = () => { me = null; $("appBox").style.display = "none"; $("loginBox").style.display = ""; };
+$("periodSel").onchange = e => { period = e.target.value; showMau01=false; refresh(); };
+$("yearInp").onchange = e => {
+  const y = +e.target.value;
+  if (!Number.isInteger(y) || y < NAM_MIN || y > NAM_MAX){
+    alert("Năm " + e.target.value + " bất thường. File mẫu chỉ nhận năm " + NAM_MIN + "–" + NAM_MAX + "; đã giữ nguyên năm " + year + ".");
+    e.target.value = year; return;
+  }
+  year = y; refresh();
+};
+function saveMeta(){
+  if (periodLocked() || (me.id!==CAP_TINH.id && statusOf(me.id)==="danop")){
+    alert("Đã nộp hoặc kỳ đã khóa: không sửa được số/ngày báo cáo."); refresh(); return; }
+  const reportDateTxt = String($("reportDate").value || "").trim();
+  if (reportDateTxt && !ngayBaoCaoHopLe(reportDateTxt)){
+    alert("Ngày báo cáo " + reportDateTxt + " không tồn tại trên lịch hoặc năm ngoài khoảng 1900–2100 (ví dụ 30/02, 31/04, 29/02 năm không nhuận, năm 0000) — chưa lưu, chọn lại ngày thật."); refresh(); return; }
+  DB.meta[periodKey()] ??= {};
+  DB.meta[periodKey()][me.id] = { reportNo: $("reportNo").value.trim(), reportDate: reportDateTxt };
+  saveDB(); refresh();
+}
+$("reportNo").onchange = saveMeta; $("reportDate").onchange = saveMeta;
+$("btnSubmit").onclick = () => {
+  if (periodLocked()){ alert("Cấp tỉnh đã khóa kỳ này."); return; }
+  if (statusOf(me.id)==="danop"){ alert("Đơn vị đã nộp kỳ này; cần sửa thì đề nghị cấp tỉnh mở lại."); return; }
+  { // chặn trùng gộp trong kỳ và chéo cặp kỳ ghép, như bản web
+    const pk = periodKey(), mine = DB.data[pk]?.[me.id];
+    const myMerged = sideNonZero(mine,[5]), myComponent = sideNonZero(mine,[0,1,2]);
+    if (myMerged && myComponent){ alert("Không nộp được: trùng chương trình gộp — chính đơn vị đang có số cả phía F (chương trình gộp) lẫn phía A/B/C (chương trình thành phần). Chỉ nộp một phía, xóa số phía còn lại rồi nộp lại. 【Chờ chốt】 danh mục chương trình A–F chưa chính thức."); return; }
+    if (myMerged || myComponent){
+      const cur = submittedSideUnits(pk, DB.data, DB.status);
+      const oppHere = myMerged ? cur.component : cur.merged;
+      if (oppHere.length){ alert("Không nộp được: trùng chương trình gộp/thành phần với đơn vị đã nộp cùng kỳ " + periodLabelOf(pk) + " (" + oppHere.length + " đơn vị đã nộp phía " + (myMerged ? "A/B/C (thành phần)" : "F (gộp)") + "): tổng tỉnh sẽ cộng trùng số. 【Chờ chốt】 danh mục chương trình A–F chưa chính thức; thống nhất một phía với cấp tỉnh, tỉnh mở lại đơn vị đã nộp phía kia trước."); return; }
+      for (const pair of pairedPeriodKeys(pk)){
+        const ps = submittedSideUnits(pair, DB.data, DB.status); // kể cả chính đơn vị này; nháp/số 0 không chặn
+        const opp = myMerged ? ps.component : ps.merged;
+        if (opp.length){
+          /* Như bản web: số đếm chỉ gồm đơn vị khác, phần của chính đơn vị
+             mình nêu riêng; vai xã không nêu tên đơn vị khác. */
+          const oppSide = myMerged ? "A/B/C (thành phần)" : "F (gộp)";
+          const nOther = opp.filter(n=>n!==me.ten).length;
+          const selfOpp = opp.includes(me.ten);
+          const who = [
+            ...(nOther ? [nOther + " đơn vị khác đã nộp phía " + oppSide] : []),
+            ...(selfOpp ? ["chính đơn vị mình " + (nOther ? "cũng " : "") + "đã nộp phía " + oppSide] : [])
+          ].join(" và ");
+          const reopen = selfOpp && !nOther ? "chính đơn vị mình"
+            : selfOpp ? "các đơn vị đã nộp phía kia (gồm chính đơn vị mình)"
+            : "đơn vị đã nộp phía kia";
+          alert("Không nộp được: trùng chương trình gộp/thành phần với số đã nộp ở kỳ ghép " + periodLabelOf(pair) + " (" + who + "); kỳ này " + periodLabelOf(pk) + " đang nộp phía " + (myMerged ? "F (gộp)" : "A/B/C (thành phần)") + ", ghép hồ sơ cặp kỳ sẽ cộng trùng số. 【Chờ chốt】 danh mục chương trình A–F chưa chính thức; thống nhất một phía với cấp tỉnh, tỉnh mở lại " + reopen + " ở kỳ ghép trước."); return;
+        }
+      }
+    }
+  }
+  const forms = formsOfPeriod().map(x=>x.id);
+  const empty = forms.filter(f=>{
+    const d = DB.data[periodKey()]?.[me.id]?.[f] || {};
+    return !Object.values(d).some(r=>Object.entries(r).some(([c,v])=>c!=="17"&&c!=="14"&&v!==""&&v!==undefined));
+  });
+  if (empty.length && !confirm("Biểu " + empty.join(", ") + " chưa có số nào. Vẫn nộp kỳ này?")) return;
+  { const kgWarn = kinhGuiWarnText();
+    if (kgWarn && !confirm(kgWarn + " Vẫn nộp kỳ này?")) return; }
+  if (!confirm("Nộp báo cáo kỳ này cho cấp tỉnh tổng hợp (trong cùng trình duyệt máy này)? Sau khi nộp, biểu sẽ khóa; xã không tự mở lại được, cần sửa phải đề nghị cấp tỉnh mở lại trước khi tỉnh khóa kỳ.")) return;
+  DB.submittedAt ??= {}; DB.submittedAt[periodKey()] ??= {};
+  DB.submittedAt[periodKey()][me.id] = new Date().toLocaleString("vi-VN");
+  setStatus(me.id, "danop"); refresh();
+};
+$("btnReopen").onclick = () => {
+  alert("Xã, phường không tự mở lại được sau khi nộp. Đề nghị cấp tỉnh mở lại trong bảng trạng thái (trước khi tỉnh khóa kỳ).");
+};
+$("btnMau01").onclick = () => { showMau01 = !showMau01; refresh(); };
+$("btnLock").onclick = () => {
+  if (me.id!==CAP_TINH.id){ alert("Chỉ vai cấp tỉnh mới khóa kỳ được (file mẫu không có mật khẩu)."); return; }
+  const kgWarn = [provinceKinhGuiWarnText(null, true), kinhGuiWarnText()].filter(Boolean).join(" ");
+  if (!confirm("Khóa kỳ này? Các xã, phường sẽ không sửa/nộp thêm được nữa." +
+    (kgWarn ? "\n\n" + kgWarn + "\nKhóa xong các đơn vị không sửa Mẫu 01 được nữa tới khi mở khóa; cảnh báo này không chặn khóa." : ""))) return;
+  DB.locked ??= {}; DB.locked[periodKey()] = true; saveDB(); refresh();
+};
+$("btnUnlock").onclick = () => {
+  if (me.id!==CAP_TINH.id){ alert("Chỉ vai cấp tỉnh mới mở khóa kỳ được (file mẫu không có mật khẩu)."); return; }
+  if (!confirm("Mở khóa kỳ này? Các đơn vị sẽ sửa/nộp lại được; bản .xlsx/JSON đã xuất trước đó không còn đúng. File mẫu không có mật khẩu nên ai chọn cấp tỉnh cũng bấm được nút này.")) return;
+  DB.locked[periodKey()] = false; saveDB(); refresh(); };
+$("btnPrint").onclick = () => window.print();
+/* ---------- Xuất .xlsx thật khổ ngang: bộ dựng JS thuần port từ bản web
+   (zipStore/crc32/stylesXml/workbookXlsx trong report.ts của web
+   bao-cao-ctmtqg-quang-ngai), không thư viện, không máy chủ. Biểu đầu tư
+   04a/04c khổ A3 ngang, biểu sự nghiệp 04b/04d khổ A4 ngang, vừa chiều
+   rộng, lặp đầu cột, chân trang nhãn mẫu mọi trang, ngắt trang trước
+   khối ký. Công thức có guard trống như web: nguồn trống thì ô công
+   thức trống, không hiện 0; tỷ lệ mẫu số trống/0 thì trống. ---------- */
+const XLSX_STYLES = {
+  title:{font:"bold14",align:"centerWrap"}, subtitle:{font:"italic12",align:"centerWrap"},
+  unitline:{font:"italic12",align:"right"}, orgline:{font:"bold12",align:"leftWrap"},
+  formno:{font:"bold12",align:"right"}, head:{font:"bold12",align:"centerWrap",border:true},
+  headbolditalic:{font:"boldItalic12",align:"centerWrap",border:true},
+  headitalic:{font:"italic12",align:"center",border:true},
+  headnormal:{font:"normal12",align:"center",border:true},
+  cell:{font:"normal12",align:"leftWrap",border:true},
+  cellbold:{font:"bold12",align:"leftWrap",border:true},
+  center:{font:"normal12",align:"center",border:true},
+  centerbold:{font:"bold12",align:"center",border:true},
+  num:{font:"normal12",numFmt:"[$-42A]#,##0.###",border:true},
+  numbold:{font:"bold12",numFmt:"[$-42A]#,##0.###",border:true},
+  pct:{font:"normal12",numFmt:"[$-42A]#,##0.00",border:true,align:"shrink"},
+  pctbold:{font:"bold12",numFmt:"[$-42A]#,##0.00",border:true,align:"shrink"},
+  note:{font:"normal12",align:"leftWrapTop"}, facenote:{font:"normal12",align:"leftWrapTop"},
+  sign:{font:"bold12",align:"centerWrap"}, signsub:{font:"italic12",align:"centerWrap"}
+};
+const XLSX_STYLE_IDS = new Map(Object.keys(XLSX_STYLES).map((name,i)=>[name,i+1]));
+function xlsxStylesXml(){
+  const fonts = {
+    normal12:'<font><sz val="12"/><name val="Times New Roman"/></font>',
+    bold12:'<font><b/><sz val="12"/><name val="Times New Roman"/></font>',
+    bold14:'<font><b/><sz val="14"/><name val="Times New Roman"/></font>',
+    italic12:'<font><i/><sz val="12"/><name val="Times New Roman"/></font>',
+    boldItalic12:'<font><b/><i/><sz val="12"/><name val="Times New Roman"/></font>'
+  };
+  const fontIds = new Map(Object.keys(fonts).map((name,i)=>[name,i]));
+  const aligns = {
+    centerWrap:'<alignment horizontal="center" vertical="center" wrapText="1"/>',
+    center:'<alignment horizontal="center" vertical="center"/>',
+    leftWrap:'<alignment horizontal="left" vertical="center" wrapText="1"/>',
+    leftWrapTop:'<alignment horizontal="left" vertical="top" wrapText="1"/>',
+    right:'<alignment horizontal="right" vertical="center"/>',
+    shrink:'<alignment horizontal="right" vertical="center" shrinkToFit="1"/>'
+  };
+  const border = '<border><left style="thin"><color auto="1"/></left><right style="thin"><color auto="1"/></right><top style="thin"><color auto="1"/></top><bottom style="thin"><color auto="1"/></bottom></border>';
+  const numFmts = [...new Set(Object.values(XLSX_STYLES).map(x=>x.numFmt).filter(Boolean))];
+  const numFmtIds = new Map(numFmts.map((f,i)=>[f,164+i]));
+  const xfs = ['<xf numFmtId="0" fontId="0" fillId="0" borderId="0"/>',
+    ...Object.values(XLSX_STYLES).map(x=>{
+      const numFmtId = x.numFmt ? numFmtIds.get(x.numFmt) : 0;
+      return '<xf numFmtId="' + numFmtId + '" fontId="' + fontIds.get(x.font) + '" fillId="0" borderId="' + (x.border?1:0) + '"' +
+        (x.numFmt ? ' applyNumberFormat="1"' : "") + ' applyFont="1"' + (x.border ? ' applyBorder="1"' : "") +
+        (x.align ? ' applyAlignment="1">' + aligns[x.align] + '</xf>' : "/>");
+    })];
+  return '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n' +
+    '<styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><numFmts count="' + numFmts.length + '">' +
+    numFmts.map(f=>'<numFmt numFmtId="' + numFmtIds.get(f) + '" formatCode="' + escXml(f) + '"/>').join("") +
+    '</numFmts><fonts count="' + Object.keys(fonts).length + '">' + Object.values(fonts).join("") + '</fonts>' +
+    '<fills count="2"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill></fills>' +
+    '<borders count="2"><border><left/><right/><top/><bottom/></border>' + border + '</borders>' +
+    '<cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs>' +
+    '<cellXfs count="' + xfs.length + '">' + xfs.join("") + '</cellXfs></styleSheet>';
+}
+const xlsxColLetter = c => { let n=c, out=""; while(n>0){ const m=(n-1)%26; out=String.fromCharCode(65+m)+out; n=Math.floor((n-1)/26); } return out; };
+/* Vòng 23 riêng (áp cách web v41): cụm dấu bao quanh Me kèm Mn ngay
+   sau (kể cả keycap U+20E3 + Mn) tách sang phông ký hiệu "Noto Sans
+   Symbols" ở thân tờ và chân trang Excel — qua phông dự phòng vòng
+   bao vẽ đè ngược chữ trước/nhãn bản mẫu khi nằm cùng đoạn Times New
+   Roman. Giữ nguyên văn và thứ tự ký tự; mã chuyển phông chân trang
+   dài 38 ký tự mỗi cụm, tính vào trần 255. Ca thường/keycap không Mn
+   không đổi. */
+const XLSX_ME_MN_RE = /\p{Me}\p{Mn}+ ?/gu;
+const xlsxMeMnCount = s => (String(s).match(XLSX_ME_MN_RE) || []).length;
+function xlsxTextRunsXml(runs){
+  return runs.flatMap(r => r.text.split(/(\p{Me}\p{Mn}+ ?)/gu)
+      .map((part,i)=>({text:part, bold:r.bold, italic:r.italic,
+        size:r.size || 12, mark:i%2===1}))
+      .filter(part=>part.text !== ""))
+    .map(r=>'<r><rPr>' + (r.bold?"<b/>":"") + (r.italic?"<i/>":"") +
+      '<sz val="' + r.size + '"/><rFont val="' +
+      (r.mark ? "Noto Sans Symbols" : "Times New Roman") +
+      '"/></rPr><t xml:space="preserve">' + escXml(r.text) + "</t></r>").join("");
+}
+function xlsxSheetXml(sheet){
+  const merges = [];
+  const rowsXml = sheet.rows.map((row,ri)=>{
+    const rn = ri+1, height = sheet.heights ? sheet.heights[ri] : undefined;
+    let col = 1;
+    const cells = row.map(cell=>{
+      if (cell.index) col = cell.index;
+      const ref = xlsxColLetter(col) + rn;
+      if (cell.mergeAcross || cell.mergeDown)
+        merges.push('<mergeCell ref="' + ref + ':' + xlsxColLetter(col+(cell.mergeAcross||0)) + (rn+(cell.mergeDown||0)) + '"/>');
+      col += 1 + (cell.mergeAcross||0);
+      const styleId = cell.style ? XLSX_STYLE_IDS.get(cell.style) : undefined;
+      const st = styleId ? ' s="' + styleId + '"' : "";
+      const formula = cell.formula ? "<f>" + escXml(cell.formula.replace(/^=/,"")) + "</f>" : "";
+      if (typeof cell.v === "number") return '<c r="' + ref + '"' + st + ">" + formula + "<v>" + cell.v + "</v></c>";
+      if (cell.formula) return '<c r="' + ref + '"' + st + ' t="str">' + formula + "<v>" + escXml(cell.v) + "</v></c>";
+      if (cell.rich){
+        return '<c r="' + ref + '"' + st + ' t="inlineStr"><is>' +
+          xlsxTextRunsXml(cell.rich) + "</is></c>";
+      }
+      if (typeof cell.v === "string" && /\p{Me}\p{Mn}+/u.test(cell.v)){
+        const fontName = (XLSX_STYLES[cell.style] || {}).font || "";
+        return '<c r="' + ref + '"' + st + ' t="inlineStr"><is>' +
+          xlsxTextRunsXml([{text:cell.v, bold:/^bold/.test(fontName),
+            italic:/italic/i.test(fontName),
+            size:fontName==="bold14" ? 14 : 12}]) + "</is></c>";
+      }
+      if (cell.v === "") return '<c r="' + ref + '"' + st + "/>";
+      return '<c r="' + ref + '"' + st + ' t="inlineStr"><is><t xml:space="preserve">' + escXml(cell.v) + "</t></is></c>";
+    }).join("");
+    return '<row r="' + rn + '"' + (height ? ' ht="' + height + '" customHeight="1"' : "") + ">" + cells + "</row>";
+  }).join("");
+  const cols = sheet.widths.map((w,i)=>'<col min="' + (i+1) + '" max="' + (i+1) + '" width="' + w + '" customWidth="1"/>').join("");
+  const titleRows = sheet.printTitleRows ? sheet.printTitleRows[1]+1 : 1;
+  /* Chân trang Excel một dòng: qua motDong như trường một dòng khác
+     (lọc ký tự xấu/vô hình, gộp mọi khoảng trắng Unicode, NFC), rồi
+     cắt vừa bề rộng tờ kể cả tên cơ quan cực dài — nhãn BẢN MẪU +
+     Biểu số ở đầu và kỳ ở cuối luôn giữ, ca thường (tên dài nhất
+     trong danh mục) không bị cắt. Vòng 17 riêng: giới hạn cắt là
+     bề rộng in được của khổ giấy ngang (A3/A4 trừ lề trái/phải
+     1,181 + 0,591 inch) nhân hệ số đệm 1,12 — chân trang 10pt
+     co theo tỉ lệ vừa trang (fitToWidth) khi in nên giới hạn danh
+     nghĩa cao hơn bề rộng in được một hệ số đệm cố định (đo trên
+     PDF LibreOffice: tỉ lệ co khoảng 0,84 ở khổ A4; tên thường
+     dài nhất trong danh mục ước 793pt vẫn dưới trần A4 khoảng
+     800pt nên không cắt oan), KHÔNG lấy max với tổng bề rộng cột
+     (tổng cột biểu 04a cho trần quá rộng, chân trang xuống dòng). Bề rộng chữ 10pt ước tính
+     bảo thủ: bảng Times cho chữ Latin/Việt (chữ có dấu theo chữ
+     gốc), ký tự ngoài bảng mặc định 10pt, chữ hệ khác/digraph/
+     số dạng No, Nl/dấu bao quanh U+20D0–U+20FF tính 1,15em
+     (11,5pt), ligature trình bày Ả Rập U+FDF0–U+FDFD tính 4,5em
+     (45pt; đo phông dự phòng LibreOffice rộng khoảng 4,2em), dấu tổ hợp thường (Mn) tính 0.
+     Vòng 19 riêng: dấu cách rời Mc và dấu bao quanh Me in có bề
+     rộng thật (đứng một mình còn thêm vòng chấm nền) nên tính
+     1,35em (13,5pt) trước nhánh dấu tổ hợp 0 — tên lặp Mc không
+     còn xuống 2–3 dòng ở biểu 04b; ligature Latin mở rộng D
+     U+A730–U+A7FF đã tính 11,5pt qua nhánh chữ hệ khác, ký tự
+     dùng riêng Co tính mặc định 10pt và dãy keycap chữ số +
+     U+20E3 (Me 13,5pt) đã một dòng trên file thật vòng 19 nên
+     giữ nguyên. Vòng 20 riêng: Mc đứng riêng theo ngữ cảnh
+     (taoXetMcDungRieng — đầu chuỗi/sau khoảng trắng, sau chữ gốc
+     khác khối chữ như "XÃ ाी াী" có khoảng trắng giữa các cụm, và
+     dãy Mc đứng riêng liên tiếp) dựng vòng chấm nền rộng thật
+     3,6–4,8em nên tính bảo thủ 5em (50pt ở 10pt); Mc gắn chữ gốc
+     cùng khối giữ 1,35em như cũ, dấu tiếng Việt là Mn nên ca
+     thường/tên dài nhất danh mục không đổi, không cắt oan. Cắt phần tên ở giữa, không cắt giữa chữ gốc và
+     dấu tổ hợp của nó (dấu bị cắt thì bỏ luôn chữ gốc cuối cùng
+     dấu đã giữ của nó; dấu đứng một mình không có chữ gốc thì cắt
+     giữa các dấu như thường) (tên
+     chứa " · " lặp vẫn cắt đúng phần tên, không cắt nhãn/biểu/kỳ),
+     rồi trần 255 ký tự kể cả mã định dạng cũng cắt phần tên ở
+     giữa, đếm ký tự ngoài BMP là 2 đơn vị UTF-16, giữ kỳ ở cuối
+     kể cả emoji gia đình/cờ + màu da (giới hạn Excel). */
+  const footerPrefix = '&C&"Times New Roman"&10';
+  let footerTxt = sheet.footerText ? motDong(sheet.footerText) : "";
+  const splitFooter = t => {
+    const parts = t.split(" · ");
+    const idx = parts.findIndex(x=>/^Biểu số /.test(x));
+    if (idx >= 0 && parts.length >= idx + 3)
+      return { head: parts.slice(0, idx + 1).join(" · ") + " · ",
+               mid: parts.slice(idx + 1, -1).join(" · "),
+               tail: " · " + parts[parts.length - 1] };
+    if (parts.length >= 3)
+      return { head: parts[0] + " · ",
+               mid: parts.slice(1, -1).join(" · "),
+               tail: " · " + parts[parts.length - 1] };
+    return null;
+  };
+  /* Phần đã giữ kết thúc bằng chữ gốc (+ dấu đã giữ của nó) mà ký tự
+     bị cắt đầu tiên là dấu tổ hợp của chữ gốc đó: bỏ luôn cả cụm
+     chữ gốc cuối để chân trang không kết thúc bằng chữ gốc trơ dấu
+     (kể cả dãy keycap chữ số + U+20E3). Phần đã giữ chỉ gồm dấu
+     đứng một mình (không chữ gốc) thì giữ nguyên, cắt giữa các dấu. */
+  const catKhongGiuaDau = (kept, nextCh) => {
+    if (!nextCh || !/\p{M}/u.test(nextCh)) return kept;
+    const a = [...kept];
+    let i = a.length - 1;
+    while (i >= 0 && /\p{M}/u.test(a[i])) i--;
+    return i < 0 ? kept : a.slice(0, i).join("");
+  };
+  if (footerTxt){
+    const W = {};
+    "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("").forEach((c,i)=>
+      W[c] = [722,667,722,722,611,556,722,722,333,389,722,611,889,722,722,556,722,667,556,611,722,722,944,722,722,611][i]);
+    "abcdefghijklmnopqrstuvwxyz".split("").forEach((c,i)=>
+      W[c] = [444,500,444,500,444,333,500,500,278,278,500,278,778,500,500,500,500,333,389,278,500,500,722,500,500,444][i]);
+    Object.assign(W, {" ":250,"!":333,'"':408,"#":500,"$":500,"%":833,"&":778,"'":180,
+      "(":333,")":333,"*":389,"+":564,",":250,"-":333,".":250,"/":278,":":278,";":278,
+      "<":564,"=":564,">":564,"?":444,"@":921,"[":333,"\\":278,"]":333,"^":469,"_":500,
+      "`":333,"{":480,"|":200,"}":480,"~":541,"·":250,"–":500,"—":1000,"…":1000,
+      "Æ":889,"æ":667,"Œ":944,"œ":722,"Ð":722,"ð":556,"Þ":667,"þ":556,"Ø":778,"ø":611,
+      "©":737,"®":737,"¼":750,"½":750,"¾":750,"‰":1000,"™":1000,"№":1000,"℀":1000,"℁":1000});
+    const charPt = (ch, mcDungRieng) => {
+      const c = ch.codePointAt(0);
+      if (c===0x2E3A) return 25; // gạch dài hai em, rộng thật ~2em
+      if (c===0x2E3B) return 35; // gạch dài ba em, rộng thật ~3em
+      if (c>=0xFDF0&&c<=0xFDFD) return 45; // ligature trình bày Ả Rập, phông dự phòng ~4,2em
+      if (/\p{Mc}/u.test(ch)) return mcDungRieng ? 50 : 13.5; // Mc đứng riêng ~5em vòng chấm nền; gắn chữ gốc 1,35em
+      if (/\p{Me}/u.test(ch)) return 50; // vòng 22: Me/keycap in rộng ~5em như Mc đứng riêng
+      if (mcDungRieng && /\p{Mn}/u.test(ch)) return 50; // vòng 22: Mn ngay sau Me cũng rộng ~5em
+      if (c>=0x20D0&&c<=0x20FF) return 11.5; // dấu bao quanh Mn còn lại ~1,15em
+      if (/\p{M}/u.test(ch)) return 0; // dấu tổ hợp thường Mn chồng lên chữ gốc
+      if (W[ch]!==undefined) return W[ch]/100;
+      let base = ch.normalize("NFD")[0];
+      if (base==="Đ") base = "D"; else if (base==="đ") base = "d";
+      if (base !== ch && W[base]!==undefined) return W[base]/100; // chữ Việt/có dấu
+      if (c>=0x30&&c<=0x39) return 5; // chữ số
+      if ((c>=0x1C4&&c<=0x1CC)||(c>=0x1F1&&c<=0x1F3)) return 11.5; // digraph
+      if (/\p{No}|\p{Nl}/u.test(ch)) return 11.5; // phân số/số khoanh/La Mã
+      if (/\p{L}/u.test(ch)) return c>=0x370 ? 11.5 : 10; // chữ hệ khác
+      // Vòng 25: tông da/emoji trình bày đầy đủ rộng thật ~1,5em ở
+      // 10pt, tính 15pt thay 11,5pt để chân trang không xuống dòng.
+      if ((c>=0x1F3FB&&c<=0x1F3FF) || /\p{Emoji_Presentation}/u.test(ch)) return 15;
+      if (/\p{So}|\p{Sm}|\p{Sc}|\p{Sk}/u.test(ch)) return 11.5; // ký hiệu rộng/emoji
+      return 10; // mặc định bảo thủ cho ký tự ngoài bảng
+    };
+    const printablePt = (sheet.paperSize===8 ? 1190.55 : 841.89) - 127.58;
+    const maxPt = printablePt * 1.12;
+    const widthPt = t => { const xetMc = taoXetMcDungRieng();
+      return [...t].reduce((a,ch)=>a+charPt(ch, xetMc(ch)),0); };
+    const catTheoPt = (t, budget) => {
+      let acc = 0, out = "";
+      const a = [...t], xetMc = taoXetMcDungRieng();
+      for (let i = 0; i < a.length; i++){
+        const w = charPt(a[i], xetMc(a[i]));
+        if (acc + w > budget) return catKhongGiuaDau(out, a[i]);
+        acc += w; out += a[i];
+      }
+      return out;
+    };
+    if (widthPt(footerTxt) > maxPt){
+      const sp = splitFooter(footerTxt);
+      if (sp && widthPt(sp.head) + widthPt(sp.tail) <= maxPt)
+        footerTxt = sp.head +
+          catTheoPt(sp.mid, maxPt - widthPt(sp.head) - widthPt(sp.tail)).trimEnd() +
+          sp.tail;
+      else footerTxt = catTheoPt(footerTxt, maxPt).trimEnd();
+    }
+    footerTxt = footerTxt.replace(/&/g,"&&");
+  }
+  /* Trần 255 ký tự kể cả mã định dạng: cắt phần tên ở giữa theo độ
+     dài UTF-16 (ký tự ngoài BMP đếm 2) để nhãn + biểu ở đầu và kỳ
+     ở cuối không bị cắt mất, kể cả tên chứa " · " lặp/emoji. Vòng 23
+     riêng: mã chuyển phông Me+Mn (38 ký tự mỗi cụm) tính vào trần
+     như web — phần tên đã giữ cộng mã của chính nó không vượt phòng
+     còn lại; ca không Me+Mn giữ nguyên cách cắt cũ. */
+  const footerSwitchLen = t => xlsxMeMnCount(t) * 38;
+  const footerEncodedLen = t => footerPrefix.length + t.length + footerSwitchLen(t);
+  if (footerEncodedLen(footerTxt) > 255){
+    const sp = splitFooter(footerTxt);
+    if (sp){
+      const room = Math.max(0, 255 - footerPrefix.length - sp.head.length -
+        sp.tail.length - footerSwitchLen(sp.head) - footerSwitchLen(sp.tail));
+      let mid = "", omitted = "";
+      for (const ch of sp.mid){
+        const cand = mid + ch;
+        if (cand.length + footerSwitchLen(cand) > room){ omitted = ch; break; }
+        mid = cand;
+      }
+      mid = catKhongGiuaDau(mid, omitted).trimEnd();
+      if ((mid.match(/&+$/)||[""])[0].length % 2 === 1) mid = mid.slice(0,-1);
+      footerTxt = sp.head + mid + sp.tail;
+    }
+  }
+  if (footerEncodedLen(footerTxt) > 255){
+    const budget = 255 - footerPrefix.length;
+    let cut = "";
+    for (const ch of footerTxt){
+      const cand = cut + ch;
+      if (cand.length + footerSwitchLen(cand) > budget) break;
+      cut = cand;
+    }
+    footerTxt = catKhongGiuaDau(cut, [...footerTxt.slice(cut.length)][0] || "");
+  }
+  if ((footerTxt.match(/&+$/)||[""])[0].length % 2 === 1) footerTxt = footerTxt.slice(0,-1);
+  /* Chèn mã chuyển phông sau mọi cắt (không cắt giữa mã), sau nhân đôi
+     dấu & của văn bản gốc như web. */
+  footerTxt = footerTxt.replace(XLSX_ME_MN_RE,
+    m => '&"Noto Sans Symbols"' + m + '&"Times New Roman"');
+  const footer = footerTxt ? escXml(footerTxt) : "";
+  return '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n' +
+    '<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">' +
+    '<sheetPr><pageSetUpPr fitToPage="1"/></sheetPr>' +
+    '<sheetViews><sheetView workbookViewId="0"><pane xSplit="2" ySplit="' + (titleRows-1) + '" topLeftCell="C' + titleRows + '" activePane="bottomRight" state="frozen"/>' +
+    '<selection pane="bottomRight" activeCell="C' + titleRows + '" sqref="C' + titleRows + '"/></sheetView></sheetViews>' +
+    '<sheetFormatPr defaultRowHeight="15"/><cols>' + cols + '</cols><sheetData>' + rowsXml + "</sheetData>" +
+    (merges.length ? '<mergeCells count="' + merges.length + '">' + merges.join("") + "</mergeCells>" : "") +
+    '<pageMargins left="1.181" right="0.591" top="0.787" bottom="0.787" header="0.3" footer="0.3"/>' +
+    '<pageSetup paperSize="' + (sheet.paperSize||9) + '" orientation="landscape" fitToWidth="1" fitToHeight="0" firstPageNumber="1" useFirstPageNumber="1"/>' +
+    '<headerFooter differentFirst="1"><oddHeader>&amp;C&amp;"Times New Roman"&amp;14&amp;P</oddHeader><firstHeader/>' +
+    (footer ? '<oddFooter>' + esc(footerPrefix) + footer + '</oddFooter><firstFooter>' + esc(footerPrefix) + footer + "</firstFooter>" : "") +
+    "</headerFooter>" +
+    ((sheet.breakBeforeRows && sheet.breakBeforeRows.length) || sheet.breakBeforeRow
+      ? '<rowBreaks count="' + (sheet.breakBeforeRows || [sheet.breakBeforeRow]).filter(r=>r>1).length + '">' +
+        (sheet.breakBeforeRows || [sheet.breakBeforeRow]).filter(r=>r>1)
+          .map(r=>'<brk id="' + (r-1) + '" max="16383" man="1"/>').join("") + "</rowBreaks>" : "") +
+    "</worksheet>";
+}
+const XLSX_CRC_TABLE = (()=>{ const table = new Uint32Array(256);
+  for (let n=0;n<256;n++){ let c=n; for (let k=0;k<8;k++) c = c&1 ? 0xedb88320^(c>>>1) : c>>>1; table[n]=c>>>0; }
+  return table; })();
+function xlsxCrc32(bytes){ let crc=0xffffffff;
+  for (const b of bytes) crc = (XLSX_CRC_TABLE[(crc^b)&0xff]||0) ^ (crc>>>8);
+  return (crc^0xffffffff)>>>0; }
+function xlsxZipStore(files){
+  const encoder = new TextEncoder(), chunks = [], central = [];
+  let offset = 0;
+  for (const file of files){
+    const nameBytes = encoder.encode(file.name), data = encoder.encode(file.content);
+    const crc = xlsxCrc32(data);
+    const local = new DataView(new ArrayBuffer(30));
+    local.setUint32(0,0x04034b50,true); local.setUint16(4,20,true);
+    local.setUint16(6,0x0800,true); local.setUint16(8,0,true);
+    local.setUint32(14,crc,true); local.setUint32(18,data.length,true);
+    local.setUint32(22,data.length,true); local.setUint16(26,nameBytes.length,true);
+    chunks.push(new Uint8Array(local.buffer), nameBytes, data);
+    const cen = new DataView(new ArrayBuffer(46));
+    cen.setUint32(0,0x02014b50,true); cen.setUint16(4,20,true); cen.setUint16(6,20,true);
+    cen.setUint16(8,0x0800,true); cen.setUint32(16,crc,true);
+    cen.setUint32(20,data.length,true); cen.setUint32(24,data.length,true);
+    cen.setUint16(28,nameBytes.length,true); cen.setUint32(42,offset,true);
+    central.push(new Uint8Array(cen.buffer), nameBytes);
+    offset += 30 + nameBytes.length + data.length;
+  }
+  const centralSize = central.reduce((sum,c)=>sum+c.length,0);
+  const end = new DataView(new ArrayBuffer(22));
+  end.setUint32(0,0x06054b50,true); end.setUint16(8,files.length,true);
+  end.setUint16(10,files.length,true); end.setUint32(12,centralSize,true);
+  end.setUint32(16,offset,true);
+  const all = [...chunks, ...central, new Uint8Array(end.buffer)];
+  const out = new Uint8Array(all.reduce((sum,c)=>sum+c.length,0));
+  let pos = 0; for (const chunk of all){ out.set(chunk,pos); pos += chunk.length; }
+  return out;
+}
+function workbookXlsx(sheets){
+  const sheetNames = sheets.map(x=>x.name.slice(0,31));
+  const contentTypes = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n' +
+    '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">' +
+    '<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>' +
+    '<Default Extension="xml" ContentType="application/xml"/>' +
+    '<Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/>' +
+    sheets.map((_,i)=>'<Override PartName="/xl/worksheets/sheet' + (i+1) + '.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>').join("") +
+    '<Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/></Types>';
+  const rels = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n' +
+    '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">' +
+    '<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>';
+  const workbookRels = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n' +
+    '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">' +
+    sheets.map((_,i)=>'<Relationship Id="rId' + (i+1) + '" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet' + (i+1) + '.xml"/>').join("") +
+    '<Relationship Id="rId' + (sheets.length+1) + '" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>';
+  const definedNames = sheets.map((sheet,i)=>sheet.printTitleRows
+    ? '<definedName name="_xlnm.Print_Titles" localSheetId="' + i + '">\'' + escXml(sheetNames[i]||"") + '\'!$' + sheet.printTitleRows[0] + ":$" + sheet.printTitleRows[1] + "</definedName>"
+    : "").join("");
+  const workbook = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n' +
+    '<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets>' +
+    sheetNames.map((name,i)=>'<sheet name="' + escXml(name) + '" sheetId="' + (i+1) + '" r:id="rId' + (i+1) + '"/>').join("") +
+    "</sheets>" + (definedNames ? "<definedNames>" + definedNames + "</definedNames>" : "") + "</workbook>";
+  return xlsxZipStore([
+    {name:"[Content_Types].xml", content:contentTypes},
+    {name:"_rels/.rels", content:rels},
+    {name:"xl/workbook.xml", content:workbook},
+    {name:"xl/_rels/workbook.xml.rels", content:workbookRels},
+    {name:"xl/styles.xml", content:xlsxStylesXml()},
+    ...sheets.map((sheet,i)=>({name:"xl/worksheets/sheet" + (i+1) + ".xml", content:xlsxSheetXml(sheet)}))
+  ]);
+}
+/* Đầu cột có cấu trúc cho .xlsx, chữ đúng như đầu cột màn hình của file này */
+function headerCellsXlsx(f){
+  const hc = (text,col,cs,rs)=>({v:text, style:"head", index:col,
+    mergeAcross:(cs||1)>1 ? cs-1 : undefined, mergeDown:(rs||1)>1 ? rs-1 : undefined});
+  const m = monthNo() || 12;
+  const lastDay = (mm,yy)=>new Date(yy,mm,0).getDate();
+  if (f==="04a" || f==="04c"){
+    const monthly = f==="04a";
+    const prevTxt = period==="ky-12-thang" ? "30 tháng 11 năm " + year
+      : (m===1 ? "31 tháng 12 năm " + (year-1) : lastDay(m-1,year) + " tháng " + (m-1) + " năm " + year);
+    const curTxt = lastDay(m,year) + " tháng " + m + " năm " + year;
+    const endTxt = monthly ? "đến hết ngày " + prevTxt
+      : "đến hết ngày " + (period==="ky-6-thang" ? "30 tháng 6" : "31 tháng 01") + " năm " + (period==="ky-6-thang" ? year : year+1);
+    const rows = [
+      [hc("STT",1,1,4), hc("Nội dung",2,1,4),
+       hc("Vốn kế hoạch" + (monthly ? " năm " + year : ""),3,4),
+       hc("Lũy kế giải ngân từ ngày 01 tháng 01 năm " + year + " " + endTxt,7,7),
+       ...(monthly ? [hc("Ước lũy kế giải ngân từ ngày 01 tháng 01 năm " + year + " đến hết ngày " + curTxt,14,3), hc("Ghi chú",17,1,4)]
+                   : [hc("Ghi chú",14,1,4)])],
+      [hc("Tổng số",3,1,3), hc("Vốn kế hoạch năm trước được kéo dài (nếu có)",4,1,3),
+       hc("Vốn kế hoạch giao trong năm" + (monthly ? " " + year : ""),5,2),
+       hc("Tổng số",7,1,3), hc("Giải ngân kế hoạch kéo dài",8,3), hc("Giải ngân kế hoạch năm",11,3),
+       ...(monthly ? [hc("Tổng số",14,1,3), hc("Giải ngân kế hoạch kéo dài",15,1,2), hc("Giải ngân kế hoạch năm",16,1,2)] : [])],
+      [hc("Kế hoạch TTgCP giao",5,1,2), hc("Kế hoạch Bộ, ngành, địa phương triển khai",6,1,2),
+       hc("Tổng số",8,1,2), hc("Trong đó",9,2), hc("Tổng số",11,1,2), hc("Trong đó",12,2)],
+      [hc("Thanh toán khối lượng hoàn thành",9), hc("Vốn tạm ứng theo chế độ chưa thu hồi",10),
+       hc("Thanh toán khối lượng hoàn thành",12), hc("Vốn tạm ứng theo chế độ chưa thu hồi",13)]
+    ];
+    const formula = monthly
+      ? ["1","2","3 = 4 + 6","4","5","6","7 = 8 + 11","8 = 9 + 10","9","10","11 = 12 + 13","12","13","14 = 15 + 16","15","16","17"]
+      : ["1","2","3 = 4 + 6","4","5","6","7 = 8 + 11","8 = 9 + 10","9","10","11 = 12 + 13","12","13","14"];
+    return {rows:rows, formula:formula};
+  }
+  const prevTxt = period==="ky-12-thang" ? "30/11/" + year
+    : (m===1 ? "31/12/" + (year-1) : lastDay(m-1,year) + "/" + (m-1) + "/" + year);
+  const endTxt = f==="04b" ? "đến hết ngày " + prevTxt
+    : "đến hết ngày " + (period==="ky-6-thang" ? "30/6/" + year : "31/12/" + year);
+  return { rows:[
+    [hc("STT",1,1,4), hc("Nội dung",2,1,4), hc("Dự toán năm " + year,3,4),
+     hc("Lũy kế giải ngân (Từ 01/01/" + year + " " + endTxt + ")",7,2)],
+    [hc("Tổng dự toán sử dụng trong năm",3,1,3), hc("Trong đó",4,3),
+     hc("Tổng số",7,1,3), hc("Tỷ lệ (%)",8,1,3)],
+    [hc("Dự toán năm trước chuyển sang" + (f==="04d" ? " (nếu có)" : ""),4,1,2),
+     hc("Dự toán giao trong năm",5,2)],
+    [hc("TTg giao",5), hc("Bộ, cơ quan trung ương, địa phương triển khai chi tiết",6)]
+  ], formula:["1","2","3 = 4 + 5","4","5","6","7","8 = 7/3"] };
+}
+function submissionNoteText(){
+  if (me.id !== CAP_TINH.id) return "";
+  const sub = submittedUnits();
+  const blank = sub.filter(u=>!sideNonZero(DB.data[periodKey()]?.[u.id], [0,1,2,3,4,5])).length;
+  return sub.length >= 96
+    ? "Biểu cộng đủ " + sub.length + "/96 đơn vị đã nộp" + (blank ? ", trong đó " + blank + " đơn vị nộp trắng" : "") + "."
+    : "【Chờ chốt】 Biểu chỉ cộng " + sub.length + "/96 đơn vị đã nộp" +
+      (blank ? " (trong đó " + blank + " đơn vị nộp trắng)" : "") +
+      ", chưa phải số toàn tỉnh; cách trình bày nộp trắng chờ chốt.";
+}
+$("btnXls").onclick = () => {
+  const f = formId, cols = colList(f), inputs = inputCols(f), nc = noteCol(f);
+  const nCol = cols.length + 2, body = allRows(f);
+  const meta = metaOf(me.id);
+  const unitName = motDong(me.id===CAP_TINH.id ? "ỦY BAN NHÂN DÂN TỈNH QUẢNG NGÃI" : ("ỦY BAN NHÂN DÂN " + me.ten).toUpperCase());
+  const orgLine = me.id===CAP_TINH.id ? unitName
+    : unitName + "\n【Chờ chốt】 tên cơ quan báo cáo cấp xã chờ văn bản của tỉnh";
+  const dateTxt = ngayBaoCaoTxt(meta.reportDate);
+  const widths = (f==="04b"||f==="04d") ? [7,38,17,16,16,18,16,13]
+    : f==="04a" ? [6,28,17,16,16,16,17,16,16,16,17,16,16,17,16,16,14]
+    : [7,34,17,16,16,16,17,16,16,16,17,16,16,16];
+  const totalWidth = widths.reduce((a,b)=>a+b,0);
+  /* Vòng 20 riêng: ước dòng thân tờ theo bề rộng dựng thật của Mc
+     đứng riêng (taoXetMcDungRieng) thay đếm 1 ký tự — dãy Mc cực
+     dài không chữ gốc dựng vòng chấm nền, từ dài hơn ô gộp bị
+     LibreOffice bẻ gần như mỗi dấu một dòng tràn dưới chân trang/
+     quá mép dưới ở 04a–04d (điểm còn vòng 19). Tính mỗi Mc đứng
+     riêng bằng nửa dòng hiển thị: khối đầu tờ chia hàng tối đa 12
+     dòng ước tính thì mỗi hàng chứa tối đa khoảng 24 Mc đứng
+     riêng, từ chứa chúng vừa bề rộng ô nên không bẻ mỗi dấu một
+     dòng nữa; Mc gắn chữ gốc và chữ thường đếm như cũ nên ca
+     thường/tên dài nhất danh mục không đổi dòng/chiều cao.
+     Vòng 25 riêng: emoji trình bày đầy đủ (kể cả chỉ báo vùng cờ)
+     và thẻ cờ ước bề rộng emoji đầy đủ (3 đơn vị thay độ dài
+     UTF-16), tông da gắn emoji gốc giữ đếm cũ — ước cũ thấp hơn bề rộng glyph
+     thật nên hàng khai thiếu chiều cao. Tông da đứng riêng không
+     emoji gốc thì LibreOffice không bẻ dòng giữa các tông da (dãy
+     tông da là một từ không ngắt được, tràn ngang qua cột số/glyph
+     bị cắt khi dãy dài hơn một dòng in): tính mỗi tông da riêng
+     1,59 dòng ước tính để hàng tiếp nối tối đa 16 dòng chỉ chứa tối
+     đa 10 tông da, vừa một dòng in thật ngay ở cột Nội dung hẹp
+     nhất (28) và chiều cao khai chứa đủ dòng glyph emoji. Chữ
+     thường/keycap/Mc/Me đếm như cũ nên ca thường không đổi.
+     Vòng 26 riêng: tông da gắn với ký tự trước không phải chính
+     tông da/ZWJ (kể cả chữ, số, dấu câu, khoảng trắng, Me, chỉ
+     báo vùng, emoji không phải gốc sửa đổi, VS15/VS16 chen giữa)
+     không còn tính đứng riêng 1,59 dòng: sau gốc sửa đổi
+     Emoji_Modifier_Base (bỏ qua VS15/VS16) tính 0 vì glyph hợp
+     nhất đã tính ở gốc (gốc sửa đổi tính đủ 3 đơn vị emoji kể cả
+     gốc trình bày chữ), sau ký tự khác tính bề rộng glyph đầy
+     đủ 3 đơn vị như emoji riêng để không tràn biên hàng/cột.
+     Tông da đứng riêng, tông da thứ hai (kể cả VS15/VS16 chen
+     giữa hai tông da) và tông da kề ZWJ không gốc vẫn tính
+     1,59 dòng như cũ. */
+  const linesFor = (text,w)=>{
+    const charsPerLine = Math.max(4, w*0.92);
+    return chuanHoaXuat(text).split("\n").reduce((sum,line)=>{
+      const xetMc = taoXetMcDungRieng();
+      let eff = 0, prevBase = "";
+      for (const ch of line){
+        const cp = ch.codePointAt(0);
+        if (xetMc(ch)) eff += charsPerLine/2;
+        else if (cp >= 0x1F3FB && cp <= 0x1F3FF){
+          const prevCp = prevBase ? prevBase.codePointAt(0) : -1;
+          if (prevBase && prevBase !== "\u200D" &&
+              !(prevCp >= 0x1F3FB && prevCp <= 0x1F3FF))
+            eff += /\p{Emoji_Modifier_Base}/u.test(prevBase) ? 0 : 3;
+          else eff += charsPerLine*1.59;
+        }
+        else if ((cp >= 0xE0020 && cp <= 0xE007F) ||
+            /\p{Emoji_Presentation}|\p{Emoji_Modifier_Base}/u.test(ch)) eff += 3;
+        else eff += ch.length;
+        if (cp !== 0xFE0E && cp !== 0xFE0F) prevBase = ch;
+      }
+      return sum + Math.max(1, Math.ceil(eff / charsPerLine));
+    }, 0);
+  };
+  const faceHeight = text => Math.max(15, linesFor(text,totalWidth)*15);
+  /* Tiền tố dài nhất (theo điểm mã) còn ước tối đa maxLines dòng ở
+     bề rộng w, để cắt khối đầu tờ/ghi chú chứa dãy Mc theo dòng
+     ước tính thay số ký tự; ít nhất một điểm mã. */
+  const maxPrefixByLines = (text,w,maxLines)=>{
+    const a = [...text];
+    let lo = 1, hi = a.length;
+    while (lo < hi){
+      const mid = Math.ceil((lo + hi)/2);
+      if (linesFor(a.slice(0,mid).join(""),w) <= maxLines) lo = mid;
+      else hi = mid - 1;
+    }
+    return a.slice(0,lo).join("").length;
+  };
+  /* Tên cơ quan/dòng kèm theo cực dài: chia thành nhiều hàng tiếp
+     nối mỗi hàng tối đa 12 dòng ước tính (180pt), giữ nguyên văn
+     từng ký tự (ghép các hàng lại đúng chuỗi gốc, không cắt ngắn
+     tên cơ quan), ưu tiên ngắt sau khoảng trắng/xuống dòng nếu
+     không quá sớm; ca thường một hàng như cũ. Khối đầu tờ cao hơn
+     một trang thì các hàng tự chảy sang trang sau, ngắt trang
+     trước hàng đầu cột vẫn theo ngưỡng cũ ở dưới. */
+  /* Vòng 28 riêng: khối chữ gộp (tên cơ quan/dòng kèm theo, ghi
+     chú đầu/cuối tờ) chứa dải nối ZWJ rộng hơn một dòng của khối
+     hoặc biên ZWJ phải tách cưỡng bức (xem chú thích vòng 28 ở
+     chunkLongName) thì chia trước bằng chunkLongName theo bề rộng
+     khối gộp, cắt tại biên đơn vị sau ZWJ; không có dải/biên như
+     vậy giữ nguyên cách chia cũ nên ca thường không đổi. */
+  const splitHeadLine = (text,w)=>{
+    const daiChunks = chunkLongName(text,w,12,true);
+    if (daiChunks.length > 1)
+      return daiChunks.flatMap(t=>splitHeadLineCu(t,w));
+    return splitHeadLineCu(text,w);
+  };
+  const splitHeadLineCu = (text,w)=>{
+    const lines = linesFor(text,w);
+    if (lines <= 12) return [text];
+    /* Tên thường dài (không Mc đứng riêng) một hàng cao tối đa
+       27 dòng (405pt, dưới trần Excel 409pt) giữ nguyên bố cục cũ
+       như tên 1.000 ký tự vòng 17; chỉ chia khi có Mc đứng riêng
+       hoặc hàng cao hơn trần. */
+    if (lines <= 27){
+      const xetMc = taoXetMcDungRieng();
+      let coMcDungRieng = false;
+      for (const ch of text) if (xetMc(ch)) { coMcDungRieng = true; break; }
+      if (!coMcDungRieng) return [text];
+    }
+    const chunks = [];
+    let rest = text;
+    while (linesFor(rest,w) > 12){
+      let limit = maxPrefixByLines(rest,w,12);
+      const head = rest.slice(0,limit);
+      const br = Math.max(head.lastIndexOf("\n"), head.lastIndexOf(" "));
+      if (br >= limit*0.5) limit = br + 1;
+      chunks.push(rest.slice(0,limit));
+      rest = rest.slice(limit);
+    }
+    if (rest) chunks.push(rest);
+    return chunks;
+  };
+  /* Chữ mặt tờ/ghi chú cuối tờ dài: chia thành nhiều hàng gộp hết bề ngang,
+     mỗi hàng tối đa 12 dòng hiển thị (180pt), để không hàng nào khai cao
+     quá 409pt (giới hạn Microsoft Excel) hay vắt qua chân trang. Chia theo
+     cả số dòng xuống dòng (ghi chú nhiều dòng ngắn ít ký tự vẫn phải xuống
+     hàng mới, không kẹp một hàng) lẫn độ dài từng dòng (dòng dài cắt ở dấu
+     chấm phẩy/khoảng trắng), giữ toàn văn. */
+  const splitFaceText = rawText => {
+    const text = chuanHoaXuat(rawText);
+    const daiChunks = chunkLongName(text,totalWidth,12,true);
+    if (daiChunks.length > 1)
+      return daiChunks.flatMap(t=>splitFaceTextCu(t));
+    return splitFaceTextCu(text);
+  };
+  const splitFaceTextCu = rawText => {
+    const text = chuanHoaXuat(rawText);
+    const maxLines = 12;
+    if (linesFor(text,totalWidth) <= maxLines) return [text];
+    const pieces = []; // {t, sep: dấu nối với mảnh trước nếu cùng một hàng}
+    String(text).split("\n").forEach((line,li)=>{
+      let rest = line, sep = li ? "\n" : "";
+      while (linesFor(rest,totalWidth) > maxLines){
+        /* Vòng 20 riêng: giới hạn cắt theo dòng ước tính (dãy Mc
+           đứng riêng ít ký tự nhưng nhiều dòng dựng thật), không
+           theo số ký tự như trước. */
+        const maxChars = maxPrefixByLines(rest,totalWidth,maxLines);
+        let cut = rest.lastIndexOf("; ", maxChars);
+        if (cut < maxChars*0.5) cut = rest.lastIndexOf(" ", maxChars);
+        if (cut < maxChars*0.5){
+          pieces.push({t:rest.slice(0, maxChars), sep:sep});
+          rest = rest.slice(maxChars); sep = ""; continue;
+        }
+        pieces.push({t:rest.slice(0, rest[cut] === ";" ? cut+1 : cut).trim(), sep:sep});
+        rest = rest.slice(cut+1).trim(); sep = " ";
+      }
+      pieces.push({t:rest, sep:sep});
+    });
+    const chunks = []; let cur = null;
+    for (const p of pieces){
+      if (cur === null){ cur = p.t; continue; }
+      const cand = cur + p.sep + p.t;
+      if (linesFor(cand,totalWidth) <= maxLines) cur = cand;
+      else { chunks.push(cur); cur = p.t; }
+    }
+    if (cur !== null) chunks.push(cur);
+    return chunks;
+  };
+  /* Vòng 24 riêng (áp cách web): tên nội dung thân biểu dãy dấu
+     keycap/Me+Mn/Mc cực dài ở cột Nội dung hẹp ước thành hàng chục
+     dòng, một hàng khai cao kẹp trần 409pt không chia qua trang
+     được nên glyph đè chân trang/bị cắt ngoài mép giấy (tên Mc
+     U+A9C0 lặp 64 ở 04c/04d). Chia tên ước quá 16 dòng thành hàng
+     tiếp nối, mỗi hàng tối đa 16 dòng ước tính (240pt) theo bề
+     rộng cột Nội dung, giữ toàn văn tên (ghép các hàng lại đúng
+     nguyên văn, kể cả khoảng trắng và thụt đầu dòng). Điểm cắt
+     giữa hai cụm dấu: chữ gốc kèm dấu tổ hợp/Mc/Me đầu dãy, các
+     cụm Me+Mn/keycap/Mc tiếp theo tách riêng; riêng cụm keycap
+     chữ gốc + dấu chọn biến thể + Me giữ nguyên một cụm và chuỗi
+     nối ZWJ không cắt giữa. Tên ước ≤16 dòng giữ một hàng như cũ
+     nên ca thường không đổi.
+     Vòng 25 riêng (đưa giữ cụm của web sang): chỉ báo vùng thứ hai
+     của cặp cờ, tông da ngay sau emoji gốc và thẻ cờ trong chuỗi
+     cờ thẻ (sau cờ đen U+1F3F4) giữ cùng cụm trước, không cắt giữa
+     cặp cờ/giữa emoji với tông da; tông da không emoji gốc và thẻ
+     cờ đứng riêng tách cụm để cắt hàng được. Me đầu tiên của cụm
+     giữ với chữ gốc + Mn đi trước (keycap Mn đứng trước Me), chỉ
+     tách Me khi cụm hiện tại đã chứa Me/Mc.
+     Vòng 26 riêng: không cắt trước tông da — tông da giữ với mọi
+     ký tự trước không phải chính tông da/ZWJ (bỏ qua VS15/VS16
+     khi xét ký tự trước, nên emoji+VS16+tông da, tim+VS16+tông
+     da, chữ/số/dấu câu/khoảng trắng/Me/chỉ báo vùng/emoji không
+     phải gốc sửa đổi + tông da đều một cụm); tông da đứng riêng
+     và tông da thứ hai vẫn tách cụm để cắt hàng được. Chuỗi ZWJ
+     chỉ giữ khi hai phía là emoji gốc thật (cụm trước chứa emoji
+     gốc Extended_Pictographic từ U+203C, ký tự sau ZWJ cũng là
+     emoji gốc như vậy; ©/®/™, tông da, chỉ báo vùng, thẻ cờ
+     không phải gốc) — tông da không gốc tách cụm kể cả kề ZWJ,
+     nên ZWJ+tông da/tông da+ZWJ lặp dài không còn dính một cụm
+     tràn mép/đè chân trang; ZWJ gia đình/emoji hợp lệ giữ nguyên.
+     Cụm mở đầu bằng dấu tổ hợp/tông da/ZWJ/thẻ cờ làm tràn hàng
+     thì kéo cụm gốc cuối hàng trước xuống cùng (kèm các cụm mồ
+     côi đi sau cụm gốc đó nếu vừa hàng), trừ khi hàng trước chỉ
+     còn một cụm hoặc toàn tông da/ZWJ, để hàng tiếp nối không mở
+     đầu bằng dấu/tông da mồ côi. Riêng tông da gắn sau chữ/dấu
+     câu/dấu tổ hợp (không phải emoji gốc/số/khoảng trắng/chỉ báo
+     vùng) LibreOffice không bẻ dòng giữa các đơn vị nên dải glyph
+     vượt biên cột Nội dung dù chiều cao ước đủ: hàng chứa các cụm
+     như vậy bị trần bề rộng glyph một dòng cột, chia hàng tiếp
+     nối sớm hơn, không đổi ước chiều cao glyph đầy đủ ở trên.
+     Vòng 27 riêng: cụm ZWJ khổng lồ một cụm (emoji gốc nối ZWJ
+     kèm tông da/Mc/thẻ cờ lặp dài) trước đây thành một hàng ước
+     quá 16 dòng, khai tới kẹp trần 409pt, glyph lọt chân trang
+     hoặc bị cắt; chuỗi ZWJ hợp lệ cực dài ước vừa 16 dòng nhưng
+     dải glyph không ngắt dòng được tràn mép phải/đè cột số, tông
+     da đứng trước ZWJ (kể cả sau ©) cũng dính dải như vậy. Nay
+     cụm ước quá 16 dòng hoặc dải nối ZWJ rộng hơn một dòng cột
+     Nội dung được tách trong cụm tại biên đơn vị gốc sau ZWJ
+     (đơn vị gồm gốc kèm tông da/Me/Mc/thẻ cờ đi theo, không mở
+     đầu hàng bằng ZWJ/tông da, không cắt trước tông da có gốc,
+     không cắt giữa cặp chỉ báo vùng/thẻ cờ), rồi đóng gói hàng
+     tiếp nối với trần bề rộng dải nối ZWJ một dòng cột: dải đang
+     nối ZWJ (gốc emoji sau ZWJ, hoặc tông da/dấu tổ hợp ngay
+     trước ZWJ nối sang gốc kế tiếp) cộng đơn vị mới quá bề rộng
+     một dòng thì sang hàng mới, tối đa khoảng 10 đơn vị emoji
+     một hàng ở cột hẹp nhất. Tông da ngay sau ZWJ không tính
+     nối dải vì ước tông da đứng riêng 1,59 dòng đã trần sẵn
+     (ca emoji+ZWJ+tông da giữ nguyên điểm cắt), ca thường và ca
+     không dải ZWJ quá một dòng giữ nguyên một hàng/điểm cắt.
+     Vòng 28 riêng: ZWJ đứng ngay trước emoji gốc mà ký tự trước
+     ZWJ (bỏ qua VS15/VS16) không phải emoji gốc/tông da/thẻ cờ
+     của chuỗi hợp lệ (chữ/số/khoảng trắng/dấu câu/CJK/dấu tổ
+     hợp/keycap/cờ chỉ báo vùng/©/® + ZWJ + emoji) thì glyph emoji
+     sau ZWJ bị nuốt trên mặt in dù tên ngắn vừa một hàng: tách
+     hàng cưỡng bức tại biên đó, hàng trước kết thúc bằng ký tự +
+     ZWJ, emoji sang hàng tiếp nối. Riêng ©/®/số/khoảng trắng +
+     tông da + ZWJ + emoji hiện đủ khi ngắn nhưng dải nối bị ngắt
+     ở cụm ©/®/số/khoảng trắng + tông da + ZWJ kế tiếp nên tên dài
+     thành một hàng glyph bị cắt: coi cụm đó là dải nối khi đóng
+     gói để trần bề rộng dải một dòng chia hàng. Ký hiệu trình bày
+     chữ kèm VS16 (☀️/♥️/✈️/™️, ©/☀ sau tông da + ZWJ) dựng glyph
+     đầy đủ nên beRongDai/beRongGlyph tính mọi Extended_Pictographic
+     rộng 3 như emoji; linesFor giữ nguyên vì ước mỗi đơn vị như
+     vậy đã bằng bề rộng dải (ký hiệu + VS16 + ZWJ = 3) và đổi nó
+     sẽ lệch chiều cao/điểm cắt ca ♥️ + tông da hồi quy. Khối chữ
+     gộp hết bề ngang (ghi chú đầu/cuối tờ, tên cơ quan/dòng kèm
+     theo) áp cùng trần dải theo bề rộng một dòng của khối qua
+     chunkLongName(...,12,true).
+     Vòng 29 riêng: biên ZWJ sau tông da chỉ miễn tách khi gốc
+     gắn tông da (bỏ qua VS15/VS16 và tông da thứ hai) là
+     Extended_Pictographic (kể cả ©/®/™/☀/emoji gốc); tông da
+     đứng riêng/gắn chữ/số/khoảng trắng/cờ chỉ báo vùng/keycap
+     thì tách cưỡng bức kể cả tên ngắn, thẻ cờ ngay trước ZWJ
+     (kể cả cờ thẻ hợp lệ, lớp làm sạch lược thẻ thành khoảng
+     trắng sinh biên không hợp lệ) luôn tách bất kể gốc. Dải
+     ©/® nối ZWJ vào trần bề rộng dải như ☀️/♥️/✈️/™️ (cụm sau
+     bắt đầu Extended_Pictographic kể cả dưới U+203C là nối dải),
+     không đổi biên tách ©/®+ZWJ+emoji. Ghi chú ngắn cột Ghi chú
+     chứa biên cưỡng bức chuyển toàn văn khối cuối tờ như ghi chú
+     dài thay giữ trong ô mất glyph. */
+  const laGocEmojiXuat = ch => {
+    const cp = ch.codePointAt(0);
+    return cp >= 0x203C && !(cp >= 0x1F1E6 && cp <= 0x1F1FF) &&
+      !(cp >= 0x1F3FB && cp <= 0x1F3FF) &&
+      !(cp >= 0xE0020 && cp <= 0xE007F) &&
+      /\p{Extended_Pictographic}/u.test(ch);
+  };
+  /* Biên ZWJ phải tách hàng cưỡng bức: a[i] ngay sau ZWJ. Gốc
+     emoji (từ U+203C) sau ZWJ mà ký tự trước ZWJ không phải gốc
+     emoji hợp lệ thì tách; riêng tông da/thẻ cờ trước ZWJ còn
+     nuốt cả glyph Extended_Pictographic dưới U+203C (©/®) khi
+     gốc gắn kèm không hợp lệ/thẻ cờ, nên xét cả ©/® ở hai họ đó,
+     ca a+ZWJ+© hiện đủ giữ nguyên.
+     Vòng 30 riêng: cụm trước ZWJ chứa Mc (Mc ngay trước ZWJ hoặc
+     Mn/Me/VS chen sau Mc, kể cả Mc gắn gốc emoji/ký hiệu như
+     👍+Mc+ZWJ+©) thì ©/® sau ZWJ là biên cưỡng bức, không thì
+     glyph ©/® bị nuốt; a+ZWJ+©/® không Mc hiện đủ giữ nguyên.
+     Chữ cái (lớp L, kể cả VS/Mn/Me chen giữa chữ và ZWJ) + ZWJ +
+     tông da cũng tách tại biên: không tách thì khối tông da vẽ
+     đè glyph chữ, CJK rộng mất hẳn; số/khoảng trắng/emoji/©/®/
+     thẻ cờ + ZWJ + tông da hiện đủ giữ nguyên.
+     Vòng 31 riêng: khi lùi tìm gốc chữ cái trước ZWJ + tông da
+     bỏ qua mọi dấu lớp M (kể cả Mc, vd क+Mc U+093E+ZWJ+tông da,
+     A/漢+Mc(+Mn)+ZWJ+tông da) như bản web — trước đây dừng tại
+     Mc nên cụm chữ bị khối tông da đè/mất, ghi chú ngắn cùng họ
+     giữ trong ô. Đồng thời chữ cái (lớp L, xét dấu tổ hợp/VS
+     chen) + tông da trực tiếp không ZWJ (A/漢/ế + tông da, kể cả
+     A/漢 + tông da + ZWJ + tông da ở tông da đầu tiên) cũng là
+     biên cưỡng bức tách hàng ngay trước tông da, ghi chú ngắn
+     chuyển khối cuối tờ qua coBienCuongBuc; số/©/®/emoji gốc
+     sửa đổi + tông da và a+ZWJ+©/® hiện đủ giữ nguyên. */
+  const laBienCuongBucXuat = (a,i) => {
+    if (i < 1) return false;
+    const cpSau = a[i].codePointAt(0);
+    if (cpSau >= 0x1F3FB && cpSau <= 0x1F3FF){
+      /* Vòng 32 riêng: lùi tìm gốc bỏ qua MỌI ZWJ liên tiếp cùng
+         dấu lớp M/VS15/VS16 chen ở bất kỳ vị trí nào giữa gốc và
+         tông da (chữ cái+ZWJ kép+tông da; chữ cái+ZWJ+dấu/VS chen
+         sau ZWJ+tông da) — trước đây dừng tại ZWJ còn lại nên cụm
+         chữ bị khối tông da đè/mất, ghi chú ngắn không chuyển cuối
+         tờ. Gốc cưỡng bức gồm chữ cái (lớp L) và gốc ký hiệu/số
+         dạng bao chưa hiện đủ (Ⓐ/ⓐ/⑴/⒈/㊣/㊑/⒜, số dạng
+         Ⅻ/½/² cùng họ khoảng bao/số dạng); giữ nguyên miễn cho
+         số thường/©/®/👍 gốc sửa đổi/#/☀/keycap/ℹ/🅰 đã chứng
+         minh hiện đủ (ℹ U+2139, 🅰 U+1F170 ngoài khoảng dưới). */
+      let k = i - 1;
+      while (k >= 0 && (a[k] === "\u200D" || a[k] === "\uFE0E" ||
+          a[k] === "\uFE0F" || /\p{M}/u.test(a[k]))) k--;
+      if (k < 0) return false;
+      if (/\p{L}/u.test(a[k])) return true;
+      const gocCp = a[k].codePointAt(0);
+      return (gocCp >= 0x2460 && gocCp <= 0x24FF) ||
+        (gocCp >= 0x3200 && gocCp <= 0x33FF) ||
+        (gocCp >= 0x1F100 && gocCp <= 0x1F10A) ||
+        (gocCp >= 0x2150 && gocCp <= 0x218F) ||
+        (gocCp >= 0x2070 && gocCp <= 0x209F) ||
+        gocCp === 0x00B2 || gocCp === 0x00B3 || gocCp === 0x00B9 ||
+        (gocCp >= 0x00BC && gocCp <= 0x00BE);
+    }
+    if (a[i-1] !== "\u200D") return false;
+    let j = i - 2;
+    while (j >= 0 && (a[j] === "\uFE0E" || a[j] === "\uFE0F")) j--;
+    if (j < 0) return laGocEmojiXuat(a[i]);
+    if (a[i] === "©" || a[i] === "®"){
+      let k = j;
+      while (k >= 0 && (a[k] === "\uFE0E" || a[k] === "\uFE0F" ||
+          /\p{M}/u.test(a[k]))){
+        if (/\p{Mc}/u.test(a[k])) return true;
+        k--;
+      }
+    }
+    const cp = a[j].codePointAt(0);
+    if (cp >= 0xE0020 && cp <= 0xE007F)
+      return /\p{Extended_Pictographic}/u.test(a[i]);
+    if (cp >= 0x1F3FB && cp <= 0x1F3FF){
+      let k = j - 1;
+      while (k >= 0 && (a[k] === "\uFE0E" || a[k] === "\uFE0F" ||
+          (a[k].codePointAt(0) >= 0x1F3FB &&
+           a[k].codePointAt(0) <= 0x1F3FF))) k--;
+      return (k < 0 || !/\p{Extended_Pictographic}/u.test(a[k])) &&
+        /\p{Extended_Pictographic}/u.test(a[i]);
+    }
+    return laGocEmojiXuat(a[i]) && !laGocEmojiXuat(a[j]);
+  };
+  const coBienCuongBuc = text =>
+    [...text].some((ch,i,a)=>laBienCuongBucXuat(a,i));
+  const markClusters = text => {
+    const clusters = [];
+    let cur = "", prev = "", prevBase = "", riTail = 0;
+    let curCoMeMc = false, chuoiTheCo = false, curCoGocEmoji = false;
+    const laGocEmoji = ch => {
+      const cp = ch.codePointAt(0);
+      return cp >= 0x203C && !(cp >= 0x1F1E6 && cp <= 0x1F1FF) &&
+        !(cp >= 0x1F3FB && cp <= 0x1F3FF) &&
+        !(cp >= 0xE0020 && cp <= 0xE007F) &&
+        /\p{Extended_Pictographic}/u.test(ch);
+    };
+    for (const ch of text){
+      const cp = ch.codePointAt(0);
+      const laRI = cp >= 0x1F1E6 && cp <= 0x1F1FF;
+      const laTongDa = cp >= 0x1F3FB && cp <= 0x1F3FF;
+      const laTheCo = cp >= 0xE0020 && cp <= 0xE007F;
+      const prevBaseCp = prevBase ? prevBase.codePointAt(0) : -1;
+      let giuCungTruoc = false;
+      if (cur !== ""){
+        if (ch === "\u200D") giuCungTruoc = true;
+        else if (prev === "\u200D")
+          giuCungTruoc = /^[\u200D]+$/u.test(cur) ||
+            (curCoGocEmoji && laGocEmoji(ch));
+        else if (laTongDa)
+          /* Vòng 32 riêng: cụm mồ côi mở đầu bằng dấu lớp M (dấu
+             chen sau ZWJ, vd A+ZWJ+Mn/Mc/Me+tông da) không giữ tông
+             da cùng cụm — giữ thì biên cưỡng bức trước tông da nằm
+             trong cụm, xét cụm riêng không thấy gốc chữ cái ở cụm
+             trước nên không tách hàng, glyph bị đè. Tông da tách
+             cụm riêng để laTachCuongBuc xét toàn văn trước cụm. */
+          giuCungTruoc = prevBase !== "" && prevBase !== "\u200D" &&
+            !(prevBaseCp >= 0x1F3FB && prevBaseCp <= 0x1F3FF) &&
+            !/^\p{M}/u.test(cur);
+        else giuCungTruoc = (laRI && riTail % 2 === 1) ||
+          (laTheCo && chuoiTheCo);
+      }
+      const startNew = cur !== "" && !giuCungTruoc &&
+        (prev === "\u200D" || !/\p{M}/u.test(ch) ||
+          (/\p{Me}/u.test(ch) && curCoMeMc) ||
+          (/\p{Mc}/u.test(ch) && /\p{Mc}/u.test(prev)));
+      if (startNew){
+        clusters.push(cur); cur = ch;
+        riTail = laRI ? 1 : 0;
+        curCoMeMc = /[\p{Me}\p{Mc}]/u.test(ch);
+        chuoiTheCo = cp === 0x1F3F4;
+        curCoGocEmoji = laGocEmoji(ch);
+      } else {
+        cur += ch;
+        riTail = laRI ? riTail + 1 : 0;
+        if (/[\p{Me}\p{Mc}]/u.test(ch)) curCoMeMc = true;
+        chuoiTheCo = cp === 0x1F3F4 || (laTheCo && chuoiTheCo);
+        if (laGocEmoji(ch)) curCoGocEmoji = true;
+      }
+      if (cp !== 0xFE0E && cp !== 0xFE0F) prevBase = ch;
+      prev = ch;
+    }
+    if (cur) clusters.push(cur);
+    return clusters;
+  };
+  const chunkLongName = (text,w,maxLines=16,chiDaiZWJ=false)=>{
+    const laMoCoi = cluster => {
+      const ch = [...cluster][0], cp = ch.codePointAt(0);
+      return ch === "\u200D" || /\p{M}/u.test(ch) ||
+        (cp >= 0x1F3FB && cp <= 0x1F3FF) ||
+        (cp >= 0xE0020 && cp <= 0xE007F);
+    };
+    const toanTongDa = piece => piece.every(cluster =>
+      [...cluster].every(ch => /\s/u.test(ch) || ch === "\u200D" ||
+        (ch.codePointAt(0) >= 0x1F3FB && ch.codePointAt(0) <= 0x1F3FF)));
+    const coGoc = cluster => [...cluster].some(ch => {
+      const cp = ch.codePointAt(0);
+      return !/\s/u.test(ch) && ch !== "\u200D" && !/\p{M}/u.test(ch) &&
+        !(cp >= 0x1F3FB && cp <= 0x1F3FF) &&
+        !(cp >= 0xE0020 && cp <= 0xE007F);
+    });
+    const laDaiTongDa = cluster => {
+      const a = [...cluster];
+      for (let i = 0; i < a.length; i++){
+        const cp = a[i].codePointAt(0);
+        if (cp < 0x1F3FB || cp > 0x1F3FF) continue;
+        let j = i - 1;
+        while (j >= 0 && (a[j] === "\uFE0E" || a[j] === "\uFE0F")) j--;
+        if (j < 0) continue;
+        const base = a[j], baseCp = base.codePointAt(0);
+        if (base !== "\u200D" && !/\s/u.test(base) &&
+            !(baseCp >= 0x30 && baseCp <= 0x39) &&
+            !(baseCp >= 0x1F1E6 && baseCp <= 0x1F1FF) &&
+            !(baseCp >= 0x1F3FB && baseCp <= 0x1F3FF) &&
+            !/\p{Extended_Pictographic}/u.test(base)) return true;
+      }
+      return false;
+    };
+    const beRongGlyph = t => [...t].reduce((sum,ch) => {
+      const cp = ch.codePointAt(0);
+      return sum + ((cp >= 0x1F3FB && cp <= 0x1F3FF) ||
+        (cp >= 0xE0020 && cp <= 0xE007F) ||
+        /\p{Extended_Pictographic}/u.test(ch)
+        ? 3 : ch.length);
+    }, 0);
+    /* Vòng 27 riêng: bề rộng dải glyph nối ZWJ (ZWJ/dấu chọn biến
+       thể/thẻ cờ vô hình tính 0, tông da gắn gốc sửa đổi tính 0,
+       tông da còn lại tính glyph đầy đủ, Mc/Me đứng riêng tính
+       nửa dòng như ước dòng) và lối tách cụm quá khổ tại biên
+       đơn vị gốc sau ZWJ, xem chú thích vòng 27 ở trên. */
+    const beRongDong = Math.max(4, w*0.92);
+    const laGocEmoji = ch => {
+      const cp = ch.codePointAt(0);
+      return cp >= 0x203C && !(cp >= 0x1F1E6 && cp <= 0x1F1FF) &&
+        !(cp >= 0x1F3FB && cp <= 0x1F3FF) &&
+        !(cp >= 0xE0020 && cp <= 0xE007F) &&
+        /\p{Extended_Pictographic}/u.test(ch);
+    };
+    const laGocDonVi = ch => {
+      const cp = ch.codePointAt(0);
+      return ch !== "\u200D" && !/\s/u.test(ch) && !/\p{M}/u.test(ch) &&
+        !(cp >= 0x1F3FB && cp <= 0x1F3FF) &&
+        !(cp >= 0xE0020 && cp <= 0xE007F);
+    };
+    const beRongDai = t => {
+      const xetMc = taoXetMcDungRieng();
+      let eff = 0, prevBase = "";
+      for (const ch of t){
+        const cp = ch.codePointAt(0), mcDungRieng = xetMc(ch);
+        if (ch === "\u200D" || cp === 0xFE0E || cp === 0xFE0F ||
+            (cp >= 0xE0020 && cp <= 0xE007F)) eff += 0;
+        else if (mcDungRieng) eff += beRongDong/2;
+        else if (cp >= 0x1F3FB && cp <= 0x1F3FF)
+          eff += prevBase && /\p{Emoji_Modifier_Base}/u.test(prevBase) ? 0 : 3;
+        else if (/\p{Extended_Pictographic}/u.test(ch)) eff += 3;
+        else eff += ch.length;
+        if (cp !== 0xFE0E && cp !== 0xFE0F) prevBase = ch;
+      }
+      return eff;
+    };
+    const laNoiZWJ = (truoc,sau) => {
+      if (!truoc.endsWith("\u200D") || !sau) return false;
+      const dau = [...sau][0];
+      if (!laGocDonVi(dau) &&
+          !/^\s[\uFE0E\uFE0F]?[\u{1F3FB}-\u{1F3FF}]\u200D/u.test(sau))
+        return false;
+      const a = [...truoc], truocZWJ = a[a.length-2] || "";
+      const cp = truocZWJ ? truocZWJ.codePointAt(0) : -1;
+      return /\p{Extended_Pictographic}/u.test(dau) ||
+        (cp >= 0x1F3FB && cp <= 0x1F3FF) ||
+        /\p{M}/u.test(truocZWJ) ||
+        /^(?:©|®)[\uFE0E\uFE0F]?[\u{1F3FB}-\u{1F3FF}]\u200D/u.test(sau);
+    };
+    /* Vòng 30 riêng: tông da thứ hai tách cụm riêng [🏽+ZWJ] sau
+       cụm [gốc+🏽] nên trần dải reset giữa cụm, chuỗi
+       (©/®/☀️/👍+🏽🏽+ZWJ) lặp đóng gói nhiều đơn vị một hàng,
+       glyph vượt biên cột/chồng nhau/trích thiếu. Cụm mở đầu tông
+       da nối tiếp cụm kết thúc tông da có gốc (hoặc đang trong
+       dải nối ZWJ, tông da thứ ba trở đi) là cùng một dải: trần
+       dải cộng dồn không reset, và cụm tông da thứ hai tính thêm
+       nửa dòng bề rộng dải như Mc đứng riêng (LibreOffice không
+       bẻ dòng giữa các tông da) nên chuỗi dài tách một đơn vị
+       một hàng như web, tên ngắn một đơn vị + gốc kế tiếp vẫn
+       một hàng; tông da đứng riêng dãy dài không gốc giữ ước cũ. */
+    const laTongDaThuHai = (truoc,sau,trongDai) => {
+      if (!truoc || !sau) return false;
+      const dauCp = [...sau][0].codePointAt(0);
+      if (dauCp < 0x1F3FB || dauCp > 0x1F3FF) return false;
+      const a = [...truoc];
+      let k = a.length - 1;
+      while (k >= 0 && (a[k] === "\uFE0E" || a[k] === "\uFE0F")) k--;
+      if (k < 0) return false;
+      const cuoiCp = a[k].codePointAt(0);
+      return cuoiCp >= 0x1F3FB && cuoiCp <= 0x1F3FF &&
+        (trongDai || coGoc(truoc));
+    };
+    const laNoiDai = (truoc,sau,trongDai) =>
+      laNoiZWJ(truoc,sau) || laTongDaThuHai(truoc,sau,trongDai);
+    const beRongCumDai = (truoc,cluster,trongDai) =>
+      beRongDai(cluster) +
+      (laTongDaThuHai(truoc,cluster,trongDai) ? beRongDong/2 : 0);
+    /* Trần dải cuối một dãy cụm (hàng đang đóng gói/phần kéo
+       xuống hàng mới) kèm trạng thái đang trong dải nối ZWJ. */
+    const tinhDaiCuoi = cum => {
+      let dai = 0, trongDai = false, truoc = "";
+      for (const cluster of cum){
+        const noi = truoc !== "" && laNoiDai(truoc,cluster,trongDai);
+        dai = noi ? dai + beRongCumDai(truoc,cluster,trongDai)
+          : beRongDai(cluster);
+        trongDai = noi || cluster.endsWith("\u200D");
+        truoc = cluster;
+      }
+      return {dai:dai, trongDai:trongDai};
+    };
+    /* Biên ZWJ phải tách hàng cưỡng bức (vòng 28–29 riêng, xem
+       laBienCuongBucXuat ở trên). */
+    const laBienCuongBuc = laBienCuongBucXuat;
+    /* Vòng 31 riêng: biên chữ cái + tông da trực tiếp không kết
+       thúc bằng ZWJ ở cụm trước nên xét thẳng laBienCuongBuc tại
+       đầu cụm sau (chỉ đúng khi cụm sau mở đầu tông da gắn chữ
+       cái); các biên cũ vẫn chỉ đúng khi cụm trước kết thúc ZWJ
+       vì laBienCuongBuc tự chặn. */
+    const laTachCuongBuc = (truoc,sau) => {
+      if (!truoc || !sau) return false;
+      const a = [...truoc, ...sau];
+      return laBienCuongBuc(a, [...truoc].length);
+    };
+    const tachCumQuaKho = cluster => {
+      const a = [...cluster];
+      const quaKho = linesFor(cluster,w) > maxLines ||
+        beRongDai(cluster) > beRongDong;
+      if (!quaKho && !a.some((ch,i)=>laBienCuongBuc(a,i)))
+        return [cluster];
+      const units = [];
+      let start = 0;
+      for (let i = 1; i < a.length; i++){
+        /* Vòng 31 riêng: cụm chữ cái + tông da trực tiếp (kể cả
+           dấu tổ hợp/VS chen) tách ngay trước tông da; tông da
+           sau số/©/®/emoji không phải biên nên giữ nguyên cụm. */
+        const cpI = a[i].codePointAt(0);
+        if ((a[i-1] === "\u200D" && laGocDonVi(a[i]) &&
+            (quaKho || laBienCuongBuc(a,i))) ||
+            (cpI >= 0x1F3FB && cpI <= 0x1F3FF &&
+             a[i-1] !== "\u200D" && laBienCuongBuc(a,i))){
+          units.push(a.slice(start,i).join("")); start = i;
+        }
+      }
+      units.push(a.slice(start).join(""));
+      return units;
+    };
+    const clusters = markClusters(text).flatMap(tachCumQuaKho);
+    let daiLonNhat = 0, daiHienTai = 0, cumTruoc = "", trongDai = false;
+    for (const cluster of clusters){
+      const noi = cumTruoc !== "" && laNoiDai(cumTruoc,cluster,trongDai);
+      daiHienTai = noi
+        ? daiHienTai + beRongCumDai(cumTruoc,cluster,trongDai)
+        : beRongDai(cluster);
+      if (daiHienTai > daiLonNhat) daiLonNhat = daiHienTai;
+      trongDai = noi || cluster.endsWith("\u200D");
+      cumTruoc = cluster;
+    }
+    /* Xét biên trên toàn văn trước cụm (gốc của tông da thứ hai
+       nằm ở cụm trước, vd 👍🏽🏽+ZWJ+👍 không tách thừa). */
+    const coTachCuongBuc = clusters.some((cluster,i)=>
+      i > 0 && laTachCuongBuc(clusters.slice(0,i).join(""),cluster));
+    if (chiDaiZWJ && daiLonNhat <= beRongDong && !coTachCuongBuc)
+      return [text];
+    if (linesFor(text,w) <= maxLines && daiLonNhat <= beRongDong &&
+        !coTachCuongBuc &&
+        !(clusters.filter(laDaiTongDa).length > 1 &&
+          beRongGlyph(text) > beRongDong)) return [text];
+    const chunks = [];
+    let piece = [], daiCuoi = 0, trongDaiCuoi = false, truocDayDu = "";
+    for (const cluster of clusters){
+      const pieceText = piece.join("");
+      const cumTruocPiece = piece.length ? piece[piece.length-1] : "";
+      const noiZWJ = piece.length > 0 &&
+        laNoiDai(cumTruocPiece,cluster,trongDaiCuoi);
+      const tranZWJ = noiZWJ &&
+        daiCuoi + beRongCumDai(cumTruocPiece,cluster,trongDaiCuoi) >
+          beRongDong;
+      const tranDai = laDaiTongDa(cluster) && piece.some(laDaiTongDa) &&
+        beRongGlyph(pieceText + cluster) > beRongDong;
+      const tachCuongBuc = piece.length > 0 &&
+        laTachCuongBuc(truocDayDu,cluster);
+      if (piece.length && (tachCuongBuc || tranZWJ || tranDai ||
+          linesFor(pieceText + cluster,w) > maxLines)){
+        let carry = [];
+        /* Vòng 30 riêng: tách cưỡng bức (vd chữ cái+ZWJ+tông da
+           trong khối ghi chú cuối tờ có tiền tố dài) không kéo cụm
+           gốc xuống cùng cụm mồ côi, kéo xuống là dính lại đúng
+           biên phải tách và glyph lại bị đè/nuốt. */
+        if (!tachCuongBuc && laMoCoi(cluster) && piece.length > 1 &&
+            !toanTongDa(piece)){
+          let root = piece.length - 1;
+          while (root >= 0 && !coGoc(piece[root])) root--;
+          if (root > 0 && root < piece.length - 1 &&
+              linesFor(piece.slice(root).join("") + cluster,w) <= maxLines){
+            carry = piece.slice(root);
+            piece = piece.slice(0,root);
+          } else if (root >= 0) carry = [piece.pop()];
+        }
+        chunks.push(piece.join(""));
+        piece = [...carry, cluster];
+        const tinh = tinhDaiCuoi(piece);
+        daiCuoi = tinh.dai; trongDaiCuoi = tinh.trongDai;
+      } else {
+        piece.push(cluster);
+        daiCuoi = noiZWJ
+          ? daiCuoi + beRongCumDai(cumTruocPiece,cluster,trongDaiCuoi)
+          : beRongDai(cluster);
+        trongDaiCuoi = noiZWJ || cluster.endsWith("\u200D");
+      }
+      truocDayDu += cluster;
+    }
+    if (piece.length) chunks.push(piece.join(""));
+    return chunks.length ? chunks : [text];
+  };
+  const anonymous = me.id !== CAP_TINH.id;
+  const headWarn = currentConflictText(anonymous);
+  const headNote = NHAN_MAU + " — " + DAU_CHO + "." +
+    (submissionNoteText() ? " " + submissionNoteText() : "") +
+    (headWarn ? " " + headWarn : "");
+  const head = headerCellsXlsx(f);
+  const headChunks = splitFaceText(headNote);
+  const subtitle = "(Kèm theo báo cáo số " + (demSoBaoCao(meta.reportNo)||"…") + " " + dateTxt + " của " + unitName + ")";
+  const orgWidth = widths.slice(0, Math.max(1,nCol-3)).reduce((a,b)=>a+b,0);
+  /* Vòng 20 riêng: tên cơ quan/dòng kèm theo Mc cực dài chia nhiều
+     hàng tiếp nối (splitHeadLine) thay một hàng kẹp trần 409pt;
+     hàng đầu giữ số biểu ở cột phải như cũ, ca thường một hàng. */
+  const orgChunks = splitHeadLine(orgLine, orgWidth*0.68);
+  const subtitleChunks = splitHeadLine(subtitle, totalWidth*0.75);
+  const rows = [
+    ...orgChunks.map((t,i)=>i===0
+      ? [{v:t, style:"orgline", mergeAcross:Math.max(1,nCol-4)},
+         {v:"Biểu số " + f + "/CTMTQG-" + (f==="04a"||f==="04c" ? "ĐT" : "TX"), style:"formno", index:nCol-1, mergeAcross:1}]
+      : [{v:t, style:"orgline", mergeAcross:Math.max(1,nCol-4)}]),
+    [{v:formTitle(f), style:"title", mergeAcross:nCol-1}],
+    ...subtitleChunks.map(t=>[{v:t, style:"subtitle", mergeAcross:nCol-1}]),
+    [{v:(f==="04c"||f==="04d") ? "Đơn vị: Triệu đồng" : "Đơn vị tính: Triệu đồng", style:"unitline", mergeAcross:nCol-1}],
+    ...headChunks.map(t=>[{v:t, style:"facenote", mergeAcross:nCol-1}]),
+    ...head.rows,
+    head.formula.map(v=>({v:v, style:(f==="04b" || (f==="04a" && v.includes("="))) ? "headnormal" : "headitalic"}))
+  ];
+  const headerHeights = head.rows.map(hr=>Math.max(42, ...hr.filter(c=>!c.mergeDown).map(c=>{
+    const w = widths.slice(c.index-1, c.index-1+1+(c.mergeAcross||0)).reduce((a,b)=>a+b,0);
+    return linesFor(c.v,w)*15;
+  })));
+  head.rows.forEach((hr,ri)=>hr.forEach(c=>{
+    if (!c.mergeDown) return;
+    const w = widths.slice(c.index-1, c.index-1+1+(c.mergeAcross||0)).reduce((a,b)=>a+b,0);
+    const need = linesFor(c.v,w)*15;
+    const have = headerHeights.slice(ri, ri+1+c.mergeDown).reduce((a,b)=>a+b,0);
+    if (need > have) headerHeights[ri] += need - have;
+  }));
+  /* Vòng 17 riêng: hàng tên cơ quan + dòng kèm theo chứa tên đơn vị
+     ước số dòng bảo thủ hơn (bề rộng hiệu dụng 0,68/0,75) để tên
+     thường dài 1.000 ký tự không làm chữ thân tờ in tràn xuống
+     dưới chân trang sát mép dưới; ca thường (tên dài nhất danh
+     mục) số dòng/chiều cao không đổi. Vòng 20 riêng: chiều cao
+     theo từng hàng đã chia, mỗi hàng tối đa 12 dòng ước tính. */
+  const heights = [
+    ...orgChunks.map(t=>Math.max(15, linesFor(t,orgWidth*0.68)*15)),
+    Math.max(36, linesFor(formTitle(f),totalWidth)*18),
+    ...subtitleChunks.map(t=>Math.max(15, linesFor(t,totalWidth*0.75)*15)),
+    15, ...headChunks.map(t=>faceHeight(t)),
+    ...headerHeights, 15
+  ];
+  const firstBody = rows.length + 1;
+  /* Vòng 24 riêng: số hàng Excel của mỗi dòng thân là hàng đầu của
+     nó sau khi tên cực dài đã chia hàng tiếp nối; tham chiếu công
+     thức (leafRowNo) dịch theo số hàng tiếp nối đã thêm, các dòng
+     thân sau dịch xuống đúng số đó. Ca thường mỗi tên một hàng nên
+     số hàng không đổi. */
+  const bodyNameChunks = body.map(row=>
+    chunkLongName("    ".repeat(row.indent||0) + row.ten, widths[1]));
+  const bodyRowNos = [];
+  {
+    let nextRow = firstBody;
+    body.forEach((row,i)=>{
+      bodyRowNos.push(nextRow);
+      nextRow += bodyNameChunks[i].length;
+    });
+  }
+  const leafRowNo = {};
+  body.forEach((row,i)=>{ if (row.leafKey) leafRowNo[row.leafKey] = bodyRowNos[i]; });
+  const formulaFor = (row,c,rn)=>{
+    const ref = cc => xlsxColLetter(cc) + rn; // cột biểu = cột Excel (STT=1, Nội dung=2)
+    const sumOrBlank = (a,b)=>'=IF(AND(' + ref(a) + '="",' + ref(b) + '=""),"",' + 'SUM(' + ref(a) + "," + ref(b) + ")" + ")";
+    if (f==="04a" || f==="04c"){
+      if (c===3) return sumOrBlank(4,6);
+      if (c===8) return sumOrBlank(9,10);
+      if (c===11) return sumOrBlank(12,13);
+      if (c===7) return sumOrBlank(8,11);
+      if (f==="04a" && c===14) return sumOrBlank(15,16);
+    } else {
+      if (c===3) return sumOrBlank(4,5);
+      if (c===8) return '=IF(OR(' + ref(3) + '="",' + ref(3) + '=0,' + ref(7) + '=""),"",' + ref(7) + "/" + ref(3) + "*100)";
+    }
+    if (inputs.includes(c) && row.sumKeys && row.sumKeys.length){
+      let keys = row.sumKeys;
+      if (me.id===CAP_TINH.id && provinceConflict())
+        keys = keys.filter(k=>![0,1,2].includes(+k.split("|")[0]));
+      if (!keys.length) return undefined;
+      const refs = keys.map(k=>xlsxColLetter(c) + leafRowNo[k]);
+      return "=IF(COUNT(" + refs.join(",") + ')=0,"",SUM(' + refs.join(",") + "))";
+    }
+    return undefined;
+  };
+  const longNoteTexts = [];
+  body.forEach((row,i)=>{
+    const rn = bodyRowNos[i], vals = rowValues(row,f);
+    const nameChunks = bodyNameChunks[i];
+    /* Ghi chú cột Ghi chú dài (xã 500 ký tự; tỉnh gộp nhiều đơn vị cùng
+       dòng): ô giữ ngắn, toàn văn xuống khối Ghi chú cuối tờ gộp hết bề
+       ngang, không khai hàng thân biểu cao quá giới hạn Excel. */
+    let noteCell = nc ? (vals[nc] || "") : "";
+    /* Vòng 29 riêng: ghi chú ngắn chứa biên ZWJ cưỡng bức giữ
+       trong ô mất glyph sau ZWJ — chuyển toàn văn cuối tờ như
+       ghi chú dài (khối cuối tờ tách tại biên); ghi chú thường
+       giữ trong ô như cũ.
+       Vòng 30 riêng: ghi chú ngắn chứa dải nối ZWJ hợp lệ rộng
+       hơn một dòng cột ghi chú hẹp (cột 14 rộng 16, cột 17 rộng
+       14) không ngắt dòng được trong ô, glyph tràn mép phải
+       bảng/khỏi trang dù số dòng ước ≤4 — thêm điều kiện chuyển
+       cuối tờ theo bề rộng dải một dòng cột ghi chú (cùng thước
+       đo trần dải chunkLongName: dải rộng hơn widths[nc-1]*0,92
+       thì chunkLongName theo bề rộng cột phải tách hàng); khối
+       cuối tờ đã tách dải theo bề rộng tờ nên glyph hiện đủ,
+       ghi chú thường/dải ngắn vừa một dòng cột giữ trong ô.
+       Áp cả ghi chú tỉnh gộp nhiều đơn vị chứa dải của một đơn vị. */
+    if (nc && noteCell && (linesFor(noteCell, widths[nc-1]) > 4 ||
+        coBienCuongBuc(noteCell) ||
+        chunkLongName(noteCell, widths[nc-1], 12, true).length > 1)){
+      const prog = CHUONG_TRINH[+row.leafKey.split("|")[0]];
+      longNoteTexts.push("Ghi chú cột " + nc + " dòng thứ " + (i+1) +
+        " trong biểu (chương trình " + (prog ? prog.ma : "") + " — " + row.ten + "): " + noteCell);
+      noteCell = "Xem ghi chú cuối tờ (dòng thứ " + (i+1) + ")";
+    }
+    const bold = row.cls ? "bold" : "";
+    const cells = [
+      {v:row.stt, style:"center"+bold},
+      {v:nameChunks[0], style:"cell"+bold}
+    ];
+    cols.forEach(c=>{
+      if (c===nc){ cells.push({v:noteCell, style:"cell"+bold}); return; }
+      const isPct = (f==="04b"||f==="04d") && c===8;
+      cells.push({v:(vals[c]===""||vals[c]===undefined ? "" : vals[c]),
+        style:(isPct ? "pct" : "num") + bold, formula:formulaFor(row,c,rn)});
+    });
+    rows.push(cells);
+    /* Hàng đầu chỉ cao theo phần tên đầu (≤16 dòng ước tính);
+       ghi chú cột dài đã chuyển cuối tờ nên không còn cao vượt. */
+    heights[rows.length-1] = Math.max(15,
+      linesFor(nameChunks[0], widths[1])*15,
+      nc ? linesFor(noteCell, widths[nc-1])*15 : 15);
+    /* Hàng tiếp nối của tên cực dài (vòng 24 riêng): chỉ cột Nội
+       dung có phần tên còn lại, STT/số/ghi chú để trống, không gắn
+       công thức nên tổng/số không đổi. */
+    for (const chunk of nameChunks.slice(1)){
+      const contCells = [
+        {v:"", style:"center"+bold},
+        {v:chunk, style:"cell"+bold}
+      ];
+      cols.forEach(c=>{
+        if (c===nc){ contCells.push({v:"", style:"cell"+bold}); return; }
+        const isPct = (f==="04b"||f==="04d") && c===8;
+        contCells.push({v:"", style:(isPct ? "pct" : "num") + bold});
+      });
+      rows.push(contCells);
+      heights[rows.length-1] = Math.max(15, linesFor(chunk, widths[1])*15);
+    }
+  });
+  const detailNote = isDetail(f)
+    ? "Kỳ 06 tháng báo cáo chi tiết đến nội dung thành phần/dự án thành phần của từng Chương trình; Kỳ 13 tháng báo cáo chi tiết đến từng nội dung/tiểu dự án thành phần của từng Chương trình. "
+    : "";
+  const noteTexts = [
+    detailNote + "Thứ tự Chương trình mục tiêu quốc gia sắp xếp theo thứ tự thời gian ban hành Nghị quyết của Quốc hội phê duyệt chủ trương đầu tư Chương trình trong từng giai đoạn. " +
+      NHAN_MAU + " — " + DAU_CHO + ".",
+    ...(submissionNoteText() ? [submissionNoteText()] : []),
+    ...(headWarn ? [headWarn] : []),
+    ...longNoteTexts
+  ];
+  rows.push([]); heights[rows.length-1] = 7.5;
+  noteTexts.flatMap(t=>splitFaceText(t)).forEach((t,i)=>{
+    rows.push([i===0
+      ? {v:"Ghi chú: " + t, style:"note", mergeAcross:nCol-1, rich:[{text:"Ghi chú: ",bold:true},{text:t}]}
+      : {v:t, style:"note", mergeAcross:nCol-1}]);
+    heights[rows.length-1] = faceHeight(i===0 ? "Ghi chú: " + t : t);
+  });
+  rows.push([]); heights[rows.length-1] = 7.5;
+  const signStartRow = rows.length + 1;
+  if (me.id===CAP_TINH.id){
+    const half = Math.floor(nCol/2);
+    rows.push([{v:"GIÁM ĐỐC SỞ TÀI CHÍNH", style:"sign", mergeAcross:half-1},
+               {v:"KHO BẠC NHÀ NƯỚC KHU VỰC", style:"sign", index:half+1, mergeAcross:nCol-half-1}]);
+    rows.push([{v:"(Ký, đóng dấu, ghi rõ họ tên)", style:"signsub", mergeAcross:half-1},
+               {v:"(Ký, đóng dấu, ghi rõ họ tên)", style:"signsub", index:half+1, mergeAcross:nCol-half-1}]);
+    rows.push([]); heights[rows.length-1] = 60;
+    const waitSign = "(【Chờ chốt】 người ký/chức danh ký cấp tỉnh chờ văn bản của tỉnh)";
+    rows.push([{v:waitSign, style:"signsub", mergeAcross:nCol-1}]);
+    heights[rows.length-1] = faceHeight(waitSign);
+  } else {
+    const signCol = Math.ceil(nCol/2) + 1;
+    rows.push([{v:"THỦ TRƯỞNG CƠ QUAN TÀI CHÍNH/KHO BẠC NHÀ NƯỚC", style:"sign", index:signCol, mergeAcross:nCol-signCol}]);
+    rows.push([{v:"(Ký, đóng dấu, ghi rõ họ tên)", style:"signsub", index:signCol, mergeAcross:nCol-signCol}]);
+    rows.push([]); heights[rows.length-1] = 60;
+    const waitSign = "(【Chờ chốt】 chức danh ký cấp xã chờ văn bản của tỉnh)";
+    rows.push([{v:waitSign, style:"signsub", index:signCol, mergeAcross:nCol-signCol}]);
+    heights[rows.length-1] = Math.max(15, linesFor(waitSign,totalWidth/2)*15);
+  }
+  heights[signStartRow-1] = 30;
+  /* Ghi chú đầu tờ cao (cảnh báo trùng nhiều đơn vị): ngắt trang thủ công
+     trước hàng đầu cột để đầu cột + thân biểu sang trang mới nguyên khối,
+     không vắt qua ngắt trang tự động rơi xuống sát mép dưới/chân trang. */
+  const headerStartRow = orgChunks.length + subtitleChunks.length + headChunks.length + 3;
+  const breakBeforeRows = [signStartRow];
+  /* Tên cơ quan cực dài làm khối đầu tờ cao: ngắt trang trước hàng
+     đầu cột để đầu cột/thân biểu sang trang mới nguyên khối, không
+     in tràn xuống dưới chân trang sát mép dưới (vòng 17 riêng). */
+  const headHeight = heights.slice(0, headerStartRow - 1).reduce((a,b)=>a+b,0);
+  if (headChunks.reduce((sum,t)=>sum+faceHeight(t),0) > ((f==="04b"||f==="04d") ? 120 : 180) ||
+      headHeight > ((f==="04b"||f==="04d") ? 260 : 380))
+    breakBeforeRows.unshift(headerStartRow);
+  /* Vòng 20 riêng: khối tên cơ quan/dòng kèm theo đã chia nhiều
+     hàng thì ngắt trang trước hàng đơn vị tính để hàng đơn vị +
+     ghi chú đầu tờ không vắt qua lề dưới ở trang cuối khối đầu tờ
+     (LibreOffice giữ hàng ghi chú sát mép dưới trước ngắt trang
+     đầu cột); ca thường một hàng không thêm ngắt trang. */
+  if (orgChunks.length + subtitleChunks.length > 2)
+    breakBeforeRows.unshift(orgChunks.length + subtitleChunks.length + 2);
+  for (let i=0;i<heights.length;i++) if (heights[i] > 409) heights[i] = 409;
+  const sheet = {
+    name:"Bieu " + f + " ban mau", rows:rows, widths:widths, heights:heights,
+    paperSize:(f==="04a"||f==="04c") ? 8 : 9,
+    printTitleRows:[headerStartRow,headerStartRow+4],
+    footerText:"[Bản mẫu] " + NHAN_MAU + " · Biểu số " + f + "/CTMTQG-" + (f==="04a"||f==="04c" ? "ĐT" : "TX") +
+      " · " + unitName + " · " + periodLabelOf(periodKey()),
+    breakBeforeRow:signStartRow,
+    breakBeforeRows:breakBeforeRows
+  };
+  download("ban-mau-so-gia-lap-Bieu-" + f + "-CTMTQG-" + periodKey() + ".xlsx",
+    workbookXlsx([sheet]), "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet");
+};
+$("btnJsonOut").onclick = () => {
+  if (me.id!==CAP_TINH.id){ alert("Chỉ vai cấp tỉnh mới xuất JSON được (file mẫu không có mật khẩu)."); return; }
+  lamSachCotThua(DB);
+  const out = Object.assign({ _nhan: NHAN_MAU, _choChot: DAU_CHO,
+    _canhBao: "Số giả lập/tập nhập trong một trình duyệt; không dùng gửi chính thức, không nhập số ngân sách thật." }, DB);
+  download("ban-mau-so-gia-lap-du-lieu-ctmtqg-quang-ngai.json", JSON.stringify(out, null, 2), "application/json");
+};
+/* Nhập JSON: kiểm TOÀN file trước, lỗi là từ chối cả file, không ghi một phần.
+   Chặn ghi đè kỳ đã khóa/đơn vị đã nộp; khôi phục vào chỗ trống giữ cả
+   khóa kỳ (locked) và Mẫu 01 (mau01) trong file.
+   Trùng gộp cũ: chỉ chặn khi file thật sự đổi tập đơn vị đã nộp có số
+   khác 0 ở từng phía (so trước/sau) — nháp, bản nộp toàn 0 và meta-only
+   không đổi tập đó nên đi qua kèm cảnh báo trùng đã có sẵn. Riêng khôi
+   phục bản sao lưu chứa trùng cũ vào dữ liệu hiện tại đang trống thì
+   nhận kèm cảnh báo rõ các cặp trùng; đích đã có dữ liệu vẫn chặn. */
+function validateImport(obj){
+  const bad = m => { throw new Error(m); };
+  const plain = o => o && typeof o==="object" && !Array.isArray(o);
+  if (!plain(obj) || !plain(obj.data)) bad("thiếu phần dữ liệu (data)");
+  for (const k of Object.keys(obj))
+    if (!["data","status","meta","locked","submittedAt","mau01","_nhan","_choChot","_canhBao"].includes(k))
+      bad("có mục lạ \"" + k + "\"");
+  for (const sec of ["status","meta","locked","submittedAt","mau01"])
+    if (obj[sec] !== undefined && !plain(obj[sec])) bad("mục " + sec + " sai cấu trúc");
+  const unitIds = new Set(DON_VI.map(u=>u.id));
+  const pkRe = /^(thang-([1-9]|1[0-2])|ky-(6|12|13)-thang)-(\d{4})$/;
+  const periods = new Set();
+  for (const sec of ["data","status","meta","locked","submittedAt","mau01"])
+    for (const pk of Object.keys(obj[sec]||{})) periods.add(pk);
+  const warnings = [], warned = new Set();
+  const warnOnce = (key, text) => { if (!warned.has(key)){ warned.add(key); warnings.push(text); } };
+  // "Trống" = không mục nào còn nội dung nhìn thấy thật (vỏ kỳ/đơn vị
+  // rỗng, trạng thái "chua", khóa false, chữ rỗng/chỉ khoảng trắng/chỉ
+  // noncharacter hay cụm vô hình — Mẫu 01/số báo cáo như vậy coi là
+  // trống như mặt in và bản web, vòng 19 riêng — không tính là dữ
+  // liệu; dấu câu toàn khổ nhìn thấy được vẫn là nội dung).
+  const hasContent = v => {
+    if (typeof v==="number" || v===true) return true;
+    if (typeof v==="string") return coNoiDungNhinThay(v) && motDong(v)!=="chua";
+    if (v && typeof v==="object") return Object.values(v).some(hasContent);
+    return false;
+  };
+  const dbEmpty = !["data","status","meta","locked","submittedAt","mau01"]
+    .some(sec=>hasContent(DB[sec]||{}));
+  /* Đích không trống chỉ vì kỳ khóa trống (không nội dung khác): chặn
+     khôi phục chứa trùng phải nhắc mở khóa kỳ đó rồi khôi phục lại kèm
+     tên kỳ như bản web, tránh hiểu nhầm file sao lưu hỏng. */
+  const lockedEmptyPeriods = Object.keys(DB.locked||{}).filter(pk=>DB.locked[pk]);
+  const lockedOnlyEmpty = !dbEmpty && lockedEmptyPeriods.length > 0 &&
+    !["data","status","meta","submittedAt","mau01"].some(sec=>hasContent(DB[sec]||{}));
+  const lockedHint = lockedOnlyEmpty
+    ? "; dữ liệu hiện tại chỉ có kỳ đã khóa trống (" +
+      lockedEmptyPeriods.map(pk=>periodLabelOf(pk)).join(", ") +
+      ") nên chưa coi là trống — mở khóa kỳ đó rồi khôi phục lại"
+    : "";
+  const sideKey = s => JSON.stringify([[...s.merged].sort(), [...s.component].sort()]);
+  const mergedCache = {};
+  const mergedFor = q => {
+    if (mergedCache[q]) return mergedCache[q];
+    const md = {}, ms = {};
+    DON_VI.forEach(u=>{
+      md[u.id] = obj.data[q]?.[u.id] !== undefined ? obj.data[q][u.id] : DB.data[q]?.[u.id];
+      ms[u.id] = obj.status?.[q]?.[u.id] ?? DB.status[q]?.[u.id] ?? "chua";
+    });
+    return mergedCache[q] = { data:{[q]:md}, status:{[q]:ms} };
+  };
+  const inPeriodWarnText = (pk, sides, restored) =>
+    (restored ? "Cảnh báo khôi phục: bản sao lưu chứa trùng chương trình gộp trong kỳ "
+              : "Cảnh báo trùng chương trình gộp đã có sẵn trong kỳ ") +
+    periodLabelOf(pk) + ": phía F (chương trình gộp) đã nộp: " + sides.merged.join(", ") +
+    "; phía A/B/C (chương trình thành phần) đã nộp: " + sides.component.join(", ") +
+    (restored ? ". Dữ liệu hiện tại đang trống nên vẫn nhận để khôi phục; "
+              : ". File này không đổi tập phía đã nộp có số khác 0 nên vẫn được nhận; ") +
+    "tổng tỉnh đang chỉ cộng phía F (chương trình gộp), không cộng phía A/B/C (chương trình thành phần) để tránh cộng đôi; chưa gửi chính thức được khi còn trùng; cấp tỉnh mở lại phía sai để sửa. " +
+    "【Chờ chốt】 danh mục chương trình A–F chưa chính thức.";
+  const pairedWarnText = (pk, pc, restored) =>
+    (restored ? "Cảnh báo khôi phục: bản sao lưu chứa trùng chương trình gộp. "
+              : "Cảnh báo trùng đã có sẵn. ") + pairedConflictText(pk, pc) +
+    (restored ? " Dữ liệu hiện tại đang trống nên vẫn nhận để khôi phục."
+              : " File này không đổi tập phía đã nộp có số khác 0 nên vẫn được nhận.");
+  const savedPeriod = period;
+  try {
+    for (const pk of periods){
+      const m = pk.match(pkRe);
+      if (!m) bad("kỳ \"" + pk + "\" không hợp lệ");
+      const y = +m[4];
+      if (y < NAM_MIN || y > NAM_MAX) bad("năm trong kỳ \"" + pk + "\" bất thường (chỉ nhận " + NAM_MIN + "–" + NAM_MAX + ")");
+      if (DB.locked && DB.locked[pk]) bad("kỳ " + periodLabelOf(pk) + " (" + pk + ") đang khóa, nhập JSON không ghi đè được; muốn khôi phục phải mở khóa kỳ đó rồi khôi phục lại");
+      const per = pk.replace(/-\d{4}$/,"");
+      const monthly = per.startsWith("thang-") || per==="ky-12-thang";
+      const forms = monthly ? ["04a","04b"] : ["04c","04d"];
+      period = per; // để tính đúng dòng chi tiết của kỳ trong file
+      const leafSet = {}; forms.forEach(f=>leafSet[f] = new Set(leafRows(f).map(r=>r.key)));
+      const touched = new Set();
+      const checkUnit = (uid, allowProv) => {
+        if (!unitIds.has(uid) && !(allowProv && uid===CAP_TINH.id)) bad("đơn vị lạ \"" + uid + "\" ở kỳ " + pk);
+        touched.add(uid);
+      };
+      for (const [uid, byForm] of Object.entries(obj.data[pk]||{})){
+        checkUnit(uid,false);
+        if (!plain(byForm)) bad("số của đơn vị " + uid + " kỳ " + pk + " sai cấu trúc");
+        for (const [f, rows] of Object.entries(byForm)){
+          if (!forms.includes(f)) bad("biểu \"" + f + "\" không thuộc kỳ " + pk);
+          if (!plain(rows)) bad("biểu " + f + " kỳ " + pk + " sai cấu trúc");
+          for (const [rk, cols] of Object.entries(rows)){
+            if (!leafSet[f].has(rk)) bad("dòng lạ \"" + rk + "\" ở biểu " + f + " kỳ " + pk);
+            if (!plain(cols)) bad("dòng " + rk + " biểu " + f + " sai cấu trúc");
+            for (const [c,v] of Object.entries(cols)){
+              /* Vòng 32 riêng: từ chối khóa cột bí danh không đúng
+                 dạng chuẩn như bản web (c !== String(Number(c))). */
+              if (c !== String(Number(c)))
+                bad("cột \"" + c + "\" không đúng dạng chuẩn ở biểu " + f + " kỳ " + pk);
+              const cn = +c;
+              if (cn === noteCol(f)){ if (typeof v!=="string" || v.length>500) bad("ô ghi chú biểu " + f + " kỳ " + pk + " phải là chữ ngắn"); }
+              else if (!inputCols(f).includes(cn)) bad("cột " + c + " không phải cột nhập tay của biểu " + f);
+              else if (typeof v!=="number" || !isFinite(v) || v<0) bad("ô cột " + c + " biểu " + f + " kỳ " + pk + " phải là số không âm (gặp: " + JSON.stringify(v) + ")");
+              else if (v > TRAN_O_LA) bad("ô cột " + c + " biểu " + f + " kỳ " + pk + " vượt trần 1.000.000.000 triệu đồng mỗi ô lá (gặp: " + v + ")");
+            }
+          }
+        }
+      }
+      for (const [uid, st] of Object.entries(obj.status?.[pk]||{})){
+        checkUnit(uid,false);
+        if (!["chua","dang","danop"].includes(st)) bad("trạng thái lạ \"" + st + "\" của " + uid + " kỳ " + pk);
+      }
+      for (const [uid, meta] of Object.entries(obj.meta?.[pk]||{})){
+        checkUnit(uid,true);
+        if (!plain(meta)) bad("số/ngày báo cáo của " + uid + " kỳ " + pk + " sai cấu trúc");
+        for (const k of Object.keys(meta)) if (!["reportNo","reportDate"].includes(k)) bad("mục lạ trong số/ngày báo cáo kỳ " + pk);
+        if (meta.reportNo !== undefined && (typeof meta.reportNo!=="string" || meta.reportNo.length>60)) bad("số báo cáo kỳ " + pk + " không hợp lệ");
+        /* Vòng 20 riêng: ngày báo cáo chỉ noncharacter/cụm vô hình
+           coi là ngày trống như mặt in/máy trống, không từ chối cả
+           file (file tự xuất ra nhập lại được); ngày thật chen
+           noncharacter hay dấu câu toàn khổ vẫn có nội dung nhìn
+           thấy nên vẫn từ chối rõ như cũ. */
+        if (meta.reportDate !== undefined &&
+            !(typeof meta.reportDate==="string" && !coNoiDungNhinThay(meta.reportDate)) &&
+            (typeof meta.reportDate!=="string" || !ngayBaoCaoHopLe(meta.reportDate)))
+          bad("ngày báo cáo kỳ " + pk + " không tồn tại trên lịch, sai dạng YYYY-MM-DD hoặc năm ngoài khoảng 1900–2100: " +
+              JSON.stringify(meta.reportDate) + " (30/02, 31/04, 29/02 năm không nhuận, năm 0000/ngoài 1900–2100 đều bị từ chối cả file)");
+      }
+      for (const [uid, t] of Object.entries(obj.submittedAt?.[pk]||{})){
+        checkUnit(uid,false);
+        if (typeof t!=="string" || t.length>60) bad("thời điểm nộp của " + uid + " kỳ " + pk + " không hợp lệ");
+      }
+      const mauKeys = ["kinhGui","i1","i21","i22","ii1","ii2","iii","iv","noiNhan"];
+      for (const [uid, d] of Object.entries(obj.mau01?.[pk]||{})){
+        checkUnit(uid,true);
+        if (!plain(d)) bad("Mẫu 01 của " + uid + " kỳ " + pk + " sai cấu trúc");
+        for (const [k,v] of Object.entries(d)){
+          if (!mauKeys.includes(k)) bad("mục lạ \"" + k + "\" trong Mẫu 01 kỳ " + pk);
+          if (typeof v!=="string" || v.length>50000) bad("Mẫu 01 kỳ " + pk + " phải là chữ");
+        }
+      }
+      if (obj.locked && obj.locked[pk] !== undefined && typeof obj.locked[pk]!=="boolean")
+        bad("khóa kỳ " + pk + " trong file phải là đúng/sai");
+      for (const uid of touched)
+        if (uid!==CAP_TINH.id && (DB.status[pk]?.[uid]||"chua")==="danop")
+          bad("đơn vị " + uid + " kỳ " + pk + " đã nộp, nhập JSON không ghi đè được; muốn khôi phục phải để cấp tỉnh mở lại đơn vị đó trước");
+      // Trùng gộp trong kỳ sau khi nhập (kể cả số đã nộp sẵn trong máy).
+      // Chỉ xét kỳ mà file đổi số/trạng thái nộp (data/status): meta-only
+      // vào kỳ trùng cũ không bị chặn, chỉ kèm cảnh báo. Kỳ có đổi thì so
+      // tập đơn vị đã nộp khác 0 từng phía trước/sau: nháp/toàn 0 không
+      // đổi tập nên đi qua kèm cảnh báo; đổi tập mà sinh/giữ trùng thì
+      // chặn, trừ khôi phục vào dữ liệu đang trống.
+      if (obj.data[pk] !== undefined || obj.status?.[pk] !== undefined){
+        const after = submittedSideUnits(pk, mergedFor(pk).data, mergedFor(pk).status);
+        if (after.merged.length && after.component.length){
+          const before = submittedSideUnits(pk, DB.data, DB.status);
+          if (sideKey(before) === sideKey(after))
+            warnOnce("trong-ky:" + pk, inPeriodWarnText(pk, after, false));
+          else if (dbEmpty)
+            warnOnce("trong-ky:" + pk, inPeriodWarnText(pk, after, true));
+          else
+            bad("kỳ " + periodLabelOf(pk) + " trùng chương trình gộp: đã nộp cả phía F (gộp) lẫn A/B/C (thành phần)" + lockedHint);
+        }
+      } else {
+        const cur = submittedSideUnits(pk, DB.data, DB.status);
+        if (cur.merged.length && cur.component.length)
+          warnOnce("trong-ky:" + pk, inPeriodWarnText(pk, cur, false));
+        for (const pc of pairedConflictsOf(pk, DB.data, DB.status))
+          warnOnce("cap-ky:" + [pk, pc.pair].sort().join("/"), pairedWarnText(pk, pc, false));
+      }
+    }
+    // Trùng gộp chéo cặp kỳ ghép trên trạng thái sau khi nhập: kỳ trong
+    // file cộng kỳ ghép của chúng (số đã nộp sẵn trong máy cũng xét).
+    // So tập đơn vị đã nộp khác 0 từng phía của cả hai kỳ trước/sau:
+    // nháp/toàn 0 không đổi tập nên đi qua kèm cảnh báo trùng đã có sẵn;
+    // file đổi tập mà sinh/giữ trùng thì chặn, trừ khôi phục bản sao
+    // lưu vào dữ liệu hiện tại đang trống (nhận kèm cảnh báo rõ cặp).
+    const changedPeriods = new Set([...Object.keys(obj.data||{}), ...Object.keys(obj.status||{})]);
+    for (const pk of changedPeriods){
+      for (const pair of pairedPeriodKeys(pk)){
+        const a = submittedSideUnits(pk, mergedFor(pk).data, mergedFor(pk).status);
+        const b = submittedSideUnits(pair, mergedFor(pair).data, mergedFor(pair).status);
+        if (!((a.merged.length && b.component.length) || (a.component.length && b.merged.length)))
+          continue;
+        const pc = { pair: pair,
+          merged: [...new Set([...a.merged, ...b.merged])],
+          component: [...new Set([...a.component, ...b.component])],
+          inPeriod: !!(a.merged.length && a.component.length) ||
+                    !!(b.merged.length && b.component.length) };
+        const changedSides =
+          sideKey(submittedSideUnits(pk, DB.data, DB.status)) !== sideKey(a) ||
+          sideKey(submittedSideUnits(pair, DB.data, DB.status)) !== sideKey(b);
+        if (!changedSides)
+          warnOnce("cap-ky:" + [pk, pair].sort().join("/"), pairedWarnText(pk, pc, false));
+        else if (dbEmpty)
+          warnOnce("cap-ky:" + [pk, pair].sort().join("/"), pairedWarnText(pk, pc, true));
+        else
+          bad("cặp kỳ ghép " + periodLabelOf(pk) + " / " + periodLabelOf(pair) +
+            " chứa cả chương trình gộp và chương trình thành phần đã nộp (phía F (gộp): " +
+            pc.merged.join(", ") + "; phía A/B/C (thành phần): " +
+            pc.component.join(", ") +
+            "), ghép hồ sơ sẽ cộng trùng số. 【Chờ chốt】 danh mục chương trình A–F chưa chính thức; thống nhất một phía theo danh mục được chốt" + lockedHint);
+      }
+    }
+    // Cảnh báo kính gửi Mẫu 01 có trong file (chỉ cảnh báo, vẫn nhận
+    // file, không nêu nội dung kính gửi): xã thiếu kính gửi gom theo
+    // kỳ; cặp tháng 7/kỳ 06 lệch kính gửi hiệu lực gom theo năm, kể cả
+    // cấp tỉnh (tỉnh trống coi như Bộ Tài chính khi so lệch). Kính gửi
+    // kỳ ghép lấy bản sau khi nhập (file ghi đè theo đơn vị, còn lại
+    // giữ bản trong máy). Xã ĐÃ NỘP sau khi nhập mà kính gửi hiệu lực
+    // sau nhập không có chữ cái cũng cảnh báo thiếu kể cả khi JSON
+    // không có Mẫu 01 hoặc vỏ Mẫu 01 rỗng {} (trạng thái đã nộp trong
+    // file, hoặc đã nộp sẵn trong máy mà file chạm tới đơn vị đó);
+    // nháp/chưa nộp không Mẫu 01 và ca sạch không nhắc oan.
+    {
+      const mauSauNhap = {};
+      for (const pk of new Set([...Object.keys(DB.mau01||{}), ...Object.keys(obj.mau01||{})]))
+        mauSauNhap[pk] = Object.assign({}, DB.mau01?.[pk]||{}, obj.mau01?.[pk]||{});
+      const kyCham = new Set([...Object.keys(obj.data||{}),
+        ...Object.keys(obj.status||{}), ...Object.keys(obj.meta||{}),
+        ...Object.keys(obj.submittedAt||{}), ...Object.keys(obj.mau01||{})]);
+      const chamDonVi = (pk, uid) => ["data","status","meta","submittedAt","mau01"]
+        .some(sec=>obj[sec]?.[pk]?.[uid] !== undefined);
+      for (const pk of kyCham){
+        const thieu = DON_VI.filter(u=>{
+          const daNopSauNhap = obj.status?.[pk]?.[u.id] === "danop" ||
+            ((DB.status[pk]?.[u.id]||"chua") === "danop" && chamDonVi(pk, u.id));
+          return (mau01CoNoiDung(obj.mau01, pk, u.id) &&
+                  kinhGuiThieuTrong(obj.mau01, pk, u.id)) ||
+                 (daNopSauNhap &&
+                  kinhGuiThieuTrong(mauSauNhap, pk, u.id));
+        }).map(u=>u.ten);
+        if (thieu.length)
+          warnOnce("kinh-gui-thieu:" + pk,
+            "Cảnh báo kính gửi: file có " + thieu.length + " xã, phường (" +
+            tenDonViNgan(thieu) + ") Mẫu số 01/TTKHN kỳ " + periodLabelOf(pk) +
+            " còn thiếu kính gửi (đầu mối cấp xã chờ văn bản của tỉnh); vẫn nhận file, bổ sung khi có văn bản của tỉnh.");
+      }
+      const namThang7 = new Set();
+      for (const pk of Object.keys(obj.mau01||{})){
+        const m = pk.match(/^(?:thang-7|ky-6-thang)-(\d{4})$/);
+        if (m) namThang7.add(m[1]);
+      }
+      for (const y of namThang7){
+        const pk7 = "thang-7-" + y, pk6 = "ky-6-thang-" + y;
+        const cham = uid => mau01CoNoiDung(obj.mau01, pk7, uid) ||
+                            mau01CoNoiDung(obj.mau01, pk6, uid);
+        const lechXa = DON_VI.filter(u=>cham(u.id) &&
+          kinhGuiHieuLucTrong(mauSauNhap, pk7, u.id) !==
+          kinhGuiHieuLucTrong(mauSauNhap, pk6, u.id)).map(u=>u.ten);
+        const lechTinh = cham(CAP_TINH.id) &&
+          kinhGuiHieuLucTrong(mauSauNhap, pk7, CAP_TINH.id) !==
+          kinhGuiHieuLucTrong(mauSauNhap, pk6, CAP_TINH.id);
+        if (lechXa.length || lechTinh)
+          warnOnce("kinh-gui-lech:" + y,
+            "Cảnh báo kính gửi: " +
+            [lechXa.length ? lechXa.length + " xã, phường (" + tenDonViNgan(lechXa) + ")" : "",
+             lechTinh ? "cấp tỉnh" : ""].filter(Boolean).join(" và ") +
+            " kính gửi Mẫu số 01/TTKHN của " + periodLabelOf(pk7) + " và " +
+            periodLabelOf(pk6) + " đang lệch nhau — đối chiếu hai văn bản tháng 7; vẫn nhận file, file không tự đồng bộ hay ghi đè kính gửi kỳ kia (cách ghép tháng 7 chờ chốt).");
+      }
+    }
+    // Trùng cũ ở kỳ file không chạm tới (kể cả file sạch kỳ không liên
+    // quan) vẫn kèm cảnh báo như bản web, không chặn file: tỉnh nhập
+    // file sạch vẫn được nhắc còn trùng cũ ở kỳ khác. Cảnh báo kỳ file
+    // đã chạm tới ở trên không lặp lại nhờ warnOnce. Khôi phục vào máy
+    // trống thì máy chưa có trùng cũ nên đoạn này không thêm gì.
+    for (const pk of new Set([...Object.keys(DB.data||{}), ...Object.keys(DB.status||{})])){
+      const cur = submittedSideUnits(pk, DB.data, DB.status);
+      if (cur.merged.length && cur.component.length)
+        warnOnce("trong-ky:" + pk, inPeriodWarnText(pk, cur, false));
+      for (const pc of pairedConflictsOf(pk, DB.data, DB.status))
+        warnOnce("cap-ky:" + [pk, pc.pair].sort().join("/"), pairedWarnText(pk, pc, false));
+    }
+  } finally { period = savedPeriod; }
+  return warnings;
+}
+$("jsonIn").onchange = e => {
+  const file = e.target.files[0]; if (!file) return;
+  if (me.id!==CAP_TINH.id){ alert("Chỉ vai cấp tỉnh mới nhập JSON được (file mẫu không có mật khẩu)."); e.target.value=""; return; }
+  file.text().then(t => {
+    try {
+      const obj = JSON.parse(t);
+      syncFromStorage(); // lấy bản mới nhất nếu thẻ khác vừa sửa, rồi mới kiểm khóa/đã nộp
+      const importWarnings = validateImport(obj);
+      const warnText = importWarnings.length ? "\n\n" + importWarnings.join("\n\n") : "";
+      if (!confirm("Nhập dữ liệu JSON (bản mẫu/số giả lập) sẽ gộp theo từng kỳ/đơn vị vào trình duyệt máy này. Kỳ đã khóa/đơn vị đã nộp đã được chặn ở bước kiểm." + warnText + "\n\nTiếp tục?")) { e.target.value=""; return; }
+      const periods = new Set();
+      for (const sec of ["data","status","meta","locked","submittedAt","mau01"])
+        for (const pk of Object.keys(obj[sec]||{})) periods.add(pk);
+      for (const pk of periods){
+        DB.data[pk] ??= {}; DB.status[pk] ??= {}; DB.meta[pk] ??= {};
+        DB.submittedAt[pk] ??= {}; DB.mau01[pk] ??= {};
+        for (const uid of Object.keys(obj.data[pk]||{})) DB.data[pk][uid] = obj.data[pk][uid];
+        Object.assign(DB.status[pk], obj.status?.[pk]||{});
+        /* Ngày báo cáo chỉ noncharacter/cụm vô hình chuẩn hoá lưu
+           thành rỗng (vòng 20 riêng) để vòng xuất–nhập lại kín. */
+        for (const [uid, meta] of Object.entries(obj.meta?.[pk]||{}))
+          DB.meta[pk][uid] = (meta && typeof meta.reportDate==="string" &&
+            !coNoiDungNhinThay(meta.reportDate))
+            ? Object.assign({}, meta, {reportDate:""}) : meta;
+
+        Object.assign(DB.submittedAt[pk], obj.submittedAt?.[pk]||{});
+        Object.assign(DB.mau01[pk], obj.mau01?.[pk]||{});
+        if (obj.locked && obj.locked[pk] !== undefined) DB.locked[pk] = obj.locked[pk];
+      }
+      saveDB(); refresh();
+      alert("Đã nhập dữ liệu JSON theo từng đơn vị (kể cả khóa kỳ và Mẫu 01 trong file)." + warnText);
+    } catch(err){ alert("File JSON không đúng hoặc không an toàn, chưa nhập gì cả: " + (err && err.message ? err.message : "sai cấu trúc") + "."); }
+    e.target.value = "";
+  });
+};
+$("btnClear").onclick = () => {
+  if (me.id!==CAP_TINH.id){ alert("Chỉ vai cấp tỉnh mới xóa được (file mẫu không có mật khẩu)."); return; }
+  if (Object.values(DB.locked||{}).some(Boolean)){ alert("Còn kỳ đang khóa: mở khóa các kỳ đó trước khi xóa, để không xóa mất kỳ đã chốt."); return; }
+  if (!confirm("Xóa toàn bộ số liệu đã lưu trong trình duyệt? Bản mẫu này không dùng nhập số thật. Không khôi phục được nếu chưa xuất JSON.")) return;
+  DB = { data:{}, status:{}, meta:{}, locked:{}, submittedAt:{}, mau01:{} }; saveDB(); refresh();
+};
+$("btnReset").onclick = () => {
+  if (me.id!==CAP_TINH.id){ alert("Chỉ vai cấp tỉnh mới về số giả lập mẫu được (file mẫu không có mật khẩu)."); return; }
+  if (Object.values(DB.locked||{}).some(Boolean)){ alert("Còn kỳ đang khóa: mở khóa các kỳ đó trước khi về số giả lập mẫu."); return; }
+  if (!confirm("Xóa toàn bộ số liệu đã lưu trong trình duyệt và trở về số liệu giả lập ban đầu?")) return;
+  localStorage.removeItem(LS_KEY); DB = seedDB(); saveDB(); refresh();
+};
+</script>
+</body>
+</html>
